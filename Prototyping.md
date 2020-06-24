@@ -4,8 +4,7 @@
 
 ## User flows
 
-## Hypotheses creation
-## Paper prototypes
+## Prototypes
 
 ## User feedback
 

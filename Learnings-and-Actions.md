@@ -1,4 +1,4 @@
-- [ ] In final week, smmarise key actionable learnings from weekly retrospectives service and self-assessment (Delivery Manager)
+- [ ] In final week, summarise key actionable learnings from weekly retrospectives service and self-assessment (Delivery Manager)
 
 1. [One](#one)
 1. [Two](#two)

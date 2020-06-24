@@ -7,7 +7,7 @@
 - [Timeline & ceremonies](timeline-and-ceremonies)
 - [Show & tells](show-and-tells)
 - [Retrospectives](retrospectives)
-- [Weeknotes](https://github.com/notbinary/fsa-weeknotes/wiki#field-ops-inspections)
+- [Weeknotes](https://github.com/notbinary/fsa-weeknotes/wiki#meat-plant–approvals)
 
 **Discovery**
 
@@ -15,7 +15,6 @@
 - [Findings](themes)
 - [Recommendations](recommendations)
 - [Backlog](backlog)
-- [Learnings and Actions](learnings-and-actions)
 - [Service Assessment](service-assessment)
 
 **Meat Plant Approvals Service**
@@ -46,7 +45,7 @@
 **Prototyping**
 
 - [Design Considerations](design-considerations)
-- [Analysis](prototype-20analysis)
+- [Analysis](prototype-analysis)
 - Walkthrough
 
 **Reference**
@@ -56,6 +55,3 @@
 - [Glossary](glossary)
 - [Outputs](outputs)
 
-**Tools**
-
- - [Upload a file](https://fsa-fieldops-inspections.herokuapp.com/)
