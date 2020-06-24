@@ -1,0 +1,18 @@
+We'd like to share our progress and to hear your feedback and suggestions as we go through the Discovery process. 
+
+Tune in on **Fridays** at **11am-12pm**: [weblink](https://meet.google.com/asq-kiyv-xmi). 
+
+Anyone involved with or who uses the meat plant inspections service or data is welcome to join the video call.  
+
+Below is an archive of the sessions. 
+
+Sprint | Dates | Slides | Video | Weeknotes
+:---:|---|---|---|---
+1 |  10-19 Jun 2020 | [Slides](https://docs.google.com/presentation/d/1-W_zxtZ6jl5OGvnejq8PM6m6obYmPC_Ncwy3kB_TPh0/edit?usp=sharing) | [Video](https://vimeo.com/430778893) | [Weeknotes]() 
+2 | 22-26 Jun | NA| NA | [Weeknotes]() 
+3 | 29 Jun - 3 Jul | [Slides]() | [Video]() | [Weeknotes]() 
+4 | 6-10 Jul | [Slides]() | [Video]() | [Weeknotes]() 
+5 | 13-17 Jul |  |  | [Weeknotes]() 
+6 | 20-24 Jul | [Slides]() | [Video]() | [Weeknotes]() 
+7 | 27-31 Jul | [Slides]() | [Video]() | [Weeknotes]() 
+Final | 3-12 Aug | [Slides]() | [Video]() | [Weeknotes]() 
