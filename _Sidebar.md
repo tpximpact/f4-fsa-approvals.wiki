@@ -33,7 +33,7 @@
 
 - [Segments](user-segments)
 - [Personas](personas)
-- [Needs](user-needs)
+- [User needs and personas](user-needs)
 - [Journeys](user-research)
 
 **Interaction**
