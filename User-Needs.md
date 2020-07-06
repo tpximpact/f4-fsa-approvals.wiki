@@ -12,7 +12,7 @@ These capture essential information about these users, their roles, needs, goals
 
 Needs and goals for primary segment user personas are outlined below. Additional user segments are detailed separately, along with [further elaboration](personas) on primary segments.
 
-## Persona 1
+### Persona 1
 
 - [ ] Summary of persona, context and goal (User Research Lead)
 - [ ] Add persona map image  (User Research Lead)
@@ -20,9 +20,21 @@ Needs and goals for primary segment user personas are outlined below. Additional
 
 
 
-## Persona #
+### Persona #
 
 - [ ] Summary of persona, context and goal (User Research Lead)
 - [ ] Add persona map image  (User Research Lead)
 - [ ] List needs and goals for each persona, grouped by key user journey stage or outcome. (User Research Lead)
+
+## User needs 
+
+### As an FBO
+
+
+
+### As a approvals and registrations support officer
+
+
+
+
 
