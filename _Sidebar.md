@@ -31,7 +31,7 @@
 
 **Users**
 
-- [Segments](user-segments)
+- [User Segments](user-segments)
 - [Personas](personas)
 - [User needs](user-needs)
 - [Journeys](user-research)
