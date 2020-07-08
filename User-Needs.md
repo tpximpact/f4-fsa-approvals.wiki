@@ -1,6 +1,4 @@
-## User Segments
 
-- [ ] Summarise priority user role groups identified for research, based on [stakeholder mapping](users-and-stakeholder#user-segments). (User Research Lead)
 
 ## Personas
 
