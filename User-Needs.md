@@ -1,38 +1,30 @@
+## User Needs
+User needs are expressed in the following format: 
 
+* As a… [which type of user has this need?]
+* I need/want/expect to… [what does the user want to do?]
+* So that… [why does the user want to do this?]
 
-## Personas
+And optionally:
+* When… [what triggers the user’s need?]
+* Because… [is the user constrained by any circumstances?]
 
-Data collected through <interviews and other research methods> was used to compile representative [user personas](user-research#about-personas). 
+They aim to illustrate the underlying goals of the persona, with illustrative, as opposed to prescriptive solutions, since the same need might be met in a variety of ways. 
 
-These capture essential information about these users, their roles, needs, goals, and specific pain points in the <key service user role>.
+## As an Approvals and Registrations Lead I need:
+_Common needs to all Approvals and Registrations Lead_
 
-- [ ] List personas and sub-personas grouped user segment role, linking to persona sections below. (User Research Lead)
+*   A 
 
-Needs and goals for primary segment user personas are outlined below. Additional user segments are detailed separately, along with [further elaboration](personas) on primary segments.
+## As an Approvals and Registrations Coordinator I need:
+_Common needs to all Approvals and Registrations Coordinator_
 
-### Persona 1
+*   A 
 
-- [ ] Summary of persona, context and goal (User Research Lead)
-- [ ] Add persona map image  (User Research Lead)
-- [ ] List needs and goals for each persona, grouped by key user journey stage or outcome. (User Research Lead)
+## As an Approvals and Registrations Coordinator I need:
+_Common needs to all Approvals and Registration Support Officer_
 
+*   A 
 
-
-### Persona #
-
-- [ ] Summary of persona, context and goal (User Research Lead)
-- [ ] Add persona map image  (User Research Lead)
-- [ ] List needs and goals for each persona, grouped by key user journey stage or outcome. (User Research Lead)
-
-## User needs 
-
-### As an FBO
-
-
-
-### As a approvals and registrations support officer
-
-
-
-
-
+## As an Field Veterinary Leader (FVL) I need:
+_Common needs to all Field Veterinary Leader_
