@@ -35,4 +35,4 @@ Cons:
 - Business logic is usually the key area of complexity in a large software project, not code
 - Tools and practices around software, e.g. data migrations, testing & error handling are not commonly featured
 - Extreme vendor lock in
-- 
+- Visual Logic Editors are not as well suited as code for modelling complex logic, as they have to account for 2D layout
