@@ -9,7 +9,7 @@ It would not be necessary to have one category for the entire technical solution
 
 There are some general pros and cons for each category, regardless of area.
 
-Bespoke software solutions
+### Bespoke software solutions
 
 Pros:
 + Tailored to the exact problem being solved
@@ -28,7 +28,7 @@ Suitability:
 + Where there is an appetite to take on software infrastructure, which is significantly more complex than IT infrastructure
 + Where the solution should be closely tailored to the problem
 
-No code solutions
+### No code solutions
 
 Pros:
 + Can be developed without significant technical expertise
@@ -49,7 +49,7 @@ Suitability:
 + For prototyping by non-technical users
 + For low-throughput applications where performance is not a concern
 
-Off the shelf products
+### Off the shelf products
 
 Pros:
 + Low/no technical expertise needed
