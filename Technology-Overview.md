@@ -1,4 +1,4 @@
-Most of the process for an FBO application and approval is manual, and relies on manual data entry, spreadsheets and emails.  The E&P system is one system that is semi-automated, backed by an SQL database and presented as a read-only? UI.
+Most of the process for an FBO application and approval is manual, and relies on manual data entry, spreadsheets and emails.  The E&P system is one system that is stored outside of a spreadsheet, backed by an SQL database.
 
 # FBO Application (Paper/Email)
 - Filled in manually by an FBO, or emailed
