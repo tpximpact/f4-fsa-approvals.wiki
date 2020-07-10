@@ -45,6 +45,7 @@
 **Technology**
 
 * [Technology Overview](technology-overview)
+* [Goals](technology-goals)
 
 **Prototyping**
 
