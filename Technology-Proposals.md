@@ -23,6 +23,11 @@ Cons:
 - Expensive to develop
 - Expertise needed in specifying, managing and running software projects
 
+Suitability:
++ Where there is a problem an existing product does not solve
++ Where there is an appetite to take on software infrastructure, which is significantly more complex than IT infrastructure
++ Where the solution should be closely tailored to the problem
+
 No code solutions
 
 Pros:
@@ -34,5 +39,33 @@ Pros:
 Cons:
 - Business logic is usually the key area of complexity in a large software project, not code
 - Tools and practices around software, e.g. data migrations, testing & error handling are not commonly featured
-- Extreme vendor lock in
+- Vendor lock in
 - Visual Logic Editors are not as well suited as code for modelling complex logic, as they have to account for 2D layout
+
+Suitability:
++ Where the problem being solved is likely to need several iterations (like code)
++ Where the problem is low complexity, involving simple processes and workflows
++ Where the problem can be solved by connecting existing products via decision trees
++ For prototyping by non-technical users
++ For low-throughput applications where performance is not a concern
+
+Off the shelf products
+
+Pros:
++ Low/no technical expertise needed
++ No development time
++ Maintenance and platform concerns typically handled by the product
++ Can often be extended to perform bespoke tasks
++ Usually 'battle-tested'
+
+Cons:
+- Vendor lock in
+- Can sometimes be modelled in too generic a manner, causing issues with business specific processes.  E.g. your process must fit their product, rather than the other way round.
+- Can be expensive to extend, even trivially.
+
+Suitability:
+- Where the problem being solved is common
+- Where there is not an appetite for developing a bespoke solution
+- Where the product would integrate well into the company IT strategy
+- Where the product and vendor is trusted
+- Where any additional functionality needed is relatively low, and can be added to the product
