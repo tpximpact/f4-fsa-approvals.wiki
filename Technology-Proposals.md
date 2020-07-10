@@ -1,0 +1,38 @@
+This document will outline the potential solutions for storing and tracking FBO applications, and activities relating to approved FBOs.  It will illustrate the benefits and risks of each solution, along with what decisions would need to be made to determine suitability of a solution.
+
+Roughly speaking, any solution will fall into one of three categories:
+1. Bespoke software solutions
+2. No-code solutions, e.g. using K2 or PowerApps
+3. Off the shelf (OTS) products
+
+It would not be necessary to have one category for the entire technical solution, as it is possible to mix the three categories together depending on their suitability for each area.  For example, a bespoke application could be built for FBOs to submit applications, which could interact with a No-Code/OTS back end.
+
+There are some general pros and cons for each category, regardless of area.
+
+Bespoke software solutions
+
+Pros:
++ Tailored to the exact problem being solved
++ Gives a more streamlined experience
++ Better able to adapt to non-ideal requirements, e.g. legacy applications
++ Better able to handle changing requirements over time, e.g. data changes
+
+Cons:
+- Requires development of a technical strategy, e.g. cloud, framework, language, database
+- Requires work to maintain solution, e.g. devops, on call developers
+- Expensive to develop
+- Expertise needed in specifying, managing and running software projects
+
+No code solutions
+
+Pros:
++ Can be developed without significant technical expertise
++ Faster initial development
++ Visual 'Drag and drop' builder means non-technical product owners can develop solution themselves, reducing technical translation effort
++ Platform concerns are handled by the product
+
+Cons:
+- Business logic is usually the key area of complexity in a large software project, not code
+- Tools and practices around software, e.g. data migrations, testing & error handling are not commonly featured
+- Extreme vendor lock in
+- 
