@@ -12,3 +12,8 @@ To achieve this, digital solutions for the following will be needed:
 * Updating the status of an application
 * Notifying anyone who is responsible for the current status of an application, and what work is needed
 * Ensuring that work needed at a particular status of an application is performed in the required time-frame
+
+# Users of Data
+FBO - populates data via application
+Approvals Officer - tracks and updates the data
+FVL - needs access to parts of the data relevant to them
