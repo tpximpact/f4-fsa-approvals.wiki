@@ -21,3 +21,19 @@ To achieve this, digital solutions for the following will be needed:
 ## FVL Data Access Requirements
 An FVL ideally needs access to the application forms, supporting documentation and reports relating to an establishment.
 These are currently stored in the 'Wisdom' fileshare.  They also need access to the data from the approvals log, and potentially information from other teams, such as Finance.  There is no single system of record for all of this data, and no way for all this data to be linked and accessed automatically.
+
+## Reporting Requirements
+_to fill out based on refinements_
+
+
+Reports generated from FBO application/approval data are:
+* Example
+*
+
+Teams that generate these reports are:
+* Example
+*
+
+The high level purpose of the reports are to:
+* Example
+*
