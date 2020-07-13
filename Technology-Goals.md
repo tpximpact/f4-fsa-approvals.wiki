@@ -1,4 +1,4 @@
-This document will explain what any technical solution would need to achieve.
+This document will explain what the current issues are, any what any technical solution would need to achieve to address them.
 
 * Reduce the overhead of entering data into multiple systems and keeping this data up to date
 * Streamline sharing data between different FSA processes/users that need it
