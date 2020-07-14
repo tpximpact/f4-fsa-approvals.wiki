@@ -69,3 +69,22 @@ Suitability:
 - Where the product would integrate well into the company IT strategy
 - Where the product and vendor is trusted
 - Where any additional functionality needed is relatively low, and can be added to the product
+
+***
+
+### Combining Solutions
+
+The solutions above can be applied in combination to where they best fit.
+
+For example, case management is often very similar from business to business, involving tracking data and documents against a business or entity.  This functionality involves significant development effort, and is of little value to re-develop.  Taking Microsoft Dynamics as a suitable example of such a tool, the questions to ask are:
+
+* Can this tool store the data we need to store?
+* Which of our processes are not available out of the box?
+* Can the processes be built in external systems and fed into the tool in question?
+
+For example, in Microsoft Dynamics the following entities are available with REST APIs
+* [Account](https://docs.microsoft.com/en-us/dynamics365/customer-engagement/web-api/account?view=dynamics-ce-odata-9) - An entity representing a business
+* [Contact](https://docs.microsoft.com/en-us/dynamics365/customer-engagement/web-api/contact?view=dynamics-ce-odata-9) - An entity representing a person
+
+Since both of these entities have a uniquely identifiable value, information or processes that are not possible to store in Dynamics could be handled in bespoke systems referencing those IDs.
+
