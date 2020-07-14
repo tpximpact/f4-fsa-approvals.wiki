@@ -76,7 +76,7 @@ Suitability:
 
 The solutions above can be applied in combination to where they best fit.
 
-![Example Architecture](https://user-images.githubusercontent.com/4345596/87462824-6bde7300-c608-11ea-89cc-3bf43f3a1d07.png)
+![Example Architecture](https://user-images.githubusercontent.com/4345596/87462939-9af4e480-c608-11ea-856f-a03ec83a80b3.png)
 For example, case management is often very similar from business to business, involving tracking data and documents against a business or entity.  This functionality involves significant development effort, and is of little value to re-develop.  Taking Microsoft Dynamics as a suitable example of such a tool, the questions to ask are:
 
 * Can this tool store the data we need to store?
