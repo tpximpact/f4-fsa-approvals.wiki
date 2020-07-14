@@ -88,3 +88,6 @@ For example, in Microsoft Dynamics the following entities are available with RES
 
 Since both of these entities have a uniquely identifiable value, information or processes that are not possible to store in Dynamics could be handled in bespoke systems referencing those IDs.
 
+In contrast, systems that handle data capture and storage are better modelled as bespoke systems as there is maximum control over how the data is validated, stored and presented.  For example, an FBO application could end in a bespoke web application storing the data in a related database.  It could expose the application data via a REST API to allow any interested system to retrieve it.
+
+No-code systems could then be used to connect these systems together, for example - after saving a finalized FBO application, the bespoke web app could call out to start a workflow in a no code system.  This no-code system would then benefit from the ability to model the resulting automated process in a way that can be refined cheaply.  The final output of these combined systems could result in the creation or updating of a record in an off the shelf case management system.
