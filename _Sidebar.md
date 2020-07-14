@@ -42,6 +42,12 @@
 * [Tools](Tools)
 * [Information Requirements](Information-flow)
 
+**Technology**
+
+* [Technology Overview](technology-overview)
+* [Goals](technology-goals)
+* [Proposals](technology-proposals)
+
 **Prototyping**
 
 - [Design Considerations](design-considerations)
