@@ -11,7 +11,7 @@ Sprint | Dates | Slides | Video | Weeknotes
 1 |  10-19 Jun 2020 | [Slides](https://docs.google.com/presentation/d/1-W_zxtZ6jl5OGvnejq8PM6m6obYmPC_Ncwy3kB_TPh0/edit?usp=sharing) | [Video](https://vimeo.com/430778893) | [Weeknotes]() 
 2 | 22-26 Jun | NA| NA | [Weeknotes]() 
 3 | 29 Jun - 3 Jul | [Slides](https://docs.google.com/presentation/d/1QdmOROxdC2c8PKaN7-oVsDd329qo7Rnmxt24s5KCyAs/edit?usp=sharing) | [Video](https://vimeo.com/435139558) | [Weeknotes]() 
-4 | 6-10 Jul | [Slides]() | [Video]() | [Weeknotes]() 
+4 | 6-10 Jul | [Slides](https://docs.google.com/presentation/d/1sNGeoCKfp1VQcFRe5nXvTJtkczHiBEufow2eTNQafDE/edit?usp=sharing) | [Video]() | [Weeknotes]() 
 5 | 13-17 Jul | NA | NA | [Weeknotes]() 
 6 | 20-24 Jul | [Slides]() | [Video]() | [Weeknotes]() 
 7 | 27-31 Jul | [Slides]() | [Video]() | [Weeknotes]() 
