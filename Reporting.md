@@ -36,6 +36,33 @@ This is essentially filtering out approvals log to show
 * Which deadlines are approaching for that individual FVL for the deadlines mentioned above
 * Whether the approval process is currently waiting on some form of input from an FVL
 
-
 _Note
 The FVLs use Outlook Calendar, which may provide some potential options for advanced automation of this process_
+
+### Structure of two weekly reports
+
+Urgent actions are highlighted in red in the actual report
+
+3rd Visits:
+| Establishment | 6 Month Deadline | Visit Date | Comment |
+| - | - | - | - |
+| Name of establishment | Date | Date | Extra details about FBO |
+
+2nd Visits:
+| Establishment | 3 Month Deadline | Visit Date | Comment |
+| - | - | - | - |
+| Name of establishment | Date | Date | Extra details about FBO |
+
+1st Visits:
+| Establishment | Application Date | Visit Date | Comment |
+| - | - | - | - |
+| Name of establishment | Date | Date | Extra details about FBO |
+
+Enquiries - FVL to provide update
+| Establishment | Date of Enquiry | Contact Details | Visit Date | Comment |
+| - | - | - | - | - |
+| Name of establishment | Date | Email addresses/phone numbers | Date | Extra details about the enquiry |
+
+Inter approval visits: FYI only, approvals to alert FVC
+| Establishment | Approval letter date | Visit date due by | Approvals comments | FVL comments |
+| - | - | - | - | - |
