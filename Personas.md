@@ -8,31 +8,43 @@ The Persona grid below contains summary User Needs.
 
 PERSONA GRID IMAGE
 
-These capture essential information about these users, their roles, needs, goals, and specific pain points in the <key service user role>.
+## User Needs
+User needs are expressed in the following format: 
 
-- [ ] List personas and sub-personas grouped user segment role, linking to persona sections below. (User Research Lead)
+* As a… [which type of user has this need?]
+* I need/want/expect to… [what does the user want to do?]
+* So that… [why does the user want to do this?]
 
-Needs and goals for primary segment user personas are outlined below. Additional user segments are detailed separately, along with [further elaboration](personas) on primary segments.
+And optionally:
+* When… [what triggers the user’s need?]
+* Because… [is the user constrained by any circumstances?]
 
-### Persona 1
+They aim to illustrate the underlying goals of the persona, with illustrative, as opposed to prescriptive solutions, since the same need might be met in a variety of ways. 
 
-- [ ] Summary of persona, context and goal (User Research Lead)
-- [ ] Add persona map image  (User Research Lead)
-- [ ] List needs and goals for each persona, grouped by key user journey stage or outcome. (User Research Lead)
+## As an Approvals and registration Lead I need:
+_Common needs to all Leads_
 
-### Persona #
+*   A 
 
-- [ ] Summary of persona, context and goal (User Research Lead)
-- [ ] Add persona map image  (User Research Lead)
-- [ ] List needs and goals for each persona, grouped by key user journey stage or outcome. (User Research Lead)
+## As an Approvals and registration Coordinator I need:
+_Common needs to all Coordinators
 
+*   A 
 
+## As an Approvals and registration Support Officer I need:
+_Common needs to all Support Officers_
 
+*   A 
 
+## As an Field Veterinary Leader (FVL)  I need:
+_Common needs to all Field Veterinary Leader_
 
+*   A 
 
+## As an Food Business Operators (FBO) I need:
+_Common needs to all Food Business Operators (FBO)_
 
-
+*   A 
 
 
 
