@@ -51,7 +51,14 @@ _Common needs to all Field Veterinary Leader_
 ## As an Food Business Operators (FBO) I need:
 _Common needs to all Food Business Operators (FBO)_
 
-*   A 
+NOTES
+* Enough time to make changes between inspections
+* Better links to the correct sections of the MIG
+* Badge of honour/everyone should have one/customers want to see
+* Confused the by fragemented/departmental approach - govt should be more joined up - need = save time
+* Prefer email because busy, not want to cehck portal
+* Feels like should be proportional approach - eg small vs massive business 
+* Needs digital support
 
 
 
