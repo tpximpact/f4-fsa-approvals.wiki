@@ -2,11 +2,11 @@
 
 These capture essential information about these users, their roles, skills, needs, goals, and specific pain points in the course of performing their roles.
 
-Data was collected through **23** user interviews was used to compile representative user personas.
+Data was collected through **24** user interviews was used to compile representative user personas.
 
 The Persona grid below contains summary User Needs.
 
-PERSONA GRID IMAGE
+INSERT PERSONA GRID IMAGE
 
 ## User Needs
 User needs are expressed in the following format: 
@@ -34,12 +34,19 @@ _Common needs to all Coordinators
 ## As an Approvals and registration Support Officer I need:
 _Common needs to all Support Officers_
 
-*   A 
+* A single shared central planning and scheduling tool which notifies me of all upcoming inspections so that I can reduce time checking in multiple places and plan more efficient inspection schedules.
+* A centralised record of the FBO, containing all information held against them from multiple inputs, so that I can save prep time looking for this information and reduce errors by omission.
+* An automatically allocated Approval number so that the risk of error is reduced. 
+* A centralised record of the FBO, where reporting in all formats is stored, so that future preparation work is complete and found in one location.
+* A way of tracking open and historic enforcements against each FBO and follow up activity triggers that speaks to the same single shared central planning and scheduling tool as routine inspections, so that public health risks are fully managed going forwards.
 
 ## As an Field Veterinary Leader (FVL)  I need:
 _Common needs to all Field Veterinary Leader_
 
-*   A 
+* An inspection record/capture method that forms the basis of the written report, so that I save significant time writing notes, reports and issuing letters.
+* A way of capturing photos and referencing them, so that I save significant time writing my photo report.
+* A way of tracking open and historic enforcements against each FBO and follow up activity triggers that speaks to the same single shared central planning and scheduling tool as routine inspections, so that public health risks are fully managed going forwards.
+* Standardised semi-structured guides and official forms so that I spend less time preparing for inspections and consistently conduct higher quality inspections. 
 
 ## As an Food Business Operators (FBO) I need:
 _Common needs to all Food Business Operators (FBO)_
