@@ -53,7 +53,7 @@ Pain Points
 * Covers the south west region
 * Understands what it is like for FVLs on the ground 
 
-**Context, skills and Technology **
+**Context, skills and Technology**
 
 *
 
