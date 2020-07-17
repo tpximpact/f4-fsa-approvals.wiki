@@ -17,7 +17,7 @@ _Common needs to all Leads_
 *   A 
 
 ## As an Approvals and registration Coordinator I need:
-_Common needs to all Coordinators
+_Common needs to all Coordinators_
 
 *   A 
 
