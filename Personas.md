@@ -48,7 +48,10 @@ Pain Points
 
 About
 
-* 
+* Worked as a meat hygiene inspector for 10 years
+* Became a Support Officer 2 years ago
+* Covers the south west region
+* Understands what it is like for FVLs on the ground 
 
 Context, skills and Technology 
 
