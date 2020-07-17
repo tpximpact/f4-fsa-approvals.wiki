@@ -80,7 +80,7 @@ Pain Points
 
 *
 
-## Raquel - Food Business Operator FBO
+## Raquel - Food Business Operator (FBO)
 
 About
 
