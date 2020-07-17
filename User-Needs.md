@@ -22,7 +22,41 @@ _Common needs to all Coordinator/Leads_
 ## As an Approvals and registration Support Officer I need:
 _Common needs to all Support Officers_
 
-* 
+* I need post FBOs with information to support their application decision
+* I need to work through Exemption criteria checklist and liaise with both FBO’s and LA’s so that I can establish if a premises requires approval.
+* I need to provide FBOs with the link to the application form.
+* I need to update / store information in wisdom so that there is an up to date record for 10 years after they ceased operating.
+* I need to create a record in the Approvals log so that we have a record.
+* I need to scan and save the application form and supporting documents (Paper Application).
+* I need to follow the checklist so that I can make sure I have completed all of my application processing tasks.
+* I need to check company legal status so that I can proceed with the application.
+* I need to validate HACCP plan so that I can proceed with the application.
+* I need to review supporting documentation so that I can proceed with the application.
+* I need to review FBO history (SRSS) so that I can proceed with the application.
+* I need to know the relevant FVL so that I can notify the FVL who covers the area the FBO is based.
+* I need to notify by email the correct FVL so that they can contact the FBO to start the approval assessment process.
+* I need to notify by email the Heads of department so that they are aware of what is happening in their area.
+* I need to notify by email the Field Ops so that they are aware.
+* I need to send receipt acknowledgement to the FBO by email so that they know the application was received.
+* I need to update wisdom so that FVLs and FVCs can access information on a FBO.
+* I need to manually update the approval log so that it is up to date.
+* I need to create a report of upcoming work every 2 week so that FVLs know what work they have.
+* I need to check and maintain a central mailbox so that there is a single point of communication.
+* I need to create calendar appointments and share with relevant people (FVL) so that they know when things are happening, eg deadlines, visits.
+* I need to raise an advisory visit invoice with finance so that they can seek payment from the FBO.
+* I need to know when the Finance have been paid so that I can inform the FVL to undertake an advisory visit.
+* I need to notify the FVL that advisory visit payment has been completed.
+* I need to receive and review advisory visit report so that I can check that it is correct.
+* I need to send the Advisory report to the FBO so that I can inform them of the outcome. 
+* I need to select the next available Approval number so that it is allocated to the FBO.
+* I need to make sure that the Approval number is clearly marked as allocated so that it is not used twice.
+* I need to review and edit the FVL report so that it is accurate and ready to send to the FBO.
+* I need to notify all internal stakeholders so that they are aware.
+* I need to update E&P so that there is an internal record.
+* I need to contact (letter) the FBO to let them know they have been granted conditional approval so they can start activities.
+* I need to notify and setup an Approvals panel so that they can make a decision.
+* I need to send an Operation information pack to the FBO when fully approved so they know what they need to do.
+* I need to notify the FBO that they have been granted Full Approval so that they have a formal certificate and record of their Approval. 
 
 ## As a Finance team member I need:
 _Common needs to all Support Officers_
@@ -45,6 +79,7 @@ _Common needs to all Field Veterinary Leader_
 * I need to notify by email the relevant local authority so that they are aware of the FBO seeking Approval.
 * I need to get info from Wisdom so that I know about the FBO.
 * I need to take notes so that I can complete my report.
+I need to review supporting documentation so that I can proceed with the application.
 * I need to take photos so that I can complete my Photo Evidence report.
 * I need to upload Photos to OneDrive So that I can can complete my Photo Evidence Report.
 * I need to email individual photos to myself if I have too many and OneDrive does not work so that I can complete my Photo Evidence Report.
