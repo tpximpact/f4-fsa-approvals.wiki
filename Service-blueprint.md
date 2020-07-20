@@ -17,19 +17,33 @@ The blueprint addresses a service-level view; the user-level experience is addre
 - [ ] Insert service blueprint image (Service Lead)
 
 
-## Service lifecycle, stages, and activities
+## Service lifecycle, stages, and 'jobs to be done'
 
-Each column in the blueprint represents a stage in the service lifecycle. They show the events that make up <service activity is done>. 
+Each row in the blueprint represents a stage or activity in the service lifecycle. Each stage is broken down to show the **'jobs to be done'**, the activities that make up how **Approvals** are delivered as part of a much longer sequence of **'from the farm to the fork'** activities.
 
-- [ ] List key outcomes or questions answered through service delivery.  (Service Lead)
-- [ ] Summarise additional activities that relate to key (or spotlight) service components (Service Lead)
+This gives us a sense of the tasks involved in delivering an end-to-end service, and shows that Approvals is neither a standalone pieces of work nor a purely administrative task.
 
-Based on research and analysis in [<discovery timeframe>](timeline-and-ceremonies), the blueprint has been designed around the following stages and activities that make up <service summary>:
+Based on research and analysis in [<discovery timeframe>](timeline-and-ceremonies), the blueprint has been designed around the following stages in the approval by the FSA journey:
 
-- [ ] List service stages and activities (Service Lead)
+* Before FSA approval
+* Conditional approval
+* Extended conditional approval
+* Full approval
+* Approval under review
+* No longer approved
 
-## Themes
-Each row in the blueprint represents a theme, such as the activity; success criteria; and the information and/or technology being used.
 
-This means we can cross-reference factors across the lifecycle of the service and keep the bigger picture in mind.
+**Note.** 
+
+
+Activities that relate to operating the service are also included as 'jobs to be done'. These tend to run in parallel to the main service delivery. They are often the things that 'just happen' and which can be easy to dismiss as being separate from FCI and CCIR.
+
+## Enabling components
+Each column in the blueprint shows an enabling component, such as the user/stakeholder, governance, and the information and/or technology being used. It also shows any metrics and the constraints that should be taken into account when designing and operating the service.
+
+This means we can cross-reference factors across the lifecycle of the service and keep the bigger picture in mind. It means we can identify priorities and ensure the right people are involved in the right way and at the right time.
+
+The service blueprint allows us to focus on improving each job to be done with an awareness of all the corresponding touchpoints; or we can focus on a particular component such as a piece of technology and review which jobs to be done it impacts. We can minimise the risk of fixing things in isolation.
+
+### Points to call out
 
