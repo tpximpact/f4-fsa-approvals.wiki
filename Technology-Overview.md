@@ -9,6 +9,5 @@ This is the central data store for the approvals team.  It serves as both the ce
 # E&P - Establishment and People (SQL Server)
 This is a small part of the central data system, the 'Single Information Repository' database.  It holds information about an FBO who is currently operating, what activities are performed and at which sites, what the status they are operating under is, and locations of their sites and contact/legal addresses such as billing addresses.
 
-# FVL
-- What data is used from the above systems here?
-- What data is added?
+# Reports
+Information about this approvals data is collected from the above sources (from the approvals log and from various on-site SSRS reports) and published as open data according to regulations.
