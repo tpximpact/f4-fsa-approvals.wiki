@@ -2,11 +2,15 @@
 
 Business analysts and service designers take all the things that are needed to make a service work (such as people, processes, technology) and put them in context. The service blueprint is a way of collating and summarising that information in a single page.
 
-This blueprint gives an end-to-end view of everything that should be considered to make the <service> work efficiently and effectively.
+The service blueprint provides a view of the end-to-end service, the task-level 'jobs to be done', and the touchpoints with people, governance, tools, and related metrics.
+
+For this discovery/prototyping project, there are two service blueprints:
+* An 'As Is' blueprint describing Approvals as they operate in July 2020.
+* A 'To Be' blueprint depicting where touchpoints could change in relation to the Service Proposal.
 
 The context for the blueprint is [<service context>](service-context).
 
-Each card on the blueprint contains a brief statement. These act as triggers for anyone involved in designing or running the service.
+Touchpoints on the blueprint contain a marker and/or brief statement which should act as triggers for anyone involved in designing or running the service.
 
 The blueprint addresses a service-level view; the user-level experience is addressed elsewhere in [user segments](user-needs#user-segments), [personas](personas), and [user stories](user-stories).
 
