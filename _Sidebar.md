@@ -34,11 +34,11 @@
 - [User Segments](user-segments)
 - [Personas](personas)
 - [User needs](user-needs)
-- [Journeys](user-research)
+- [User research](user-research)
+* [User Journeys](user-journeys-comparison)
 
 **Interaction**
 
-* [User Journeys](user-journeys-comparison)
 * [Tools](Tools)
 * [Information Requirements](Information-flow)
 
