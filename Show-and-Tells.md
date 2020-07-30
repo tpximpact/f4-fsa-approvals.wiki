@@ -14,5 +14,5 @@ Sprint | Dates | Slides | Video | Weeknotes
 4 | 6-10 Jul | [Slides](https://docs.google.com/presentation/d/1sNGeoCKfp1VQcFRe5nXvTJtkczHiBEufow2eTNQafDE/edit?usp=sharing) | [Video]() | [Weeknotes]() 
 5 | 13-17 Jul | NA | NA | [Weeknotes]() 
 6 | 20-24 Jul | [Slides](https://docs.google.com/presentation/d/1GYVvyvQ4pYCpgvESLh9vusTLYnXuwKiD_KSTpedmO8g/edit?usp=sharing) | [Video](https://vimeo.com/441310737) | [Weeknotes]() 
-7 | 27-31 Jul | [Slides]() | [Video]() | [Weeknotes]() 
+7 | 27-31 Jul | [Slides](https://docs.google.com/presentation/d/1KijEL7KnvxdzAwMWA79QxYFSqgFEB9-gjMnDX1yI8PM/edit?usp=sharing) | [Video]() | [Weeknotes]() 
 Final | 3-12 Aug | [Slides]() | [Video]() | [Weeknotes]() 
