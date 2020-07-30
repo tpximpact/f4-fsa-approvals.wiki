@@ -31,10 +31,10 @@
 
 **Users**
 
-- [User Segments](user-segments)
-- [Personas](personas)
-- [User needs](user-needs)
-- [User research](user-research)
+* [User Segments](user-segments)
+* [Personas](personas)
+* [User needs](user-needs)
+* [User research](user-research)
 * [User Journeys](user-journeys-comparison)
 
 **Interaction**
