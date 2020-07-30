@@ -78,7 +78,9 @@ OPTIONAL - INSERT PERSONA GRID IMAGE
 
 **Needs & Goals**
 
-*  
+* To be able to quickly check Approvals applications, including checks to be complete by Finance
+* To keep the FVLs in my area up to date with the work they have coming up
+* To be collect FBO data and input Approval applications into E&P, Wisdom and APMS
 
 **Pain Points**
 
