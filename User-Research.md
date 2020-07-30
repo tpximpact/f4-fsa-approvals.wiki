@@ -26,21 +26,73 @@
 * Self-organising FVLs
 * Updating letter templates every few months seems like a lot (vets make recommendations as well as policy) 
 * Change process for templates could be more robust - no version control (who is sign-off) 
-* **Magic wand** - approvals log and template generator
+* **Most important fix** - approvals log and template generator
 
 **Tracy Ostle (FSA) - Approvals and Registration Support Officer (FSA)**
 
+* Approval numbers change seems arbitrary - build-up of legacy ways of working 
+* Confusion about authorisation and approved activities
+* Recognise a lot of reliance on Audit and Field Ops 
+* Lots of manually trawling through reports and spreadsheets to check status and take / prompt action
+* Fortnightly FVL report - not complex, really easy win
+* Who made the spreadsheet?!
+* Calendars and shared mailbox - arbitrary, discretionary and disconnected ways of managing workload / workflow
+* “continuity of operation” 
+* “Checking the paperwork” - what can be done upfront in the application process to make this easier for Approvals and/or FBOs?
+
+
 **Richard Bestwick - Approvals and Registration Support Officer (FSA)**
+
+* Approval number allocation is brittle and risky, with potential costly consequences
+* Audit outcomes are invisible to Approvals
+* Manual admin overload
+* Chasing up and monitoring timeliness is important
+
 
 **Joanne Rodgers (FSA) - Approvals and Registration Support Officer (FSA)**
 
+* Not as critical of the process, work around it 
+* Uses checklists and mailbox tagging to manage workload
+* Admin complexity
+* SQL server audit report - to chase 
+* Got sense that they didn’t want to promote advisory visits 
+* Processes are still siloed, not thinking about traceability
+* Opportunity to speak to FVLs at quarterly meeting 
+* Not a fan of E&P
+* Very little interaction with LA
+
+
 **Henrieta Bernardi - FVL Head of Approvals process (FSA)**
+
+* FVC need same information as FVLs for unannounced visits
+* FBO could view process as a cast of thousands all with their own systems
+* Only 10% only make it to full approval on the second visit. Most take the full 6 months to get approval
+* Seasonal approval could result in multi season long pre-approval
+* Can FBO refuse mobile devices - they should be able to for official controls
+* FVL report from approvals team seems like a work for not much value to the FVLs
+* FVL photographic evidence report requires a convoluted process of sending single pictures to your own mailbox - can be upto 100 pictures
+* FVLs send letter to LA following an advisory visit
+* **Most important fix** - forms, and specifically the report
 
 **Jose Ruiz - FVL (FSA)**
 
 ### FBO
 
-
+* Roles 
+ > End-to-end Approvals
+> Portfolio Lead, Animal By Products
+> Official Controls
+* FVC inter-approval visit is done at the discretion of the FVL 
+* FBO tells you they are ready, but they are not
+> eg, structure is not 
+* FBO can be hard to contact - not responsive
+> not office-based: AO chases on request and behalf
+* Monthly report or fortnightly report? 
+* Jose only takes pictures and then writes up a report the next day. No other note taking is used - requires good short term memory
+* Photo transfer is time consuming
+* Visit Kit: Phone, computer, light meter app on phone, thermometer probe
+* Confirms visit with email to FBO even though arranged via phone call (quicker) 
+* Magic wand - fix the photo report
 
 ## FBO Survey
 
