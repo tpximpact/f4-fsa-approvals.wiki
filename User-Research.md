@@ -1,6 +1,6 @@
-## User interviews 
+# User interviews 
 
-### FSA 
+## FSA interviews 
 
 **Daniel Smith - Approvals and Registrations Lead (FSA)**
 
@@ -76,8 +76,6 @@
 
 **Jose Ruiz - FVL (FSA)**
 
-### FBO
-
 * Roles (End-to-end Approvals, Portfolio Lead, Animal By Products, Official Controls)
 * FVC inter-approval visit is done at the discretion of the FVL 
 * FBO tells you they are ready, but they are not, eg, structure is not 
@@ -88,6 +86,14 @@
 * Visit Kit: Phone, computer, light meter app on phone, thermometer probe
 * Confirms visit with email to FBO even though arranged via phone call (quicker) 
 * Most important fix - fix and improve the photo report
+
+## FBO
+
+**Ansar Ali - (FBO - Khanjra International Whole Foods)**
+
+**Tom - (FBO - D and J Thomas Butchers)**
+
+
 
 ## FBO Survey
 
