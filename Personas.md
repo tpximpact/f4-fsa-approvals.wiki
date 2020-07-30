@@ -10,49 +10,52 @@ OPTIONAL - INSERT PERSONA GRID IMAGE
 
 ## Cassandra - Approvals and registration Lead
 
-About
+**About**
 
 * 
 
-Context, skills and Technology 
+**Context, skills and Technology **
 
 * Home based
 * Communicates mostly by video conference, phone calls and email
 * Good understanding of MS Office 
 
-Needs & Goals
+**Needs & Goals**
 
-* Intelligence sharing 
-* Good relationship with Field Ops 
-* Needs a single source of truth 
-* Needs good metrics to track Approvals performance and effectiveness 
+* We need to provide a 'am I ready to apply' function
+* Intelligence sharing is a key part of my role
+* A good relationship with Field Ops is important
+* I needs a single source of truth 
+* I needs good metrics to track Approvals performance and effectiveness to share within the FSA
 
-Pain Points
+**Pain Points**
 
 * I often feel that there is a disconnect between audit and approvals 
-* 
+* I worry about the wider risk and cost to FBOs if there is a mistake approval number allocation
 
 ## Derek - Approvals and registration coordinator
 
-About
+**About**
 
 * 
 
-Context, skills and Technology 
+**Context, skills and Technology **
 
 * Home based
 * Communicates mostly by video conference, phone calls and email
 * Good understanding of MS Office 
 
-Needs & Goals
+**Needs & Goals**
 
-* 
-* A good audit trail 
+* I need to be able to easily run reports on many aspects of the Approvals process
+* I need a good audit trail if FBOs
+* I need to keep the letter templates up to date 
 
-Pain Points
+**Pain Points**
 
 * The approvals log 
-* Maintaining templates 
+* Maintaining the letter templates is a challenge, it feels like they need updating every couple of weeks
+* The letter templates have no version control and things can be hard to keep track of 
 * Manual provisioning of numbers - this should be automatic 
 * Reporting changes every month, no narrative or consistent measurable numbers
 
@@ -75,53 +78,62 @@ Pain Points
 
 **Needs & Goals**
 
-* 
+*  
 
 **Pain Points**
 
+* The approvals log  
 * Approval number allocation is a risk with potentially costly consequences 
 * Reliance on Field Ops and Audit
 * Lots of manual trawling through spreadsheets
 * Having to input the same data multiple times into different systems 
-* 
+
 
 ## Rodney - Field Veterinary Leader (FVL)
 
-About
+**About**
 
 * 
 
-Context, skills and Technology 
+**Context, skills and Technology **
 
 * Remote home based sometimes, but mostly out performing FVL duties 
 * Connectivity can be an issue in rural locations 
 * Communicates mostly by phone
 * Good understanding of MS Office 
 * Has to use a workaround for getting photos into OneDrive
+* I am comfortable using a digital camera and light meter, although I often just use an app on my phone, and a thermometer probe
+ 
+**Needs & Goals**
 
-Needs & Goals
+* I need FBOs to be ready for the inspection otherwise it wastes my time
+* I need all the documentation to be easily available so that I am prepared for inspecting the FBO
 
-*
+**Pain Points**
 
-Pain Points
-
-* Time poor
-* Managing photos and completing the Photo Evidence Report
+* Time poor and I have other competing priorities on my time
+* We can be viewed as just another 'government inspector' and this can make our role challenging. It looks like we are not joined up
+* Managing photos and completing the Photo Evidence Report can be very time consuming - sometimes One Drive does not work and I have to email photos to myself
+* The inspection report can be unwieldily and much of it is often not relevant
+* Advisory visits are an additional responsibility 
+* FBOs are not always ready to be inspected and it is waste of our time when they haven't even finished building 
+* FBOs will sometimes not allow mobile devices on site, this makes our job more difficult
+* FBOs can be hard to get hold of, making arranging inspections more time consuming that it needs to be
 
 ## Raquel - Food Business Operator (FBO)
 
-About
+**About**
 
 * 
 
-Context, skills and Technology 
+**Context, skills and Technology **
 
 *
 
-Needs & Goals
+**Needs & Goals**
 
 *
 
-Pain Points
+**Pain Points**
 
 *
