@@ -29,7 +29,8 @@ Needs & Goals
 
 Pain Points
 
-* Feels there is a disconnect between audits and approvals 
+* I often feel that there is a disconnect between audit and approvals 
+* 
 
 ## Derek - Approvals and registration coordinator
 
