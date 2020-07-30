@@ -31,10 +31,10 @@
 
 **Users**
 
-* [User Story Segments](user-segments)
+* [User Story Segments](user-story-segments)
 * [Personas](personas)
 * [User needs](user-needs)
-* [Challenges and opportunities](Challenges-and-opportunities)
+* [Challenges and opportunities](challenges-and-opportunities)
 * [User research](user-research)
 
 **Interaction**
