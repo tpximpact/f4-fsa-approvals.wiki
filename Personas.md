@@ -14,7 +14,7 @@ OPTIONAL - INSERT PERSONA GRID IMAGE
 
 * 
 
-**Context, skills and Technology **
+**Context, skills and Technology**
 
 * Home based
 * Communicates mostly by video conference, phone calls and email
@@ -39,7 +39,7 @@ OPTIONAL - INSERT PERSONA GRID IMAGE
 
 * 
 
-**Context, skills and Technology **
+**Context, skills and Technology**
 
 * Home based
 * Communicates mostly by video conference, phone calls and email
