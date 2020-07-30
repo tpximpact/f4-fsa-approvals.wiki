@@ -1,5 +1,7 @@
 # User interviews 
 
+User fall into three broad groups, FSA office staff (Approvals team, finance), Field staff (FVL, FVCs) Food Business Operators (FBO). 
+
 ## FSA interviews 
 
 **Daniel Smith - Approvals and Registrations Lead (FSA)**
