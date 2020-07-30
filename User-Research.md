@@ -2,6 +2,35 @@
 
 ### FSA 
 
+**Daniel Smith - Approvals and Registrations Lead (FSA)**
+
+* Intelligence sharing is important
+* Relationship between field ops and Approvals is important
+* Follow up on getting their own field ops vets 
+* We take the role of “Am I ready to apply”
+* Standard approval ID for registers
+* Internal process needs to be improved 
+* We track time from inspection to issue 
+* Disconnect between audits and approvals 
+* Consider data standards - look into how can be adopted by LA
+* Conditional logic would be useful for streamlined inspection forms for FVLs
+* Segmentation 
+* Notification improvements would help FBOs
+* Need a single source of truth
+
+**Aleksandra Fleck - Approvals and Registrations Coordinator (FSA)**
+
+
+
+**Tracy Ostle (FSA) - Approvals and Registration Support Officer (FSA)**
+
+**Richard Bestwick - Approvals and Registration Support Officer (FSA)**
+
+**Joanne Rodgers (FSA) - Approvals and Registration Support Officer (FSA)**
+
+**Henrieta Bernardi - FVL Head of Approvals process (FSA)**
+
+**Jose Ruiz - FVL (FSA)**
 
 ### FBO
 
