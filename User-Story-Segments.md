@@ -2,4 +2,4 @@
 
 A recap of priority user segments identified for research, based on stakeholder mapping.
 
-INSERT USER SEGMENTS MAP
+![Uploaded file](uploads/Approvals_Story_Mapping.jpg)
