@@ -20,7 +20,13 @@
 
 **Aleksandra Fleck - Approvals and Registrations Coordinator (FSA)**
 
-
+* Manual provisioning of numbers - this should be automatic 
+* Audit trail would be useful - not making this association or no perceived benefit for transferring between competent authorities 
+* Reporting changes every month, no narrative or consistent measurable numbers
+* Self-organising FVLs
+* Updating letter templates every few months seems like a lot (vets make recommendations as well as policy) 
+* Change process for templates could be more robust - no version control (who is sign-off) 
+* **Magic wand** - approvals log and template generator
 
 **Tracy Ostle (FSA) - Approvals and Registration Support Officer (FSA)**
 
