@@ -78,21 +78,16 @@
 
 ### FBO
 
-* Roles 
- > End-to-end Approvals
-> Portfolio Lead, Animal By Products
-> Official Controls
+* Roles (End-to-end Approvals, Portfolio Lead, Animal By Products, Official Controls)
 * FVC inter-approval visit is done at the discretion of the FVL 
-* FBO tells you they are ready, but they are not
-> eg, structure is not 
-* FBO can be hard to contact - not responsive
-> not office-based: AO chases on request and behalf
+* FBO tells you they are ready, but they are not, eg, structure is not 
+* FBO can be hard to contact - not responsive - not office-based: AO chases on request and behalf
 * Monthly report or fortnightly report? 
 * Jose only takes pictures and then writes up a report the next day. No other note taking is used - requires good short term memory
 * Photo transfer is time consuming
 * Visit Kit: Phone, computer, light meter app on phone, thermometer probe
 * Confirms visit with email to FBO even though arranged via phone call (quicker) 
-* Magic wand - fix the photo report
+* Most important fix - fix and improve the photo report
 
 ## FBO Survey
 
