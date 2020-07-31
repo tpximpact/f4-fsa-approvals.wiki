@@ -130,12 +130,18 @@ OPTIONAL - INSERT PERSONA GRID IMAGE
 
 **Context, skills and Technology **
 
-*
+* Struggles with computers and IT
+* Prefers to call rather than use email
 
 **Needs & Goals**
 
-*
+* Needs Approval to operate, but also sees it as a 'badge of honour' and a marketing tool
+* Wants a good relationship with the FSA
+* Needs the Approval process to happen at a sensible and practical pace
+* Needs someone to call for help at the FSA
 
 **Pain Points**
 
-*
+* No segmentation or differentiation between large and small FBOs
+* Complexity of paper work (application and supporting docs) - needed to bring in a consultant
+* Language used in guidance is not clear, wants better links to relevant sections of the MIG
