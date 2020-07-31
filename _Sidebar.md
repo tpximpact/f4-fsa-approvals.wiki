@@ -36,6 +36,7 @@
 * [User needs](user-needs)
 * [Challenges and opportunities](challenges-and-opportunities)
 * [User research](user-research)
+* [User story mapping](user-story-mapping)
 
 **Interaction**
 * [User Journeys](user-journeys-comparison)
