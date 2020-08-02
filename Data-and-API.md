@@ -1,4 +1,5 @@
 To assist in the understanding of what system is best suited, the following API diagrams illustrate the data interactions of the approvals team.
+[Link to API Sketches](https://notbinary.github.io/fsa-approvals/)
 
 These provide a hypothetical API that would serve the purposes of the approvals team, and how that data would interact with the wider FSA.  These should not be taken as a proposed system specification for development, only to inform what a system would need to do, and what data stores it would need to interact with.  The difference between the hypothetical architecture and a real one will be mentioned where appropriate.
 
