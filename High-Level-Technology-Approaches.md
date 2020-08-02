@@ -34,7 +34,7 @@ Pros:
 + Can be developed without significant technical expertise
 + Faster initial development
 + Visual 'Drag and Drop' builder means non-technical product owners can develop solution themselves, reducing technical translation effort
-+ Platform concerns are handled by the product
++ Platform concerns around maintenance and reliability are the responsibility of the product.
 
 Cons:
 - Specifying precise business logic is usually the key area of complexity in a large software project, not the act of writing code itself
