@@ -20,7 +20,11 @@ In many cases, an event is a marker that something _should_ be done, by a specif
 * A completed on date after the due by date indicates that a task was performed late
 Capturing this form of data allows for KPIs to be obtained for FSA approval related activities to any level of granularity.
 
-![API Interaction](https://user-images.githubusercontent.com/4345596/89120019-7a52d880-d4aa-11ea-9f01-9cd591f44d48.jpg)
-_Fig 2: The manner in which the approvals team interacts with the API_
+![API Interaction](https://user-images.githubusercontent.com/4345596/89120098-5e036b80-d4ab-11ea-9a95-45139af3d204.jpg)
+_Fig 2: The manner in which the approvals team interacts with the API, and what 'API' means_
 
 Given this hypothetical event model, the use of the API by the approvals team can be understood with three simple interactions.  Creation, Updating and Reading of events.  A user might create an event to describe an activity that needs to be done, update it to assign it, update it to complete it, meanwhile reading the events to determine what work they need to be undertaking.
+
+Figure 2 also explains what is meant by **API** in this document.  There is an implicit assumption that core FSA information can be created, updated and read automatically.  Since any activity performed by the approvals team will inherently involve updating various resources, such as marking a 'conditionally approved' establishment as 'fully approved', any digital system would need to be able to interact with those resources on the user's behalf.
+
+This refers to data that is currently held in **E&P**, and the **SIR** system as a whole.  Potential strategies for interacting with this data are discussed later, but for now, this is considered to be available to the approvals team via the hypothetical API.
