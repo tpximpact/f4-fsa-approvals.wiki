@@ -1,11 +1,11 @@
-Food Standards Agency. 12 August 2020. [Supporting presentation](https://docs.google.com/presentation/d/15k1KSYSjasEzrmyCcjpWix_XU05AojpVfy9pKD8E9N4/edit?usp=sharing).
+Food Standards Agency. 12 August 2020. [Supporting presentation]().
 
 1. [What was the initial problem you were asked to look into?](#what-was-the-initial-problem-you-were-asked-to-look-into)
-2. [Align stakeholders around the definition of the problem and recommendations.](#Align stakeholders around the definition of the problem and recommendations)
-3. [Identify all of the service users and their experience of the current service (where one exists).](#Identify all of the service users and their experience of the current service (where one exists).)
-4. [Identify the key service challenges and opportunities for better meeting user needs](#Identify the key service challenges and opportunities for better meeting user needs)
-5. [Identify key areas of focus for the next phase of work](#Identify key areas of focus for the next phase of work)
-7. [Demonstrate how the team has worked together using agile methods and the learning from this](#Demonstrate how the team has worked together using agile methods and the learning from this)
+2. [Align stakeholders around the definition of the problem and recommendations.](#align-stakeholders-around-the-definition-of-the-problem-and-recommendations)
+3. [Identify all of the service users and their experience of the current service (where one exists).](#identify-all-of-the-service-users-and-their-experience-of-the-current-service-where-one-exists)
+4. [Identify the key service challenges and opportunities for better meeting user needs](#identify-the-key-service-challenges-and-opportunities-for-better-meeting-user-needs)
+5. [Identify key areas of focus for the next phase of work](#identify-key-areas-of-focus-for-the-next-phase-of-work)
+6. [Demonstrate how the team has worked together using agile methods and the learning from this](#demonstrate-how-the-team-has-worked-together-using-agile-methods-and-the-learning-from-this)
 
 ***
 

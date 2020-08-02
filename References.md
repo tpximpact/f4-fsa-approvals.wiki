@@ -14,11 +14,6 @@
 | [FSA **SIR Report** - Final Draft - 1 Jul 2019](https://drive.google.com/open?id=1N9MwWx1v7zqIBwXOJWgyHHseDyQSSH6f) | GDPR assessment of SIR database, including related systems, data tables and entity relationship diagrams | BDO                         |
 | [**FSA IT Services and Applications**](https://drive.google.com/open?id=1a_0gipiak1gfUjSqXU5CpdVZmiZA5xTX) Aug 2019 | Index of FSA applications by service                         | FSA ODD       |
 
-## Revenue & Finance
-| Reference | Notes | Source |
-| --------- | ----- | ------ |
-|           |       |        |
-
 ## Reporting
 |      |      |      |
 | ---- | ---- | ---- |

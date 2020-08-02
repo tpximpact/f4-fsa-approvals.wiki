@@ -1,4 +1,4 @@
-## {Full Retrospective Date}
+## 12 August 2020
 
 ## Actions
 
