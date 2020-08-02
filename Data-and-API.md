@@ -33,3 +33,44 @@ This refers to data that is currently held in **E&P**, and the **SIR** system as
 
 ![Example use of API diagram](https://user-images.githubusercontent.com/4345596/89120252-c010a080-d4ac-11ea-9d58-4316c3f78491.jpg)
 _Fig 3: An example use of the API to manage a set of activities_
+
+To make it clearer, Figure 3 illustrates how this API could be used to model a set of activities.
+
+### 1
+**The FBO submits the application**
+```
+POST /applications
+{
+  "createdBy": "Acme Meat Ltd.",
+  "formData": {
+    ...The form data from the user-facing application
+  },
+  "documents": {
+    "floorPlan": "/path/to/document/in/fileshare"
+  }
+}
+
+Response
+{
+  "events": [
+  {
+    "type": "FBO Submitted Application",
+    "createdAt": "2020-08-02"
+    "createdBy": "Acme Meat Ltd.",
+    "formData": {
+      ...The form data from the user-facing application
+    },
+    "documents": {
+      "floorPlan": "/path/to/document/in/fileshare"
+    }
+  ]
+}
+```
+First, an event is created in the system signifying that a separate system - the user-facing applications system - has finished the application process from an FBO.  The data is handed into this approvals API, so that the exact data from the initial form can be persisted and recalled.
+
+### 2
+***It is assigned to an approvals officer***
+POST /events
+{
+  
+}
