@@ -46,8 +46,8 @@
 **Technology**
 
 * [Technology Overview](technology-overview)
-* [Goals](technology-goals)
-* [Proposals](technology-proposals)
+* [Potential Approaches](High-Level-Technology-Approaches)
+* [Data and API](Data-and-API)
 
 **Prototyping**
 
