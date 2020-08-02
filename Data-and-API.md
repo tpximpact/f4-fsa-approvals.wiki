@@ -28,3 +28,8 @@ Given this hypothetical event model, the use of the API by the approvals team ca
 Figure 2 also explains what is meant by **API** in this document.  There is an implicit assumption that core FSA information can be created, updated and read automatically.  Since any activity performed by the approvals team will inherently involve updating various resources, such as marking a 'conditionally approved' establishment as 'fully approved', any digital system would need to be able to interact with those resources on the user's behalf.
 
 This refers to data that is currently held in **E&P**, and the **SIR** system as a whole.  Potential strategies for interacting with this data are discussed later, but for now, this is considered to be available to the approvals team via the hypothetical API.
+
+## Example of API Use
+
+![Example use of API diagram](https://user-images.githubusercontent.com/4345596/89120252-c010a080-d4ac-11ea-9d58-4316c3f78491.jpg)
+_Fig 3: An example use of the API to manage a set of activities_
