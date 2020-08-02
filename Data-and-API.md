@@ -1,4 +1,4 @@
-To assist in the understanding of what system is best suited, the following API diagrams illustrate the data interactions of the approvals team.
+To assist in the understanding of how a system could be modelled, the following API diagrams illustrate the proposed data interactions of the approvals team against an API.
 [Link to API Sketches](https://notbinary.github.io/fsa-approvals/)
 
 These provide a hypothetical API that would serve the purposes of the approvals team, and how that data would interact with the wider FSA.  These should not be taken as a proposed system specification for development, only to inform what a system would need to do, and what data stores it would need to interact with.  The difference between the hypothetical architecture and a real one will be mentioned where appropriate.
@@ -8,6 +8,8 @@ The paths under the name 'Core' refer to endpoints that would need to be populat
 
 * Assigning an FVL to an FBO, where the FVL person record is currently stored in SIR.  Regardless of where this data is stored, a central concept of an assignable 'user' is a good practice, whether this is an ID of an SIR record, or a Microsoft Account via Office 365.
 * Creating and updating an establishment from the approvals data.  Again, this data could be in E&P or a replacement system.  Regardless of where core data is stored, the ability to external systems such as the approvals system to update it automatically is imperative for reducing the duplication of data and data entry effort.
+
+The models referenced by the core endpoints are linked to the corresponding entries in the FSA data standards, or to the E&P/SIR tables that they are currently stored in.
 
 ## Events
 
