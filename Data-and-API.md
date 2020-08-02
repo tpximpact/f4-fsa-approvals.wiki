@@ -50,8 +50,9 @@ POST /applications
   }
 }
 
-Response
+Response (Application entity)
 {
+  "id": "1234",
   "events": [
   {
     "type": "FBO Submitted Application",
@@ -70,7 +71,95 @@ First, an event is created in the system signifying that a separate system - the
 
 ### 2
 ***It is assigned to an approvals officer***
-POST /events
+
+Next, an approvals officer is assigned to the case.  How this is structured depends on what the proposed system would need to do, and has not been modelled.  For example, an off-the-shelf system will have its own concept of how tasks are assigned.  Whether an individual is assigned to an event, or to the entire application as a 'case manager' would depend on requirements.
+
+### 3, 4, 5
+***Background Checks***
+The first set of events that need to take place.  There are multiple ways this could be handled.  The API could simply create these events automatically, and notify the relevant teams.  Alternatively, the assigned officer could create these manually.
+
+```
+POST /applications/1234/event
 {
-  
+  "type": "Perform Financial Checks"
+  "assignedTo": "Financial Team"
 }
+```
+
+### 6
+***Financial Checks Performed***
+The completion of one of these checks
+
+```
+PUT /events/5678 (The financial checks event created above)
+{
+  "completedOn": "2020-08-02",
+  "financialInformation": {
+    "document1": "/path/to/document/in/fileshare"
+  }
+}
+```
+
+As checks are completed, these could be marked off as complete, either directly by the team in question or by the assigned officer in response to an email.  The completion of all three checks successfully is required to move to item #7, which could also be automatically performed by the API once all checks have passed.  
+
+### 7, 8, 9
+***FVL Assigned Event***
+```
+POST /applications/1234/event
+{
+  "type": "FVL Assigned To FBO",
+  "fvlIdentifier": "id-of-fvl-in-core-system"
+}
+
+POST /applications/1234/event
+{
+  "type": "FVL Contacted FBO",
+  "assignedTo": "id-of-fvl-in-core-system"
+  "dueBy": "2020-08-12" (now plus ten days)
+}
+```
+The creation of these events could again be automatic, if a valid FVL could be automatically assigned.  Sending notification emails to Hod & FieldOps would certainly be a candidate for automation.
+
+### 10
+***First FVL Visit Scheduled***
+```
+PUT /events/8765 (The FVL Contacted FBO event above)
+{
+  "completedOn": "2020-08-10"
+}
+
+POST /applications/1234/event
+{
+  "type": "FVL Visit 1",
+  "dueBy": "2020-08-20",
+  "assignedTo": "id-of-fvl-in-core-system"
+}
+```
+The FVL contacts the FBO within the expected time, and marks the previous event as completed.  A new event is created to mark that the FVL is due to visit the FBO by the allocated date.
+
+## Overview
+Looking at the proposed workflow above, the opportunity for reporting, automated notifications, and state management is much more robust than before.  Determining the 'state' of an application becomes simple, e.g.
+
+| Stages | State |
+|--------|-------|
+|1-3| Application Received |
+|3-6| Performing Financial Checks |
+|6-10| FVL Assigned |
+|10-*| Waiting for first visit |
+
+The ability to automatically calculate the elapsed time between two events enables automatically determining various durations, e.g.
+
+**Duration 1:** How long did the background checks take to complete?
+**Duration 2:** How long did the FVL take to arrange the first visit?
+
+At any point, a user could query the API like the following:
+```
+GET /events?assignedTo=me&dueBefore=2020-08-07&completed=false
+```
+To retrieve all assigned events assigned to themselves that are incomplete, and due within the next week.  
+
+An approvals officer could query like the following:
+```
+GET /events?applicationId=1234&dueBefore=2020-08-07&completed=false
+```
+To retrieve all events for an application they are tracking that are incomplete, to determine if any assigned tasks need to be chased.
