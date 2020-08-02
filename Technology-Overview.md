@@ -1,4 +1,11 @@
-The process for an FBO application and approval relies heavily on manual activities, data entry into electronic systems, spreadsheets and emails.
+The process for an FBO application and approval relies heavily on manual activities, data entry into electronic systems, spreadsheets and emails.  This section of the wiki
+
+* Examines the current data operations that are performed
+* Discusses possible technical approaches - [Link](https://github.com/notbinary/fsa-approvals/wiki/High-Level-Technology-Approaches)
+* Proposes a [demonstration API](https://notbinary.github.io/fsa-approvals/) to discuss the form of data that _should_ be captured - [Link](https://github.com/notbinary/fsa-approvals/wiki/Data-and-API)
+* Provides examples of existing log entries to demonstrate those benefits - [Link](https://github.com/notbinary/fsa-approvals/wiki/Example-Data-Reformat)
+* Discusses application statuses from the perspective of automation & data - [Link](https://github.com/notbinary/fsa-approvals/wiki/Technology---Workflow-&-Statuses)
+* Provides technical recommendations for further consideration - [Link](https://github.com/notbinary/fsa-approvals/wiki/Future-Technology-Recommendations)
 
 # FBO Application (Paper/Email)
 The initial stream of information for an approval by an FBO is via an application, which is a paper form, submitted either via post or email.  Either way, any following digitisation of this information (into related systems or spreadsheets) is done manually by the approvals team.
