@@ -1,6 +1,4 @@
-This document will outline the potential solutions for storing and tracking FBO applications, and activities relating to approved FBOs.  It will illustrate the benefits and risks of each solution, along with what decisions would need to be made to determine suitability of a solution.
-
-Roughly speaking, any solution will fall into one of three categories:
+Roughly speaking, any solution will fall into some combination of three categories:
 1. Bespoke software solutions
 2. No-code solutions, e.g. using K2 or PowerApps
 3. Off the shelf (OTS) products
@@ -10,18 +8,19 @@ It would not be necessary to have one category for the entire technical solution
 There are some general pros and cons for each category, regardless of area.
 
 ### Bespoke software solutions
+This approach involves developing a software product from scratch, typically using some form of software 'framework' that fits the problem.
 
 Pros:
-+ Tailored to the exact problem being solved
-+ Gives a more streamlined experience
-+ Better able to adapt to non-ideal requirements, e.g. legacy applications
++ Tailored to the exact problem being solved, and the exact data structures
++ Potential for a more streamlined experience
++ Better able to adapt to non-ideal requirements, e.g. supporting legacy applications or data stores
 + Better able to handle changing requirements over time, e.g. data changes
 
 Cons:
-- Requires development of a technical strategy, e.g. cloud, framework, language, database
+- Requires development of an organisational technical strategy, e.g. cloud, framework, languages, database technologies
 - Requires work to maintain solution, e.g. devops, on call developers
 - Expensive to develop
-- Expertise needed in specifying, managing and running software projects
+- Expertise needed in specifying, managing and running software projects, hiring software developers
 
 Suitability:
 + Where there is a problem an existing product does not solve
@@ -29,25 +28,26 @@ Suitability:
 + Where the solution should be closely tailored to the problem
 
 ### No code solutions
+This solution involves products that allow building a semi-bespoke solution, using a workflow oriented platform.  These approaches usually involve visual 'flow diagram' based builders, and 'connectors' to interact with existing systems.
 
 Pros:
 + Can be developed without significant technical expertise
 + Faster initial development
-+ Visual 'Drag and drop' builder means non-technical product owners can develop solution themselves, reducing technical translation effort
++ Visual 'Drag and Drop' builder means non-technical product owners can develop solution themselves, reducing technical translation effort
 + Platform concerns are handled by the product
 
 Cons:
-- Business logic is usually the key area of complexity in a large software project, not code
+- Specifying precise business logic is usually the key area of complexity in a large software project, not the act of writing code itself
 - Tools and practices around software, e.g. data migrations, testing & error handling are not commonly featured
-- Vendor lock in
-- Visual Logic Editors are not as well suited as code for modelling complex logic, as they have to account for 2D layout
+- Vendor lock in for the data and/or logic, resulting in potential expense when asking the vendor for assistance, or hiring specialists.
+- Visual Logic Editors are not as well suited as code for modelling highly complex logic, and will become more complex than the equivalent codebase
 
 Suitability:
-+ Where the problem being solved is likely to need several iterations (like code)
-+ Where the problem is low complexity, involving simple processes and workflows
-+ Where the problem can be solved by connecting existing products via decision trees
++ Where the problem is low complexity and/or well understood, involving simple processes and workflows
++ Where any complex or non-suitable part of the problem can be solved by connecting a different product
 + For prototyping by non-technical users
 + For low-throughput applications where performance is not a concern
++ Where the risks of vendor lock in are well understood, and not a concern
 
 ### Off the shelf products
 
@@ -60,15 +60,16 @@ Pros:
 
 Cons:
 - Vendor lock in
-- Can sometimes be modelled in too generic a manner, causing issues with business specific processes.  E.g. your process must fit their product, rather than the other way round.
-- Can be expensive to extend, even trivially.
+- Can sometimes be modelled in too generic a manner, causing issues with fitting a business specific processes
+- Can be expensive or impossible to extend, even trivially
 
 Suitability:
-- Where the problem being solved is common
+- Where the problem being solved closely fits an existing product
 - Where there is not an appetite for developing a bespoke solution
 - Where the product would integrate well into the company IT strategy
-- Where the product and vendor is trusted
-- Where any additional functionality needed is relatively low, and can be added to the product
+- Where the product and vendor is trusted to provide support for the product
+- Where the product is trusted to be higher value for money than the bespoke approach
+- Where any custom functionality needed is relatively low, and can be added to the product if needed
 
 ***
 
