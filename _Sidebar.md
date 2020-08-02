@@ -31,13 +31,14 @@
 
 **Users**
 
-- [User Segments](user-segments)
-- [Personas](personas)
-- [User needs](user-needs)
-- [Journeys](user-research)
+* [User research](user-research)
+* [Personas](personas)
+* [User Story Segments](user-story-segments)
+* [User needs](user-needs)
+* [Challenges and opportunities](challenges-and-opportunities)
+* [User story mapping](user-story-mapping)
 
 **Interaction**
-
 * [User Journeys](user-journeys-comparison)
 * [Tools](Tools)
 * [Information Requirements](Information-flow)
