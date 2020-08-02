@@ -84,11 +84,11 @@ For example, case management is often very similar from business to business, in
 * Which of our processes are not available out of the box?
 * Can the processes be built in external systems and fed into the tool in question?
 
-For example, in Microsoft Dynamics the following entities are available with REST APIs
+For example, in Microsoft Dynamics (just one example of a CRM/Case Management System) the following entities are available with REST APIs
 * [Account](https://docs.microsoft.com/en-us/dynamics365/customer-engagement/web-api/account?view=dynamics-ce-odata-9) - An entity representing a business
 * [Contact](https://docs.microsoft.com/en-us/dynamics365/customer-engagement/web-api/contact?view=dynamics-ce-odata-9) - An entity representing a person
 
-Since both of these entities have a uniquely identifiable value, information or processes that are not possible to store in Dynamics could be handled in bespoke systems referencing those IDs.
+Since both of these entities have a uniquely identifiable value, information or processes that are not possible to store in Dynamics could be handled in bespoke systems referencing those IDs.  However, Dynamics and other CRMs are usually aimed at a more typical sales-driven business, so the amount of extra functionality could involve significant development effort.
 
 In contrast, systems that handle data capture and storage are better modelled as bespoke systems as there is maximum control over how the data is validated, stored and presented.  For example, an FBO application could end in a bespoke web application storing the data in a related database.  It could expose the application data via a REST API to allow any interested system to retrieve it.
 
