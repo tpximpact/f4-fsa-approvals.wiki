@@ -16,8 +16,7 @@ In addition to the above, an approval involves interactions with many teams or s
 
 # Summary
 The core issues with the data stores and processes above are that:
-1. The stores cannot be easily connected, e.g. automating data entry between a spreadsheet and E&P is not easy
-2. The data moves between unstructured and structured formats frequently, requiring a human manual re-shaping it at various points. Examples are:
-From the information in an email into an approvals log entry, and from an approvals log entry, into an E&P form.
-3. State management of an approvals log entry is being performed by a human
-4. It is hard to build a picture of the entire lifecycle of one entry in the approvals log
+* The stores cannot be easily connected, e.g. automating data entry between a spreadsheet and E&P is not easy
+* The data moves between unstructured and structured formats, or incompatible formats frequently, requiring human data entry. 
+* State management of an approvals log entry is being performed by a human
+* It is hard to build a picture of the entire lifecycle of one entry in the approvals log from an auditing perspective
