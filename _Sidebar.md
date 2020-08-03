@@ -36,7 +36,7 @@
 * [User Story Map](user-story-map)
 * [User needs](user-needs)
 * [Challenges and opportunities](challenges-and-opportunities)
-* [User story mapping](user-story-mapping)
+* [Prototype story mapping](prototype-story-mapping)
 
 **Interaction**
 * [User Journeys](user-journeys-comparison)
