@@ -31,7 +31,7 @@
 
 **Users**
 
-* [User research](user-research)
+* [Approvals research](approvals-research)
 * [Personas](personas)
 * [User Story Segments](user-story-segments)
 * [User needs](user-needs)
