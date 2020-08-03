@@ -35,7 +35,6 @@
 * [Personas](personas)
 * [User Story Map Segments](user-story-map-segments)
 * [User needs](user-needs)
-* [Challenges and opportunities](challenges-and-opportunities)
 * [Prototype story mapping](prototype-story-mapping)
 
 **Interaction**
