@@ -1,1 +1,31 @@
-... add methodology
+### Research methods 
+
+
+### Method
+
+The method was depth 1 on 1 remote interviews.
+
+However, due to challenges in finding time with FBOs we also used a survey [LINK]. 
+
+The original research plan[LINK] provides further detail on session structure and content.
+
+### Interview scripts 
+
+Discussion guides [Link]
+
+About Personas 
+
+Personas are behavioural archetypes that illustrate fictional individuals from key user segments. They are evidence driven, combining insights from across all research participants within a segment and are not a representation of any one individual.
+
+Design Personas capture
+
+* Personal profile, role, attitudes and behaviours
+* Tools, skills and context of use
+* Tasks, motivations and goals
+* Key pain points and barriers with the task, tool or service
+
+Personas are intended as a design tool and reference point, to support and inform a user centric approach to solving key service challenges. By keeping the attributes of different audience groups visible and front of mind, the design and service team can ensure they remain focused on end user realities and goals. They inform and support reflective critique of work in progress (designs or builds).
+
+They should evolve as the project progresses and more is learned about each one and further sub-persona’s may emerge.
+
+
