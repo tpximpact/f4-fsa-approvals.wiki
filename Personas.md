@@ -4,10 +4,6 @@ These capture essential information about these users, their roles, skills, need
 
 Data was collected through **26** user interviews was used to compile representative user personas.
 
-The Persona grid below contains summary User Needs.
-
-OPTIONAL - INSERT PERSONA GRID IMAGE
-
 ## Cassandra - Approvals and registration Lead
 
 **Context, skills and Technology**
