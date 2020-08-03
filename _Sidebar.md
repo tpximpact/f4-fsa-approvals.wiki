@@ -33,7 +33,7 @@
 
 * [Approvals research findings](approvals-research-findings)
 * [Personas](personas)
-* [User Story Map Segments](user-story-map-segments)
+* [User story map segments](user-story-map-segments)
 * [User needs](user-needs)
 * [Prototype story mapping](prototype-story-mapping)
 
