@@ -8,9 +8,17 @@ INSERT IMAGE
 
 ### Using prototype scorecards
 
-In the Prototyping Phase, we are exploring ideas for improving the
+In the Prototyping Phase, we are exploring ideas for improving the Approvals service. 
 
-## Scoring
+Having investigated the end-to-end Approvals process and identified key areas that could be addressed in the short and medium-term, we are now taking a more detailed look into ways to improve how Approvals works and information is collected. 
+
+The prototype Scorecard is used to compare our new concepts with the way user needs are currently being delivered. The Scorecard is organised by user type and their approvals activities. 
+
+Approvals Scorecard
+
+The scorecard... **Link to scorecard**
+
+###  Scoring
 
 Scoring can be used to capture how people feel about the concepts in relation to the way things work now.
 Score | Description
