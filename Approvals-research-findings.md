@@ -4,7 +4,7 @@ User fall into three broad groups, FSA office staff (Approvals team, finance), F
 
 ## FSA interviews 
 
-**Daniel Smith - Approvals and Registrations Lead (FSA)**
+**Approvals and Registrations Lead (FSA)**
 
 * Intelligence sharing is important
 * Relationship between field ops and Approvals is important
@@ -20,7 +20,7 @@ User fall into three broad groups, FSA office staff (Approvals team, finance), F
 * Notification improvements would help FBOs
 * Need a single source of truth
 
-**Aleksandra Fleck - Approvals and Registrations Coordinator (FSA)**
+**Approvals and Registrations Coordinator (FSA)**
 
 * Manual provisioning of numbers - this should be automatic 
 * Audit trail would be useful - not making this association or no perceived benefit for transferring between competent authorities 
@@ -30,7 +30,7 @@ User fall into three broad groups, FSA office staff (Approvals team, finance), F
 * Change process for templates could be more robust - no version control (who is sign-off) 
 * **Most important fix** - approvals log and template generator
 
-**Tracy Ostle (FSA) - Approvals and Registration Support Officer (FSA)**
+**Approvals and Registration Support Officers (FSA)**
 
 * Approval numbers change seems arbitrary - build-up of legacy ways of working 
 * Confusion about authorisation and approved activities
@@ -41,18 +41,10 @@ User fall into three broad groups, FSA office staff (Approvals team, finance), F
 * Calendars and shared mailbox - arbitrary, discretionary and disconnected ways of managing workload / workflow
 * “continuity of operation” 
 * “Checking the paperwork” - what can be done upfront in the application process to make this easier for Approvals and/or FBOs?
-
-
-**Richard Bestwick - Approvals and Registration Support Officer (FSA)**
-
 * Approval number allocation is brittle and risky, with potential costly consequences
 * Audit outcomes are invisible to Approvals
 * Manual admin overload
 * Chasing up and monitoring timeliness is important
-
-
-**Joanne Rodgers (FSA) - Approvals and Registration Support Officer (FSA)**
-
 * Not as critical of the process, work around it 
 * Uses checklists and mailbox tagging to manage workload
 * Admin complexity
@@ -64,7 +56,7 @@ User fall into three broad groups, FSA office staff (Approvals team, finance), F
 * Very little interaction with LA
 
 
-**Henrieta Bernardi - FVL Head of Approvals process (FSA)**
+**FVL one**
 
 * FVC need same information as FVLs for unannounced visits
 * FBO could view process as a cast of thousands all with their own systems
@@ -76,7 +68,7 @@ User fall into three broad groups, FSA office staff (Approvals team, finance), F
 * FVLs send letter to LA following an advisory visit
 * **Most important fix** - forms, and specifically the report
 
-**Jose Ruiz - FVL (FSA)**
+**FVL two**
 
 * Roles (End-to-end Approvals, Portfolio Lead, Animal By Products, Official Controls)
 * FVC inter-approval visit is done at the discretion of the FVL 
@@ -91,11 +83,11 @@ User fall into three broad groups, FSA office staff (Approvals team, finance), F
 
 ## FBO
 
-**Ansar Ali - (FBO - Khanjra International Whole Foods)**
+**FBO one**
 
-**Tom - (FBO - D and J Thomas Butchers)**
+**FBO two**
 
-
+**FBO three**
 
 ## FBO Survey
 
