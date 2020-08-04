@@ -24,7 +24,7 @@ _Common needs to all Support Officers_
 
 * I need support FBOs with information so that I can help with their application decision
 * I need to work through Exemption criteria checklist and liaise with both FBO’s and LA’s so that I can establish if a premises requires approval.
-* I need to provide FBOs with the link to the application form.
+* I need to provide FBOs with the link to the application form so that they can apply
 * I need to update / store information in wisdom so that there is an up to date record for 10 years after they ceased operating.
 * I need to create a record in the Approvals log so that we have a record.
 * I need to scan and save the application form and supporting documents (Paper Application).
