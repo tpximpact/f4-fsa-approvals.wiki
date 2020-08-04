@@ -99,23 +99,23 @@ User fall into three broad groups, FSA office staff (Approvals team, finance), F
 **FBO two**
 
 * FSA approval perceived as a badge of honour
-* questioning whether the pain of the approval process is worth it
-* but is there really a choice between going for LA and FSA approval? 
+  * questioning whether the pain of the approval process is worth it
+  * but is there really a choice between going for LA and FSA approval? 
 * Segmentation: 
-* seek appropriate approval based on size of operator
-* “biased against small producers”
+  * seek appropriate approval based on size of operator
+  * “biased against small producers”
 * Contrast between Environmental Health / LA and FSA process (1 v 4 visits, afternoon vs 12 months)
 * Total cost of seeking approval - thousands
 * Complexity of application process - needed a consultant
-* paperwork
+  * paperwork
 * Poor attitude from FSA officers involved in approvals and audit
-* mentality is to punish and prosecute, not help or guide
+  * mentality is to punish and prosecute, not help or guide
 * Audit schedule clash with approvals process
 * Field Ops AM and OV 
-* good relationship with day-to-day
-* provide connection to approvals process
+  * good relationship with day-to-day
+  * provide connection to approvals process
 * Very low digital literacy
-* fully digital service is not sufficient
+  * fully digital service is not sufficient
 * Visit reports and instructions are clear
 
 **FBO three**
