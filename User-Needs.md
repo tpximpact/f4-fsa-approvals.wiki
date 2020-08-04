@@ -22,7 +22,7 @@ _Common needs to all Coordinator/Leads_
 ## As an Approvals and registration Support Officer I need:
 _Common needs to all Support Officers_
 
-* I need post FBOs with information to support their application decision
+* I need support FBOs with information so that I can help with their application decision
 * I need to work through Exemption criteria checklist and liaise with both FBO’s and LA’s so that I can establish if a premises requires approval.
 * I need to provide FBOs with the link to the application form.
 * I need to update / store information in wisdom so that there is an up to date record for 10 years after they ceased operating.
