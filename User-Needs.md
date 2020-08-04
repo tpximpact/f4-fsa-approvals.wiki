@@ -62,7 +62,9 @@ _Common needs to all Support Officers_
 ## As a Finance team member I need:
 _Common needs to all Support Officers_
 
-* 
+* I need to check financial history so that the application can proceed with the application.
+* I need to know that FBO requests an FSA advisory visit so that I can  raise and send an invoice to the FBO.
+* I need to collect payment and notify the Approvals Team so that they an notify the FVL that pre-payment is complete.
 
 ## As an Approvals panel member I need:
 _Common needs to all Approvals Panel member_
