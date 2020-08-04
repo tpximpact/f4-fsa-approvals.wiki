@@ -84,10 +84,52 @@ User fall into three broad groups, FSA office staff (Approvals team, finance), F
 ## FBO
 
 **FBO one**
+* Found the advisory visit valuable 
+* Found FSA approval and use of logo good for business - gives their customers confidence
+* FSA is seen as having value and has a good reputation
+* Was well prepared for the application
+* Went for approval even though he was possibly exempt
+* Fragmented exposure to different ‘govt people’
+* Thinks all FBO should be approved by the FSA
+* Most challenging part was physical space and building changes after FVL visit
+* Preferred email over login portal approach
+* Better links between the application form and the relevant parts of the MIG
+* Felt that not having an advisory visit made the application easier
 
 **FBO two**
 
+* FSA approval perceived as a badge of honour
+* questioning whether the pain of the approval process is worth it
+* but is there really a choice between going for LA and FSA approval? 
+* Segmentation: 
+* seek appropriate approval based on size of operator
+* “biased against small producers”
+* Contrast between Environmental Health / LA and FSA process (1 v 4 visits, afternoon vs 12 months)
+* Total cost of seeking approval - thousands
+* Complexity of application process - needed a consultant
+* paperwork
+* Poor attitude from FSA officers involved in approvals and audit
+* mentality is to punish and prosecute, not help or guide
+* Audit schedule clash with approvals process
+* Field Ops AM and OV 
+* good relationship with day-to-day
+* provide connection to approvals process
+* Very low digital literacy
+* fully digital service is not sufficient
+* Visit reports and instructions are clear
+
 **FBO three**
+
+* Date/Time to start operating should be on the application form 
+* Difference of approach between large and small business from the FSA
+* Language of the guidance - FSA guidance is thorough, but not always user friendly
+* Types of establishment was not clear to Stephen 
+* Vocal about wanting to be part of small abattoir community 
+* Wants branding for competitive advantage 
+* Likes being able to call the Approvals team
+* Can see the value in a portal 
+* Application form was a stumbling block - needed support and help in understanding what he needs to write 
+* Relationships are important to them. They feel like they are getting into a relationship with FSA
 
 ## FBO Survey
 
