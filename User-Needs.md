@@ -124,6 +124,5 @@ _Common needs to all Food Business Operators (FBO)_
 * I need my approval number so that I can start my approved activities.
 * I need to decided whether to re-apply so that I can start the Approvals application process again.
 * I need my approval certificate so that I can confirm my approval status.
-* I need to complete my satisfaction survey to I can help the FSA improve. 
-
+* I need to complete my satisfaction survey so that I can help the FSA improve.
 
