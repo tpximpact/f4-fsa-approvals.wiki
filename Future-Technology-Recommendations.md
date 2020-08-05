@@ -14,4 +14,14 @@ The ideal structure would be a system that tracks the approvals team workflow da
 
 Having central systems of record, with ability for external systems to read and write this data is key to avoiding data duplication across an organisation.
 
-# Adopting a central 'work management' system
+# Adopting a central 'work/case management' system
+The majority of the information that is handled by the approvals team relates to internal work activity.  Examples are: assisting in managing the case-load of an FVL, and ensuring that FBO interactions happen within their allocated time.
+
+The majority of the fields on the approvals spreadsheet are related to dates that events, e.g. an FVL visit, are due to happen.  Similarly, two time consuming reports, the HOD and FVL reports are primarily based around the numbers of application related work items being performed, and determining whether they are being performed on time.
+
+Any case management system that is capable of the following would negate the need to manually build these reports.
+* Tracking the time at which events happen
+* Allocating a unit of work to an FSA worker
+* Setting due dates for a piece of work
+* Tracking when the work was completed
+* Retrieving and reporting on the above data
