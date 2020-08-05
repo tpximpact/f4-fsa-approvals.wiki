@@ -86,8 +86,9 @@ The form of data that might be collected via the proposed API would be the follo
 }
 ```
 
-There are several benefits from this new structure.  First, the next task that is due (the 3 month visit), could be easily flagged or notified on by filtering on tasks assigned to the FVL, due within a certain time-frame, that are incomplete.  Automated reminders could be set based on this data.
+There are several benefits from this new structure.  
 
-Second, an exact view of the data at each point in time can be gathered, when every task was created, assigned and completed.
+1. The next task that is due (the 3 month visit), could be easily flagged or notified on by filtering on tasks assigned to the FVL, due within a certain time-frame, that are incomplete.  Automated reminders could be set based on this data.
+2. An exact view of the data at each point in time can be gathered, when every task was created, assigned and completed.
 
-Third, reporting on SLAs becomes trivial, as it is easy to see that the FVL to FBO first contact, and the report, were both completed well within their allocated times.  Again, reminders and report generation could easily be automated from this data.
+3. Reporting on SLAs becomes trivial, as it is easy to see that the FVL to FBO first contact, and the report, were both completed well within their allocated times.  Again, reminders and report generation could easily be automated from this data.
