@@ -33,8 +33,9 @@ Finally, data is published to [data.gov](https://data.gov.uk/), and to [data.foo
 # Summary
 The core issues with the data stores and processes above are that:
 * The stores cannot be easily connected, e.g. automating data entry between a spreadsheet and E&P is not easy
-* The data moves between unstructured and structured formats, or incompatible formats frequently, requiring human data entry. 
+* The data moves between unstructured/semi-structured formats, or incompatible formats frequently, requiring human data entry. 
 * State management of an approvals log entry is being performed by a human
+* Aggregation of information in the approvals log is done manually
 * It is hard to build a picture of the entire lifecycle of one entry in the approvals log from an auditing perspective
 
 The following documents will examine what data needs to be stored and read from the perspective of the approvals team with a view to reducing the duplication of data, and manual effort to maintain a view of an FBOs approval journey.  Limitations of the current technical architecture will be discussed, and the various technical options that are available to improve this system.
