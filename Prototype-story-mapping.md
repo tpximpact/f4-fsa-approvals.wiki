@@ -16,7 +16,7 @@ The prototype Scorecard is used to compare our new concepts with the way user ne
 
 Approvals Scorecard
 
-The scorecard... **Link to scorecard**
+The [Approvals Scorecard](https://docs.google.com/spreadsheets/d/1pNrzi7R8Y-i-LZKTSJ6BUGubo0PeD_WY8QqXtp2Vgjk/edit#gid=0) shows the current system against the Data Model, the Workflow, the Case Management Prototype and the Application Prototype.
 
 ###  Scoring
 
