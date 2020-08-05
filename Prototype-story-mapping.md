@@ -15,7 +15,7 @@ Having investigated the end-to-end Approvals process and identified key areas th
 
 The prototype Scorecard is used to compare our new concepts with the way user needs are currently being delivered. The Scorecard is organised by user type and their approvals activities. 
 
-Approvals Scorecard
+### Approvals Scorecard
 
 The [Approvals Scorecard](https://docs.google.com/spreadsheets/d/1pNrzi7R8Y-i-LZKTSJ6BUGubo0PeD_WY8QqXtp2Vgjk/edit#gid=0) shows the current system against the Data Model, the Workflow, the Case Management Prototype and the Application Prototype.
 
