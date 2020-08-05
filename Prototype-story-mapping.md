@@ -4,9 +4,8 @@ INSERT IMAGE
 
 ## Prototype Analysis 
 
-![](![Uploaded file](uploads/Screenshot_2020-08-05_at_13.25.39.png))
-
 ![Uploaded file](uploads/Screenshot_2020-08-05_at_13.25.39.png)
+
 
 ### Using prototype scorecards
 
