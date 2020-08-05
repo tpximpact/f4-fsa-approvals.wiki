@@ -88,7 +88,7 @@ For example, in Microsoft Dynamics (just one example of a CRM/Case Management Sy
 * [Account](https://docs.microsoft.com/en-us/dynamics365/customer-engagement/web-api/account?view=dynamics-ce-odata-9) - An entity representing a business
 * [Contact](https://docs.microsoft.com/en-us/dynamics365/customer-engagement/web-api/contact?view=dynamics-ce-odata-9) - An entity representing a person
 
-Since both of these entities have a uniquely identifiable value, information or processes that are not possible to store in Dynamics could be handled in bespoke systems referencing those IDs.  However, Dynamics and other CRMs are usually aimed at a more typical sales-driven business, so the amount of extra functionality could involve significant development effort.
+Since both of these entities have a uniquely identifiable value, information or processes that are not possible to store in Dynamics could be handled in bespoke systems referencing those IDs.  However, Dynamics and other CRMs are usually aimed at a more typical sales-driven business, so the amount of extra functionality could involve significant development effort.  For example, a central set of data for an FBO is the collection of food-related activities that they are approved to perform, which would need to be added to the existing software entity for a business.
 
 In contrast, systems that handle data capture and storage are better modelled as bespoke systems as there is maximum control over how the data is validated, stored and presented.  For example, an FBO application could end in a bespoke web application storing the data in a related database.  It could expose the application data via a REST API to allow any interested system to retrieve it.
 
