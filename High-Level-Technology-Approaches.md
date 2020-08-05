@@ -3,7 +3,7 @@ Roughly speaking, any solution will fall into some combination of three categori
 2. No-code solutions, e.g. using K2 or PowerApps
 3. Off the shelf (OTS) products
 
-It would not be necessary to have one category for the entire technical solution, as it is possible to mix the three categories together depending on their suitability for each area.  For example, a bespoke application could be built for FBOs to submit applications, which could interact with a No-Code/OTS back end.
+It would not be required to have one category for the entire technical solution, as it is possible to mix the three categories together depending on their suitability for each area.  For example, a bespoke application could be built for FBOs to submit applications, which could interact with a No-Code/OTS back end.
 
 There are some general pros and cons for each category, regardless of area.
 
