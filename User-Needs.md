@@ -97,7 +97,7 @@ _Common needs to all Field Veterinary Leader_
 * I need to complete Photo Evidence Report so that we have a record.
 * I need to complete visit report so that we have a record and evidence.
 
-## As an Food Business Operators (FBO) I need:
+## As a Food Business Operators (FBO) I need:
 _Common needs to all Food Business Operators (FBO)_
 
 * I need to understand more about Approvals for meat establishments so that I can decide whether to, and how to apply.
