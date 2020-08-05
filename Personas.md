@@ -2,17 +2,9 @@
 
 These capture essential information about these users, their roles, skills, needs, goals, and specific pain points in the course of performing their roles.
 
-Data was collected through **24** user interviews was used to compile representative user personas.
-
-The Persona grid below contains summary User Needs.
-
-OPTIONAL - INSERT PERSONA GRID IMAGE
+Data was collected through **26** user interviews was used to compile representative user personas.
 
 ## Cassandra - Approvals and registration Lead
-
-**About**
-
-* 
 
 **Context, skills and Technology**
 
@@ -35,10 +27,6 @@ OPTIONAL - INSERT PERSONA GRID IMAGE
 
 ## Derek - Approvals and registration coordinator
 
-**About**
-
-* 
-
 **Context, skills and Technology**
 
 * Home based
@@ -59,15 +47,7 @@ OPTIONAL - INSERT PERSONA GRID IMAGE
 * Manual provisioning of numbers - this should be automatic 
 * Reporting changes every month, no narrative or consistent measurable numbers
 
-
 ## Marlene - Approvals and registration Support Officer
-
-**About**
-
-* Worked as a meat hygiene inspector for 10 years
-* Became a Support Officer 2 years ago
-* Covers the south west region
-* Understands what it is like for FVLs on the ground 
 
 **Context, skills and Technology**
 
@@ -92,10 +72,6 @@ OPTIONAL - INSERT PERSONA GRID IMAGE
 
 
 ## Rodney - Field Veterinary Leader (FVL)
-
-**About**
-
-* 
 
 **Context, skills and Technology **
 
@@ -123,10 +99,6 @@ OPTIONAL - INSERT PERSONA GRID IMAGE
 * FBOs can be hard to get hold of, making arranging inspections more time consuming that it needs to be
 
 ## Raquel - Food Business Operator (FBO)
-
-**About**
-
-* 
 
 **Context, skills and Technology **
 

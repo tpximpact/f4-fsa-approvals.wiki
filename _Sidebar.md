@@ -31,12 +31,11 @@
 
 **Users**
 
-* [User research](user-research)
+* [Approvals research findings](approvals-research-findings)
 * [Personas](personas)
-* [User Story Segments](user-story-segments)
+* [User story map segments](user-story-map-segments)
 * [User needs](user-needs)
-* [Challenges and opportunities](challenges-and-opportunities)
-* [User story mapping](user-story-mapping)
+* [Prototype story mapping](prototype-story-mapping)
 
 **Interaction**
 * [User Journeys](user-journeys-comparison)
@@ -46,8 +45,11 @@
 **Technology**
 
 * [Technology Overview](technology-overview)
-* [Goals](technology-goals)
-* [Proposals](technology-proposals)
+* [Potential Approaches](High-Level-Technology-Approaches)
+* [Data and API](Data-and-API)
+* [Example Data Reformat](Example-Data-Reformat)
+* [Workflow and Statuses](Technology---Workflow-&-Statuses)
+* [Technology Recommendations](Future-Technology-Recommendations)
 
 **Prototyping**
 

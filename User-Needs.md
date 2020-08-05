@@ -11,20 +11,21 @@ And optionally:
 
 They aim to illustrate the underlying goals of the persona, with illustrative, as opposed to prescriptive solutions, since the same need might be met in a variety of ways. 
 
-## As an Approvals and registration Coordinator/Lead I need:
+## As a Approvals and registration Coordinator/Lead I need:
 _Common needs to all Coordinator/Leads_
 
 * I need to update letter templates so that they are up to date with current rules and process.
 * I need to maintain admin check lists for how to process applications received so that mistakes are not made.
 * I need to run Quarterly Reports so that I can send them to HoDs so that they are up to date.
 * I need to maintain and change the letter templates so that they are up to date with the latest rules.
+* I need to create a record in APMS so that the data is published in line with legislation
 
-## As an Approvals and registration Support Officer I need:
+## As a Approvals and registration Support Officer I need:
 _Common needs to all Support Officers_
 
-* I need post FBOs with information to support their application decision
+* I need support FBOs with information so that I can help with their application decision
 * I need to work through Exemption criteria checklist and liaise with both FBO’s and LA’s so that I can establish if a premises requires approval.
-* I need to provide FBOs with the link to the application form.
+* I need to provide FBOs with the link to the application form so that they can apply
 * I need to update / store information in wisdom so that there is an up to date record for 10 years after they ceased operating.
 * I need to create a record in the Approvals log so that we have a record.
 * I need to scan and save the application form and supporting documents (Paper Application).
@@ -65,12 +66,12 @@ _Common needs to all Support Officers_
 * I need to know that FBO requests an FSA advisory visit so that I can  raise and send an invoice to the FBO.
 * I need to collect payment and notify the Approvals Team so that they an notify the FVL that pre-payment is complete.
 
-## As an Approvals panel member I need:
+## As a Approvals panel member I need:
 _Common needs to all Approvals Panel member_
 
 *   I need to decide whether to refuse an FBO so that they can  they can continue operating.
 
-## As an Field Veterinary Leader (FVL)  I need:
+## As a Field Veterinary Leader (FVL)  I need:
 _Common needs to all Field Veterinary Leader_
 
 * I need to review the FBO application and supporting documentation so that I am ready for the inspection.
@@ -87,7 +88,7 @@ I need to review supporting documentation so that I can proceed with the applica
 * I need to provide a verbal report overview after my assessment so that FBO knows what to expect.
 * I need to complete complete my  written report so that I can send it to the Approvals team.
 
-## As an Field Veterinary Coordinator (FVC)  I need:
+## As a Field Veterinary Coordinator (FVC)  I need:
 _Common needs to all Field Veterinary Leader_
 
 * I need to plan my unannounced visit so that I can inspect the FBO.
@@ -96,7 +97,7 @@ _Common needs to all Field Veterinary Leader_
 * I need to complete Photo Evidence Report so that we have a record.
 * I need to complete visit report so that we have a record and evidence.
 
-## As an Food Business Operators (FBO) I need:
+## As a Food Business Operators (FBO) I need:
 _Common needs to all Food Business Operators (FBO)_
 
 * I need to understand more about Approvals for meat establishments so that I can decide whether to, and how to apply.
@@ -117,12 +118,11 @@ _Common needs to all Food Business Operators (FBO)_
 * I need my advisory inspection report so that I can decide whether to continue with my application.
 * I need to carry out advisory visit recommendations so that I will pass my assessment visit.
 * I need to agree a suitable inspection visit time with the FVL so that I can have my assessment visit.
-* I need to makes sure I am available at the agreed time for the inspection visit by the FVL.
+* I need to makes sure I am available at the agreed time so that the FVL can do their inspection visit
 * I need my verbal inspection report so that I can prepare to begin approved activities.
 * I need my conditional approval so that I can start my approved activities.
 * I need my approval number so that I can start my approved activities.
 * I need to decided whether to re-apply so that I can start the Approvals application process again.
 * I need my approval certificate so that I can confirm my approval status.
-* I need to complete my satisfaction survey to I can help the FSA improve. 
-
+* I need to complete my satisfaction survey so that I can help the FSA improve.
 
