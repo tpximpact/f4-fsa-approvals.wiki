@@ -11,7 +11,7 @@ And optionally:
 
 They aim to illustrate the underlying goals of the persona, with illustrative, as opposed to prescriptive solutions, since the same need might be met in a variety of ways. 
 
-## As an Approvals and registration Coordinator/Lead I need:
+## As a Approvals and registration Coordinator/Lead I need:
 _Common needs to all Coordinator/Leads_
 
 * I need to update letter templates so that they are up to date with current rules and process.
@@ -20,7 +20,7 @@ _Common needs to all Coordinator/Leads_
 * I need to maintain and change the letter templates so that they are up to date with the latest rules.
 * I need to create a record in APMS so that the data is published in line with legislation
 
-## As an Approvals and registration Support Officer I need:
+## As a Approvals and registration Support Officer I need:
 _Common needs to all Support Officers_
 
 * I need support FBOs with information so that I can help with their application decision
@@ -66,12 +66,12 @@ _Common needs to all Support Officers_
 * I need to know that FBO requests an FSA advisory visit so that I can  raise and send an invoice to the FBO.
 * I need to collect payment and notify the Approvals Team so that they an notify the FVL that pre-payment is complete.
 
-## As an Approvals panel member I need:
+## As a Approvals panel member I need:
 _Common needs to all Approvals Panel member_
 
 *   I need to decide whether to refuse an FBO so that they can  they can continue operating.
 
-## As an Field Veterinary Leader (FVL)  I need:
+## As a Field Veterinary Leader (FVL)  I need:
 _Common needs to all Field Veterinary Leader_
 
 * I need to review the FBO application and supporting documentation so that I am ready for the inspection.
@@ -88,7 +88,7 @@ I need to review supporting documentation so that I can proceed with the applica
 * I need to provide a verbal report overview after my assessment so that FBO knows what to expect.
 * I need to complete complete my  written report so that I can send it to the Approvals team.
 
-## As an Field Veterinary Coordinator (FVC)  I need:
+## As a Field Veterinary Coordinator (FVC)  I need:
 _Common needs to all Field Veterinary Leader_
 
 * I need to plan my unannounced visit so that I can inspect the FBO.
