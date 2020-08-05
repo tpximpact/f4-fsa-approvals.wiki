@@ -118,7 +118,7 @@ _Common needs to all Food Business Operators (FBO)_
 * I need my advisory inspection report so that I can decide whether to continue with my application.
 * I need to carry out advisory visit recommendations so that I will pass my assessment visit.
 * I need to agree a suitable inspection visit time with the FVL so that I can have my assessment visit.
-* I need to makes sure I am available at the agreed time for the inspection visit by the FVL.
+* I need to makes sure I am available at the agreed time so that the FVL can do their inspection visit
 * I need my verbal inspection report so that I can prepare to begin approved activities.
 * I need my conditional approval so that I can start my approved activities.
 * I need my approval number so that I can start my approved activities.
