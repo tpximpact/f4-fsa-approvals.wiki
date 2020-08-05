@@ -92,3 +92,18 @@ There are several benefits from this new structure.
 2. An exact view of the data at each point in time can be gathered, when every task was created, assigned and completed.
 
 3. Reporting on SLAs becomes trivial, as it is easy to see that the FVL to FBO first contact, and the report, were both completed well within their allocated times.  Again, reminders and report generation could easily be automated from this data.
+
+## Central Data Entity
+The above details the data interactions that would happen over time for an approvals row.  The central data item in this case is an `application`, with an `establishment_id`, a link to a core entity (currently in E&P) which could be automatically updated with the current operating status based on FVL visit outcomes, operator details from the originally submitted application form, and so on.
+
+This however **assumes that it is possible to have an establishment lifecycle beyond that of the core data entity**.
+
+For example, an FBO that has just applied might not have an establishment to link to, but still needs somewhere to store premise information, [Operator](https://foodstandardsagency.github.io/enterprise-data-models/entities/operator.html) information, [Activities](https://foodstandardsagency.github.io/enterprise-data-models/entities/activity.html) and all other items that would eventually constitute an approved [Establishment](https://foodstandardsagency.github.io/enterprise-data-models/entities/establishment.html).
+
+Ideally this information would live in the system of record as soon as possible, which raises the question of whether it is suitable to have a 'Pre-Establishment' entity existing alongside Establishments.  Given that the reference data standards refer to establishments as being 'Approved Establishments' this suggests this is not the intention.
+
+### Option 1 - Storing Pre-Approved Establishment Information in a flagged Establishment
+One possibility is to have establishment, operator and premises information stored in the system of record, with some form of marker to say that this is not yet an approved establishment.  Depending on implementation, and the number of systems that might need to be updated based on their reliance on E&P information, this could prove to be complex to implement.
+
+### Option 2 - Storing this information in an 'Approvals' system
+An alternative is to store this information in a dedicated approvals system, which then creates an establishment record at the point the establishment is operating under some form of approval.  The complexity that comes from this is the need to maintain and read from two separate data stores to get the full picture of an FBO at a point in time.
