@@ -1,8 +1,8 @@
 ## Prototype user story mapping
 
-INSERT IMAGE 
+[INSERT IMAGE 1]
 
-Download file [INSERT FILE]
+Download file [INSERT FILE 1]
 
 ## Prototype Analysis 
 
