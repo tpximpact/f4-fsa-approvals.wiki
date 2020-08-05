@@ -5,7 +5,7 @@ Roughly speaking, any solution will fall into some combination of three categori
 
 It would not be required to have one category for the entire technical solution, as it is possible to mix the three categories together depending on their suitability for each area.  For example, a bespoke application could be built for FBOs to submit applications, which could interact with a No-Code/OTS back end.
 
-There are some general pros and cons for each category, regardless of area.
+There are some general pros and cons for each category, regardless of their exact implementation.
 
 ### Bespoke software solutions
 This approach involves developing a software product from scratch, typically using some form of software 'framework' that fits the problem.
