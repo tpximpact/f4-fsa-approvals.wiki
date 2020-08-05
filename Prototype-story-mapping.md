@@ -6,8 +6,7 @@ Download file [INSERT FILE 1]
 
 ## Prototype Analysis 
 
-![Uploaded file](uploads/Screenshot_2020-08-05_at_13.25.39.png)
-
+[INSERT IMAGE 2]
 
 ### Using prototype scorecards
 
