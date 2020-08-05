@@ -22,6 +22,10 @@ _Fig 1: An overview of the rough structure of E&P as has been determined to date
 # Reports
 Information about this approvals data is collected from the above sources (from the approvals log and from various on-site SSRS reports) and published as open data according to regulations, or sent to managers to provide an overview of this process.
 
+There are two reports built manually from the approvals log data.
+* The HOD Report manually aggregates the approvals data for each FVL, determining how many missed deadlines each has had.
+* The fortnightly FVL report is sent to each of the three FVLs assigned to each approvals team member, to prompt them on nearing deadlines, and to provide their deadlines for the next time period.
+
 In addition to the above, an approval involves interactions with many teams or specialists via email.  For example, financial background checks take place when an FBO applies for approval, which are co-ordinated through emails sent between the finance team and the approvals team.
 
 # Summary
