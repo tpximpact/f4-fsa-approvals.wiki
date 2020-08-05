@@ -14,7 +14,7 @@ The models referenced by the core endpoints are linked to the corresponding entr
 ## Events
 
 ![Events Diagram](https://user-images.githubusercontent.com/4345596/89119404-44abf080-d4a6-11ea-8079-4c82a0fb9426.jpg)
-_Fig 1: Three types of event that the system should be able to handle_
+_Fig 1: Three types of event that the system should be able to handle. FVL Identifier is an example of specific event information that might be added_
 
 The word 'event' here means 'a thing that has happened, or needs to happen during an FBOs journey through the approvals team.  At it's most basic, an event is a a marker indicating that something has happened.  An FBO opening a new application is an example of an event.  An FVL visiting an FBO is an event.  A member of the approvals team notifying an FVL that an FBO should be visited is an event.
 
