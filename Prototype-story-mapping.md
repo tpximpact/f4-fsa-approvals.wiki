@@ -1,10 +1,10 @@
-Score card analysis example https://github.com/notbinary/fsa-timesheeting/wiki/Prototype%20analysis
-
 ## Prototype user story mapping
 
 INSERT IMAGE 
 
 ## Prototype Analysis 
+
+![Uploaded file](uploads/Screenshot_2020-08-05_at_13.25.39.png)
 
 ### Using prototype scorecards
 
