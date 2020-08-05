@@ -17,7 +17,16 @@ The prototype Scorecard is used to compare our new concepts with the way user ne
 
 ### Approvals Scorecard
 
-The [Approvals Scorecard](https://docs.google.com/spreadsheets/d/1pNrzi7R8Y-i-LZKTSJ6BUGubo0PeD_WY8QqXtp2Vgjk/edit#gid=0) shows the current system against the Data Model, the Workflow, the Case Management Prototype and the Application Prototype.
+The [Approvals Scorecard](https://docs.google.com/spreadsheets/d/1pNrzi7R8Y-i-LZKTSJ6BUGubo0PeD_WY8QqXtp2Vgjk/edit#gid=0) shows the current system against the Data Model, the Workflow, the Case Management Prototype and the Application Prototype against the different user needs: 
+
+* As a Approvals and registration Coordinator/Lead
+* As a Approvals and registration Support Officer
+* As a Finance team member
+* As a Field Veterinary Leader (FVL)
+* As a Field Veterinary Coordinator (FVC)
+* As a Food Business Operator (FBO)
+
+
 
 ###  Scoring
 
