@@ -1,6 +1,6 @@
 ### Research methods 
 
-We conducted interviews with a subject matter experts from within the FSA and we contacted 30 FBOs with the intention of 1 on 1 remote interviews. 
+We conducted interviews with a subject matter experts from within the FSA and we contacted 30 FBOs with the intention of 1 on 1 remote interviews. We also identified additional users who can be classed as either collaborators with the Approvals team or consumers of their outputs. Such as FVCs, Finance, Audit. 
 
 We arranged a total of seven interviews with FBOs, however all but three either cancelled last minute or forgot to turn up. 
 
