@@ -6,7 +6,7 @@ Download file [INSERT FILE 1]
 
 ## Prototype Analysis 
 
-[INSERT IMAGE 2]
+[![Prototype Analysis Header](uploads/Analysis%20Hero%20image.png)](uploads/Analysis%20Hero%20image.png)
 
 ### Using prototype scorecards
 
