@@ -40,7 +40,7 @@ We can then work to:
 - fine-tune functions with a positive rating.
 
 
-## Prototype User Story Mapping 
+## Prototype user story mapping 
 
 ### Prototype and current story map
 
