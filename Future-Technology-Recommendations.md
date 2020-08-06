@@ -17,7 +17,10 @@ Any case management system that is capable of the following would negate the nee
 * Allocating a unit of work to an FSA worker
 * Setting due dates for a piece of work
 * Tracking when the work was completed
-* Retrieving and reporting on the above data
+* Retrieving upcoming work for an individual
+* Reporting on the differences between assigned work dates and completed work dates
+
+Whether this is a bespoke application or an off the shelf system is an organisational decision.  A bespoke application allows starting from the perspective of "What do we want the system to do", and comes with increased development complexity and up-front cost, with the benefits of fitting the FSA requirements more closely.  An off the shelf system requires starting from the perspective of "Will this system do what we need it to, and can we modify it, or adapt to it where it does not".
 
 # Improving the flow of data from the core data to open formats
 An additional significant source of work is copying data from the central system of record (E&P, via SSRS reports) into open publication systems.  There is already a semi-digital solution here, with systems such as APMS handling part of the conversion.  It is questionable whether this should require any manual input from the approvals team at all, and could instead be built from the system of record directly.  If the data available in this system is exposed via an API, this reduces the complexity of this task.  
