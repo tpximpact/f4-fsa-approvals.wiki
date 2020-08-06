@@ -28,9 +28,9 @@ The [Approvals Scorecard](https://docs.google.com/spreadsheets/d/1pNrzi7R8Y-i-LZ
 Scoring can be used to capture how people feel about the concepts in relation to the way things work now.
 Score | Description
 ------- | -----
-- | Not as good as the current application.
-= | About the same as good as the current application.
-+ | Better than the current application
+Worse | Not as good as the current application.
+Same | About the same as good as the current application.
+Better | Better than the current application
 
 We can then work to:
 - revisit and improve any functions that score a minus rating.
