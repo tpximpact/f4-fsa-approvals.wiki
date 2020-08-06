@@ -1,6 +1,6 @@
 # User interviews 
 
-User fall into three broad groups, FSA office staff (Approvals team, finance), Field staff (FVL, FVCs) and Food Business Operators (FBO). 
+User fall into three broad groups, FSA office staff (Approvals team, finance), Field staff (FVL, FVCs) and Food Business Operators (FBO). These are the 'hot takes' from each group. 
 
 ## FSA interviews 
 
