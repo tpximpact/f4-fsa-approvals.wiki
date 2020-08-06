@@ -1,9 +1,5 @@
 ## Prototype user story mapping
 
-[INSERT IMAGE 1]
-
-Download file [INSERT FILE 1]
-
 ## Prototype Analysis 
 
 [![Prototype Analysis Header](uploads/Analysis%20Hero%20image.png)](uploads/Analysis%20Hero%20image.png)
