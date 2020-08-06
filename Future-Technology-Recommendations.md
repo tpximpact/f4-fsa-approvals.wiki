@@ -7,8 +7,6 @@ It is beyond the scope of this document to propose a replacement for E&P or SIR.
 
 If the central data for the FSA exists in an accessible data format, such as an API, this reduces the complexity of improving the approvals team's workflows.  Most of the additional manual work for the approvals team is around tracking **who** is needed to gather or update data for that central store, and **when** they are expected to do it by.  This data is covered in the next section.
 
-An additional significant source of work is copying data from the central system of record (E&P, via SSRS reports) into open publication systems.  There is already a semi-digital solution here, with systems such as APMS handling part of the conversion.  It is questionable whether this should require any manual input from the approvals team at all, and could instead be built from the system of record directly.
-
 # Adopting a central 'work/case management' system
 The majority of the information that is handled by the approvals team relates to internal work activity.  Examples are: assisting in managing the case-load of an FVL, and ensuring that FBO interactions happen within their allocated time.
 
@@ -20,3 +18,8 @@ Any case management system that is capable of the following would negate the nee
 * Setting due dates for a piece of work
 * Tracking when the work was completed
 * Retrieving and reporting on the above data
+
+# Improving the flow of data from the core data to open formats
+An additional significant source of work is copying data from the central system of record (E&P, via SSRS reports) into open publication systems.  There is already a semi-digital solution here, with systems such as APMS handling part of the conversion.  It is questionable whether this should require any manual input from the approvals team at all, and could instead be built from the system of record directly.  If the data available in this system is exposed via an API, this reduces the complexity of this task.  
+
+Systems like APMS are simply providing a new form for the approvals team to fill in, relying on human judgement to convert between different data structures, such as the different hierarchy between FSA activities and the EU mandated hierarchy to be displayed in the open data formats.
