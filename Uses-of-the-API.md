@@ -140,3 +140,5 @@ Ideally, it would be possible to determine:
 * Who last updated it and when?
 
 Having a system that intercepts interactions with the file store, and audits changes, allows for answering these questions.  Linking an application entry to the relevant files (and the relevant versions of those files) reduces the workload involved in building a picture of the current state of an application.
+
+A **File** entry would be immutable, with an optional link back to a previous version of a file.  This enables building a history of a file, and determining where changes have happened between creation and the final use, for example: understanding that the original version that was uploaded was not the same as the version that was sent to an FBO.
