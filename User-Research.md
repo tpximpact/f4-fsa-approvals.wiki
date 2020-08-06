@@ -16,7 +16,7 @@ The original research plan[LINK] provides further detail on session structure an
 
 ### Interview scripts 
 
-Discussion [guide](https://docs.google.com/document/d/11icjfKiQh_yMb_Hg2ylD9oG_cufUF5JdCL-5VV2GxkI/edit#heading=h.8wu0bx1mtmj1) for FBO
+Discussion [guide](https://docs.google.com/document/d/11icjfKiQh_yMb_Hg2ylD9oG_cufUF5JdCL-5VV2GxkI/edit#heading=h.8wu0bx1mtmj1) for FBO user interviews. 
 
 ## About Personas 
 
