@@ -48,7 +48,7 @@
 * [Technology Overview](technology-overview)
 * [Potential Approaches](High-Level-Technology-Approaches)
 * [Data and API](Data-and-API)
-* [Example Data Reformat](Example-Data-Reformat)
+* [API Use and Considerations](Uses-of-the-API)
 * [Workflow and Statuses](Technology---Workflow-&-Statuses)
 * [Technology Recommendations](Future-Technology-Recommendations)
 

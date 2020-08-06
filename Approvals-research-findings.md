@@ -123,7 +123,7 @@ User fall into three broad groups, FSA office staff (Approvals team, finance), F
 * Date/Time to start operating should be on the application form 
 * Difference of approach between large and small business from the FSA
 * Language of the guidance - FSA guidance is thorough, but not always user friendly
-* Types of establishment was not clear to Stephen 
+* Types of establishment was not clear 
 * Vocal about wanting to be part of small abattoir community 
 * Wants branding for competitive advantage 
 * Likes being able to call the Approvals team
