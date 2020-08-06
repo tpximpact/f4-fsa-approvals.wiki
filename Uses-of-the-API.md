@@ -45,12 +45,12 @@ The form of data that might be collected via the proposed API would be the follo
         {
             "type": "FVL Assigned",
             "createdOn": "2019-11-01",
-            "fvl": "Mxxxxx xxxxxx"
+            "assignedTo": "Mxxxxx xxxxxx"
         },
         {
             "type": "FVC Assigned",
             "createdOn": "2019-11-01",
-            "fvc": "Axxxxx xxxxxx"
+            "assignedTo": "Axxxxx xxxxxx"
         },
         {
             "type": "FVL to FBO First Contact",
@@ -107,3 +107,36 @@ One possibility is to have establishment, operator and premises information stor
 
 ### Option 2 - Storing this information in an 'Approvals' system
 An alternative is to store this information in a dedicated approvals system, which then creates an establishment record at the point the establishment is operating under some form of approval.  The complexity that comes from this is the need to maintain and read from two separate data stores to get the full picture of an FBO at a point in time.
+
+## Centralising the Assignee
+Links to the **Person** data entry in the sketches.
+
+Currently, the concept of who a task is waiting for is determined by a name entry in a spreadsheet.  This is error prone, and difficult to report on.  For example, if a user wants to know:
+_What are all the tasks currently blocked by any FVL?_
+_What are the applications that are waiting for completion by <a specific person>?_
+
+These questions are dependent on the correct text being entered into the correct box.  Having a record that centrally identifies a person (Which could be a record ID in E&P, or a Microsoft account ID) that also links to further information about that person allows reporting on the status and interaction between tasks and people in any way needed.  The first example above roughly corresponds to the following SQL:
+
+```
+SELECT FROM TASKS T INNER JOIN PERSON P ON T.ASSIGNEE_ID = P.ID WHERE P.JOB_ROLE = 'FVL'
+```
+
+Or in English:
+```
+Show me all the tasks where they are assigned to a person who has the Job Role of 'FVL'
+```
+
+This kind of query is possible from basic examination of the data, and would not require generation of a report manually.
+
+### Linking files where they are needed
+Links to the **File** data entry in the sketches.
+
+Files are frequently uploaded, and represent a significant chunk of the data that makes up an FBOs application.  While a fileshare alleviates some issues around team work with data files (avoiding files being emailed to each other), a regular file store has limitations.
+
+Ideally, it would be possible to determine:
+* What are all the files for an individual application?
+* What is the history, e.g. the set of changes, for a specific file
+* Who created this file originally?
+* Who last updated it and when?
+
+Having a system that intercepts interactions with the file store, and audits changes, allows for answering these questions.  Linking an application entry to the relevant files (and the relevant versions of those files) reduces the workload involved in building a picture of the current state of an application.
