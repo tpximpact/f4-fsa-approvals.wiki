@@ -31,7 +31,12 @@ Capturing this form of data allows for KPIs to be obtained for FSA approval rela
 ![API Interaction](https://user-images.githubusercontent.com/4345596/89120098-5e036b80-d4ab-11ea-9a95-45139af3d204.jpg)
 _Fig 2: The manner in which the approvals team interacts with the API, and what 'API' means_
 
-Given this hypothetical event model, the use of the API by the approvals team can be understood with three simple interactions.  Creation, Updating and Reading of events.  A user might create an event to describe an activity that needs to be done, update it to assign it, update it to complete it, meanwhile reading the events to determine what work they need to be undertaking.
+Given this hypothetical event model, the use of the API by the approvals team can be understood with three simple interactions.  
+1. Creation of events
+2. Updating of events
+3. Reading of events.  
+
+A user might create an event to describe an activity that needs to be done, update it to assign it, update it to complete it, meanwhile reading the events to determine what work they need to be undertaking.
 
 Figure 2 also explains what is meant by **API** in this document.  There is an implicit assumption that core FSA information can be created, updated and read automatically.  Since any activity performed by the approvals team will inherently involve updating various resources, such as marking a 'conditionally approved' establishment as 'fully approved', any digital system would need to be able to interact with those resources on the user's behalf.
 
@@ -157,8 +162,8 @@ Looking at the proposed workflow above, the opportunity for reporting, automated
 
 The ability to automatically calculate the elapsed time between two events enables automatically determining various durations, e.g.
 
-**Duration 1:** How long did the background checks take to complete?
-**Duration 2:** How long did the FVL take to arrange the first visit?
+* **Duration 1:** How long did the background checks take to complete?
+* **Duration 2:** How long did the FVL take to arrange the first visit?
 
 At any point, a user could query the API like the following:
 ```
