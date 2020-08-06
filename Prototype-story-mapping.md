@@ -50,6 +50,6 @@ We can then work to:
 
 Here you can see all the user stories and pain points that have been removed. The vast majority have been removed from the Approvals team. 
 
-[![User Stories removed](uploads/Removed%20user%20story.jpg)](uploads/Removed%20user%20story.jpg)
+[![User Stories removed](uploads/Removed%20user%20story%20.jpg)](uploads/Removed%20user%20story%20.jpg)
 
 
