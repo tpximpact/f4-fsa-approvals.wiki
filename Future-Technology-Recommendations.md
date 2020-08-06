@@ -5,14 +5,9 @@
 # Exposing and linking to FSA data via APIs
 It is beyond the scope of this document to propose a replacement for E&P or SIR.  Regardless of whether these these systems are replaced, they currently, and likely will - focus heavily on approved food business operators, and as such, are currently unsuited to handling all of the data that the approvals team provide.
 
-For example, the approvals team will handle FBO records that never result in an entry into E&P, and are never assigned an approval number.
-One potential workaround is to store all data that cannot fit into E&P or a similar system in an approval team specific system, and then to transfer that data across at the point it becomes suitable for storage in that system.  The issues that emerge from this are the need to maintain a 'shadow' data structure, that will closely match the real data structure in the system of record.
+If the central data for the FSA exists in an accessible data format, such as an API, this reduces the complexity of improving the approvals team's workflows.  Most of the additional manual work for the approvals team is around tracking **who** is needed to gather or update data for that central store, and **when** they are expected to do it by.  This data is covered in the next section.
 
-Another alternative is to modify the existing system of record to allow storing the data as it currently sits with the approvals team.  The issue from this is that the system of record must adapt to become more flexible, perhaps relaxing data constraints.  For example, an FBO with invalid or missing data might be 'correct' from the perspective of the approvals team at that point in time, as the missing data might still be in the process of being collected.
-
-The ideal structure would be a system that tracks the approvals team workflow data, with all FSA wide data being stored as links into other systems.
-
-Having central systems of record, with ability for external systems to read and write this data is key to avoiding data duplication across an organisation.
+An additional significant source of work is copying data from the central system of record (E&P, via SSRS reports) into open publication systems.  There is already a semi-digital solution here, with systems such as APMS handling part of the conversion.  It is questionable whether this should require any manual input from the approvals team at all, and could instead be built from the system of record directly.
 
 # Adopting a central 'work/case management' system
 The majority of the information that is handled by the approvals team relates to internal work activity.  Examples are: assisting in managing the case-load of an FVL, and ensuring that FBO interactions happen within their allocated time.
