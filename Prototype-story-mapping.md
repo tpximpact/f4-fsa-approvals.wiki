@@ -44,7 +44,7 @@ We can then work to:
 
 ### Prototype 
 
-[![Prototype User Story Mapping](uploads/Approvals%20Story%20Mapping.jpg)](uploads/Approvals%20Story%20Mapping.jpg)
+[![Prototype User Story Mapping](uploads/Prototype%20story%20map.jpg)](uploads/Prototype%20story%20map.jpg)
 
 ### User stories removed 
 
