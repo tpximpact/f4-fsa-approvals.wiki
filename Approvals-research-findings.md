@@ -135,13 +135,4 @@ User fall into three broad groups, FSA office staff (Approvals team, finance), F
 
 A overview of the survey results
 
-[INSERT]
-Survey image 1 
-Survey image 2 
-Survey image 3
-Survey image 4
-Survey image 5
-Survey image 6
-Survey image 7
-Survey image 8
-Survey image 9
+[![Survey result 1](uploads/Survey%201.png)](uploads/Survey%201.png)
