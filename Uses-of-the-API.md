@@ -93,10 +93,10 @@ There are several benefits from this new structure.
 
 3. Reporting on SLAs becomes trivial, as it is easy to see that the FVL to FBO first contact, and the report, were both completed well within their allocated times.  Again, reminders and report generation could easily be automated from this data.
 
-## Central Data Entity
+## Central 'Application/FBO' Data Entity
 The above details the data interactions that would happen over time for an approvals row.  The central data item in this case is an `application`, with an `establishment_id`, a link to a core entity (currently in E&P) which could be automatically updated with the current operating status based on FVL visit outcomes, operator details from the originally submitted application form, and so on.
 
-This however **assumes that it is possible to have an establishment lifecycle beyond that of the core data entity**.
+This however **assumes that it is possible to have an establishment lifecycle beyond, or before that of the core data entity**.
 
 For example, an FBO that has just applied might not have an establishment to link to, but still needs somewhere to store premise information, [Operator](https://foodstandardsagency.github.io/enterprise-data-models/entities/operator.html) information, [Activities](https://foodstandardsagency.github.io/enterprise-data-models/entities/activity.html) and all other items that would eventually constitute an approved [Establishment](https://foodstandardsagency.github.io/enterprise-data-models/entities/establishment.html).
 
