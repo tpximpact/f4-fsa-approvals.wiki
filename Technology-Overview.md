@@ -28,7 +28,7 @@ There are two reports built manually from the approvals log data.
 
 In addition to the above, an approval involves interactions with many teams or specialists via email.  For example, financial background checks take place when an FBO applies for approval, which are co-ordinated through emails sent between the finance team and the approvals team.
 
-Finally, data is published to [data.gov.uk](https://data.gov.uk/), and to [data.food.gov.uk](https://data.food.gov.uk/catalog) to comply with open data standards.
+Finally, data is published to [data.gov.uk](https://data.gov.uk/), and to [data.food.gov.uk](https://data.food.gov.uk/catalog) to comply with open data standards.  FSA data is merged with Local Authority approved establishments and inserted into APMS (A K2 system).  The local authority data is recieved via email, and is provided in an unstructured format that is hard to automate.
 
 # Files
 
