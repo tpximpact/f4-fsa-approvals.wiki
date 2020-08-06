@@ -1,14 +1,18 @@
 ### Research methods 
 
-We conducted....
+We conducted interviews with a subject matter experts from within the FSA and we contacted 30 FBOs with the intention of 1 on 1 remote interviews. 
 
-x FSA
-x FVL
-x FBO etc
+We arranged a total of seven interviews with FBOs, however all but three either cancelled last minute or forgot to turn up. 
+
+* 23 FSA subject matter experts
+* 3/7 FBO interviews 
+* 11/30 survey responses
+
+The segments can be [summarised here](https://github.com/notbinary/fsa-approvals/wiki/user-story-map-segments)
 
 ### Method
 
-The method was depth 1 on 1 remote interviews.
+The method was in-depth 1 on 1 remote interviews.
 
 However, due to challenges in finding time with FBOs we also used a [Survey](https://docs.google.com/forms/d/e/1FAIpQLSdA6B6_YjideUHajJKFE-vROO30lS0tV8XTAG6Xg-4M_DK0Hg/viewform?usp=sf_link). 
 
