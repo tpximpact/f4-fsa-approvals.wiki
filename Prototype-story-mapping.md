@@ -38,3 +38,18 @@ We can then work to:
 - revisit and improve any functions that score a minus rating.
 - ensure all functions deliver the same or better outcome as the current application.
 - fine-tune functions with a positive rating.
+
+
+## Prototype User Story Mapping 
+
+### Prototype 
+
+[![Prototype User Story Mapping](uploads/Approvals%20Story%20Mapping.jpg)](uploads/Approvals%20Story%20Mapping.jpg)
+
+### User stories removed 
+
+Here you can see all the user stories and pain points that have been removed. The vast majority have been removed from the Approvals team. 
+
+[![User Stories removed](uploads/Removed%20user%20story.jpg)](uploads/Removed%20user%20story.jpg)
+
+
