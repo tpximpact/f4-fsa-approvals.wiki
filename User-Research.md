@@ -10,13 +10,13 @@ x FBO etc
 
 The method was depth 1 on 1 remote interviews.
 
-However, due to challenges in finding time with FBOs we also used a survey [LINK]. 
+However, due to challenges in finding time with FBOs we also used a [Survey](https://docs.google.com/forms/d/e/1FAIpQLSdA6B6_YjideUHajJKFE-vROO30lS0tV8XTAG6Xg-4M_DK0Hg/viewform?usp=sf_link). 
 
 The original research plan[LINK] provides further detail on session structure and content.
 
 ### Interview scripts 
 
-Discussion guides for FBO
+Discussion [guide](https://docs.google.com/document/d/11icjfKiQh_yMb_Hg2ylD9oG_cufUF5JdCL-5VV2GxkI/edit#heading=h.8wu0bx1mtmj1) for FBO
 
 ## About Personas 
 
