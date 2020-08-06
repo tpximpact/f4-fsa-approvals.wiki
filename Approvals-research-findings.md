@@ -133,6 +133,32 @@ User fall into three broad groups, FSA office staff (Approvals team, finance), F
 
 ## FBO Survey
 
-A overview of the survey results
+A overview of the survey results:
+
+### Survey Question 1
 
 [![Survey result 1](uploads/Survey%201.png)](uploads/Survey%201.png)
+
+### Survey Question 2 
+[![Survey result 2](uploads/Survey%202.png)](uploads/Survey%202.png)
+
+### Survey Question 3 
+[![Survey result 3](uploads/Survey%203.png)](uploads/Survey%203.png)
+
+### Survey Question 4
+[![Survey result 4](uploads/Survey%204.png)](uploads/Survey%204.png)
+
+### Survey Question 5
+[![Survey result 5](uploads/Survey%205.png)](uploads/Survey%205.png)
+
+### Survey Question 6
+[![Survey result 6](uploads/Survey%206.png)](uploads/Survey%206.png)
+
+### Survey Question 7
+[![Survey result 7](uploads/Survey%207.png)](uploads/Survey%207.png)
+
+### Survey Question 8
+[![Survey result 8](uploads/Survey%208.png)](uploads/Survey%208.png)
+
+### Survey Question 9
+[![Survey result 9](uploads/Survey%209.png)](uploads/Survey%209.png)
