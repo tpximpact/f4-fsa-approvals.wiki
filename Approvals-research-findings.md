@@ -18,7 +18,7 @@ User fall into three broad groups, FSA office staff (Approvals team, finance), F
 * Conditional logic would be useful for streamlined inspection forms for FVLs
 * Segmentation 
 * Notification improvements would help FBOs
-* Need a single source of truth
+* **Most important fix** Need a single source of truth
 
 **Approvals and Registrations Coordinator (FSA)**
 
@@ -53,8 +53,8 @@ User fall into three broad groups, FSA office staff (Approvals team, finance), F
 * Processes are still siloed, not thinking about traceability
 * Opportunity to speak to FVLs at quarterly meeting 
 * Not a fan of E&P
-* Very little interaction with LA
-
+* Has very little interaction with LA
+* **Most important fix** the Approvals log
 
 **FVL one**
 
@@ -66,7 +66,7 @@ User fall into three broad groups, FSA office staff (Approvals team, finance), F
 * FVL report from approvals team seems like a work for not much value to the FVLs
 * FVL photographic evidence report requires a convoluted process of sending single pictures to your own mailbox - can be upto 100 pictures
 * FVLs send letter to LA following an advisory visit
-* **Most important fix** - forms, and specifically the report
+* **Most important fix** - Forms, and specifically the report
 
 **FVL two**
 
@@ -79,7 +79,7 @@ User fall into three broad groups, FSA office staff (Approvals team, finance), F
 * Photo transfer is time consuming
 * Visit Kit: Phone, computer, light meter app on phone, thermometer probe
 * Confirms visit with email to FBO even though arranged via phone call (quicker) 
-* Most important fix - fix and improve the photo report
+* **Most important fix** Fix and improve the photo report
 
 ## FBO
 
