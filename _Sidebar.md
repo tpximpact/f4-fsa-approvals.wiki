@@ -37,6 +37,7 @@
 * [User story map segments](user-story-map-segments)
 * [User needs](user-needs)
 * [Prototype story mapping](prototype-story-mapping)
+* [Prototype analysis](prototype-analysis)
 
 **Interaction**
 * [User Journeys](user-journeys-comparison)
