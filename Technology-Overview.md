@@ -30,12 +30,27 @@ In addition to the above, an approval involves interactions with many teams or s
 
 Finally, data is published to [data.gov.uk](https://data.gov.uk/), and to [data.food.gov.uk](https://data.food.gov.uk/catalog) to comply with open data standards.
 
+# Files
+
+This application form comes with several files that are stored in Wisdom.
+* A layout plan
+* A location map
+* Food safety management system
+* Proposed arrangements for cleaning
+* Details of the ABP collector
+* A description of the wter supply quality testing arrangements
+* A description of the pest control arrangements
+* For slaughterhouses, a copy of the welfare SOP's and CCTV camera locations
+
+Additionally, further paper data is generated and stored in Wisdom, such as the FVL report.
+
 # Summary
 The core issues with the data stores and processes above are that:
 * The stores cannot be easily connected, e.g. automating data entry between a spreadsheet and E&P is not easy
+* The data cannot be linked easily, e.g. scanned documents and entries into databases/spreadsheets rely on linking and retrieving based on manual organisation
 * The data moves between unstructured/semi-structured formats, or incompatible formats frequently, requiring human data entry. 
 * State management of an approvals log entry is being performed by a human
 * Aggregation of information in the approvals log is done manually
 * It is hard to build a picture of the entire lifecycle of one entry in the approvals log from an auditing perspective
 
-The following documents will examine what data needs to be stored and read from the perspective of the approvals team with a view to reducing the duplication of data, and manual effort to maintain a view of an FBOs approval journey.  Limitations of the current technical architecture will be discussed, and the various technical options that are available to improve this system.
+The following pages will examine what data needs to be stored and read from the perspective of the approvals team with a view to reducing the duplication of data, and manual effort to maintain a view of an FBOs approval journey.  Limitations of the current technical architecture will be discussed, and the various technical options that are available to improve this system.
