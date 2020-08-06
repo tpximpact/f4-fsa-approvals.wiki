@@ -38,7 +38,7 @@ This application form comes with several files that are stored in Wisdom.
 * Food safety management system
 * Proposed arrangements for cleaning
 * Details of the ABP collector
-* A description of the wter supply quality testing arrangements
+* A description of the water supply quality testing arrangements
 * A description of the pest control arrangements
 * For slaughterhouses, a copy of the welfare SOP's and CCTV camera locations
 
