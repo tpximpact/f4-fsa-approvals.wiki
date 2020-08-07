@@ -111,6 +111,8 @@ An alternative is to store this information in a dedicated approvals system, whi
 ## Centralising the Assignee
 Links to the **Person** data entry in the sketches.
 
+To clarify, this is distinct from an **Operator**, and is instead calling out the need for unique assignment of internal tasks to FSA staff or third party workers.
+
 Currently, the concept of who a task is waiting for is determined by a name entry in a spreadsheet.  This is error prone, and difficult to report on.  For example, if a user wants to know:
 _What are all the tasks currently blocked by any FVL?_
 _What are the applications that are waiting for completion by <a specific person>?_
@@ -150,4 +152,6 @@ Other entities, or types of data that do not have a unique identifier in the FSA
 | Entity | Description |
 |--------|-------------|
 |Person  |Assigned a `number` as an identifier in the sketches, based on the likely primary key in E&P.  Unique identifier would depend on where this data is stored |
-|File    |Sketches have used `uuid`.  A **File** is considered to be a version of a file|
+|File    |Sketches have used `uuid` as a placeholder.  A **File** in the sketches is considered to be an immutable snapshot of a file|
+|Event   |Sketches have used `uuid` as a placeholder.  This will mostly surface as an assigned task or an audit event.  For assigned task it will likely be driven by the eventual system, and could be some form of 'Job Number'|
+|Case    |Sketches have used `uuid` as a placeholder.  This is an important unique identifier as it will be the element that ties together all internal and core information about an FBO|
