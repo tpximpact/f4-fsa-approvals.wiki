@@ -56,7 +56,9 @@
 
 **Prototyping**
 
-- [Design Considerations](design-considerations)
+- [Design Considerations](Design-considerations)
+- [Application form](Prototype-application-form.md)
+- [Case management system](Prototype-case-management-system.md)
 - [Analysis](prototype-analysis)
 - Walkthrough
 
