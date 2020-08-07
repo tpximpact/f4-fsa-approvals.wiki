@@ -3,7 +3,7 @@ The approvals application form is currently completely paper-based. It is a Micr
 - We are able to conditionally show the user questions based on the answers they give
 - - This has been incorporated into the prototype and is shown clearly in the [form flow document](https://miro.com/app/board/o9J_kpUXKYg=/)
 - - Users will be given different paths through the form based on their answers, for example the type of business a user is running, the type of application the user wishes to complete, or the type of establishment and animals going through it will give different follow-on questions.
-- - This could be extended further by allowing the user to skip through whole sections and have some areas auto complete - for instance in the case of an additional approval the user could simply enter the current approval number and then the exisiting data would be brought back - there would be no need to ask the user for this information again when the FSA already has it.
+- - This could be extended further by allowing the user to skip through whole sections and have some areas auto complete - for instance in the case of an additional approval the user could simply enter the current approval number and then the exisiting data would be brought back - there would be no need to ask the user for this information again when the FSA already has it.s
 
 
 ## Results and feedback
