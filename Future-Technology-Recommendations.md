@@ -12,7 +12,7 @@ The majority of the information that is handled by the approvals team relates to
 
 The majority of the fields on the approvals spreadsheet are related to dates that events, e.g. an FVL visit, are due to happen.  Similarly, two time consuming reports, the HOD and FVL reports are primarily based around the numbers of application related work items being performed, and determining whether they are being performed on time.
 
-Any case management system that is capable of the following would negate the need to manually build these reports.
+Any case management system that is capable of the following would negate the need to manually track this data and build these reports.
 * Tracking the time at which events happen
 * Allocating a unit of work to an FSA worker
 * Setting due dates for a piece of work
