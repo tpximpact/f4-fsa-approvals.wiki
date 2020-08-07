@@ -14,6 +14,7 @@
 - [Scope](scope)
 - [Findings](themes)
 - [Recommendations](recommendations)
+- [Service Proposal](service-proposal)
 - [Backlog](backlog)
 - [Service Assessment](interim-service-assessment)
 
