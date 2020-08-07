@@ -1,5 +1,5 @@
-[Prototype application form](https://fsa-approvals-application-form.herokuapp.com/start)
-[Application form user flow (Miro)](https://miro.com/app/board/o9J_kpUXKYg=/)
+- [Prototype application form](https://fsa-approvals-application-form.herokuapp.com/start)
+- [Application form user flow (Miro)](https://miro.com/app/board/o9J_kpUXKYg=/)
 
 # Overview
 The approvals application form is currently completely paper-based. It is a Microsoft Word document that is downloaded, printed and sent by the FBO to the FSA. This is not ideal, as it requires that users have a word processor that supports this format. We identified early in the project that the approvals application form would be a candidate for prototyping. Many other Government services are going digital and the introduction of accessibility legislation means there is a need to provide suitable tools to allow for user completion. We identified that the [Government Digital Service (GDS) Prototyping Toolkit](https://govuk-prototype-kit.herokuapp.com/docs) would be ideal for testing our hypotheses. The GDS Prototyping Toolkit is a tried and tested set of tools designed for prototyping and made accessible. By leveraging this we were able to build a digital application form in a short amount of time.
