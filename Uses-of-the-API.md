@@ -18,7 +18,7 @@ The contents of the approval row (converted to JSON) are the following:
     "EstablishmentNumber": 8217,
     "EstablishmentName": "S-xxxxxxxxx",
     "Country": "England",
-    "Address": "xxxxxxxxx-DT6 3SF",
+    "Address": "xxxxxxxxx-DT6 xxx",
     "WaitingFor": "FVLToContactFBO"
 }
 ```
