@@ -20,7 +20,7 @@ The word 'event' here means 'a thing that has happened, or needs to happen durin
 
 In a real system, events such as these could be modelled in many different ways.  Perhaps internal (approvals) activities would be modelled as 'Tasks' to contrast them with activities performed by an external user.  An off-the-shelf system will likely already have a model of tasks and work that would be adopted.
 
-No matter what, the core of an event is that it should be possible to determine _what_ was done _when_, corresponding to _Type_ and _Created On_.
+No matter what, the core of an event is that it should be possible to determine _what_ was done _when_ and by _whom_, corresponding to _Type_, _Created On_, and _Assignee_.  Storing extra information as a full audit log is useful, e.g. _Created By_ and _Updated By_.  This ensures that in the event of a failure, or a problematic process, it is possible to determine what the issue was.
 
 In many cases, an event is a marker that something _should_ be done, by a specific individual or team.  The scheduled event captures this, adding information to capture who an event should be done by, when it should be done by, and when it was actually completed.  Some of this information could be empty at points in time.  For example:
 * A scheduled event with no assignee is an issue, as it indicates that no one has been assigned to this task.  
