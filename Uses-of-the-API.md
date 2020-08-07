@@ -1,4 +1,4 @@
-The following data structure is taken from row 1556 of the spreadsheet, for establishment 8217.  Further data is not listed here for privacy reasons.  At the time of the approvals log snapshot, this application had completed its first visit, and was waiting for the 3 month deadline, for another FVL visit.
+The following data structure is taken from row 1556 of the spreadsheet, for establishment 8217.  Data has been removed for privacy reasons.  At the time of the approvals log snapshot, this application had completed its first visit, and was waiting for the 3 month deadline, for another FVL visit.
 
 The contents of the approval row (converted to JSON) are the following:
 ```
