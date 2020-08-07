@@ -63,4 +63,4 @@ The core issues with the data stores and processes above are that:
 * Aggregation of information in the approvals log is done manually
 * It is hard to build a picture of the entire lifecycle of one entry in the approvals log from an auditing perspective
 
-The following pages will examine what data needs to be stored and read from the perspective of the approvals team with a view to reducing the duplication of data, and manual effort to maintain a view of an FBOs approval journey.  Limitations of the current technical architecture will be discussed, and the various technical options that are available to improve this system.
+The following pages will examine what data needs to be stored and read from the perspective of the approvals team with a view to reducing the duplication of data, and manual effort to maintain a view of an FBOs approval journey.  Various technical options and considerations are presented to improve this system.
