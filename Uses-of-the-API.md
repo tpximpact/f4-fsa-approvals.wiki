@@ -115,7 +115,7 @@ To clarify, this is distinct from an **Operator**, and is instead calling out th
 
 Currently, the concept of who a task is waiting for is determined by a name entry in a spreadsheet.  This is error prone, and difficult to report on.  For example, if a user wants to know:
 _What are all the tasks currently blocked by any FVL?_
-_What are the applications that are waiting for completion by <a specific person>?_
+_What are the applications that are waiting for completion by a specific person?_
 
 These questions are dependent on the correct text being entered into the correct box.  Having a record that centrally identifies a person (Which could be a record ID in E&P, or a Microsoft account ID) that also links to further information about that person allows reporting on the status and interaction between tasks and people in any way needed.  The first example above roughly corresponds to the following SQL:
 
