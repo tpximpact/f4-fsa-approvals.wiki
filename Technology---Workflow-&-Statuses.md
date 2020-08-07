@@ -27,3 +27,5 @@ when an event is completed for an application
   if they are all completed
     change the status
 ```
+
+One complexity in automation will come from the fact that events are repeated in a different context.  For example, an FVL will visit multiple times, triggering the same workflow.
