@@ -142,3 +142,12 @@ Ideally, it would be possible to determine:
 Having a system that intercepts interactions with the file store, and audits changes, allows for answering these questions.  Linking an application entry to the relevant files (and the relevant versions of those files) reduces the workload involved in building a picture of the current state of an application.
 
 A **File** entry would be immutable, with an optional link back to a previous version of a file.  This enables building a history of a file, and determining where changes have happened between creation and the final use, for example: understanding that the original version that was uploaded was not the same as the version that was sent to an FBO.
+
+## Unique Identifiers
+The ability to uniquely identify and reference complex objects from multiple places is critical to several of the above benefits, such as being able to identify tasks in flight assigned to job roles.  For example, a **Person** is currently stored by name in the approvals log, e.g. to identify that, for example, an FVL is assigned to an FBO.  The audit fields added to the event records such as `createdBy`, `updatedBy` also should link to a **Person**, and name is not a good unique identifier.
+
+Other entities, or types of data that do not have a unique identifier in the FSA data standards are listed below:
+| Entity | Description |
+|--------|-------------|
+|Person  |Assigned a `number` as an identifier in the sketches, based on the likely primary key in E&P.  Unique identifier would depend on where this data is stored |
+|File    |Sketches have used `uuid`.  A **File** is considered to be a version of a file|
