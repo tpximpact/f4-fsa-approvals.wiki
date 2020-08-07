@@ -3,7 +3,7 @@ The process for an FBO application and approval relies heavily on manual activit
 * Examines the current data operations that are performed
 * Discusses possible technical approaches - [Link](https://github.com/notbinary/fsa-approvals/wiki/High-Level-Technology-Approaches)
 * Proposes a [demonstration API](https://notbinary.github.io/fsa-approvals/) to discuss the form of data that _should_ be captured - [Link](https://github.com/notbinary/fsa-approvals/wiki/Data-and-API)
-* Provides examples of existing log entries to demonstrate those benefits - [Link](https://github.com/notbinary/fsa-approvals/wiki/Example-Data-Reformat)
+* Applies the API to existing log entries, and discusses what data changes are needed - [Link](https://github.com/notbinary/fsa-approvals/wiki/Uses-of-the-API)
 * Discusses application statuses from the perspective of automation & data - [Link](https://github.com/notbinary/fsa-approvals/wiki/Technology---Workflow-&-Statuses)
 * Provides technical recommendations for further consideration - [Link](https://github.com/notbinary/fsa-approvals/wiki/Future-Technology-Recommendations)
 
