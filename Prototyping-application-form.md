@@ -1,10 +1,21 @@
+[Prototype application form](https://fsa-approvals-application-form.herokuapp.com/start)
+[Application form user flow](https://miro.com/app/board/o9J_kpUXKYg=/)
+
 # Overview
-The approvals application form is currently completely paper-based. It is a Microsoft Word document that is downloaded, printed and sent by the FBO to the FSA. This is not ideal, as it requires that users have a word processor that supports this format. We identified early in the project that the approvals application form would be a candidate for prototyping. Many other Government services are going digital and the introduction of accessibility legislation means there is a need to provide suitable tools to allow for user completion. We identified that the Government Digital Service (GDS) Prototyping Toolkit would be ideal for testing our hypotheses. The GDS Prototyping Toolkit is a tried and tested set of tools designed for prototyping and made accessible. By leveraging this we were able to build a digital application form in a short amount of time.
+The approvals application form is currently completely paper-based. It is a Microsoft Word document that is downloaded, printed and sent by the FBO to the FSA. This is not ideal, as it requires that users have a word processor that supports this format. We identified early in the project that the approvals application form would be a candidate for prototyping. Many other Government services are going digital and the introduction of accessibility legislation means there is a need to provide suitable tools to allow for user completion. We identified that the [Government Digital Service (GDS) Prototyping Toolkit](https://govuk-prototype-kit.herokuapp.com/docs) would be ideal for testing our hypotheses. The GDS Prototyping Toolkit is a tried and tested set of tools designed for prototyping and made accessible. By leveraging this we were able to build a digital application form in a short amount of time.
 
 The first step for this prototype was to move the form as-is to the digital format, this was completed in Week 2 and was a proof of concept to ensure that this approach would be viable.
 
 ## Walkthrough
 (LINK TO WALKTHROUGH HERE)
+
+### Upon submission
+Upon submitting the application a few back-office processes will be started:
+    1. The data will be sent into the approvals log (current) / database (potential future option). This removes the need for the team to enter data into multiple places and removes the risk to the data integrity.
+    2. A new approval entry is created and the timeline of events is automatically set-up in preparation - Review, conduct visit, write report etc. 
+    3. The approvals team is automatically informed of the new application. Specifically, the approvals team member that is responsible for the area/cluster that the establishment sits under. We will know this from the postcode of the establishment in question and can automate this job. It is currently a manual process of the Approvals team.
+    4. Any relevant teams/people with responsibility will be attached to the case - e.g. FVLs, finance team member, approvals team member etc (see the [Case Management System Prototype](prototype-case-management-system) for more details).
+    5. Any background checks will be carried out - such as the SSRS report currently run manually by the Approvals team.
 
 ## Opportunities
 The completion of the shift from paper to digital showed how a relatively small first step could transform the service for users. Moving on through the project we returned to the beginning with the form - how the flow could look. Given that we have a digital solution, we now have a lot more options available:
