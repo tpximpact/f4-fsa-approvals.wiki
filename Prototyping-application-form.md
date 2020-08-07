@@ -16,7 +16,6 @@ The completion of the shift from paper to digital showed how a relatively small 
 - Currently manual tasks, such as validation and finance checks can be automated - Currently the team has to run a check using SQL Server Reporting Services (SSRS) to see if the applicant has had any establishments previously. This check could be automated and run upon submission of the application form.
 - Version control - a single digital source means that users cannot use out of date paper forms and changes/fixes can be quickly incorporated.
 
-
 ## Design elements
 ### Accessibility and usability
 The GDS Prototyping Toolkit is accessible as standard. This conforms to the new accessibility legislation and has been tested by the GDS, it was also put through a WAVE accessibility checker for this project and passed.
