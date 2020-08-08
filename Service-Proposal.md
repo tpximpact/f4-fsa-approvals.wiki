@@ -1,7 +1,7 @@
 IN PROGRESS
 
 ## 
-## When is it right to modernise Approvals?
+## What does it mean to 'modernise' Approvals?
 
 Food business operators are required by law to seek approval from the Food Standards Agency (FSA) and/or other competent authority before commencing food production activities. An approval helps to define how and when they will be regulated and monitored as part of the effort to safeguard food safety and animal health in the UK. 
 
@@ -40,11 +40,15 @@ An approval is something that an FBO needs throughout the period they are regula
 
 * **From data entry to information management** - Because information collection has been fixed on form-filling, it has naturally lead to a need to transfer that information into various systems. As different systems or new business processes have been introduced the workload of collecting and entering information has increased and become more time-consuming. Whenever large amounts of information are being re-keyed manually the scope for error or misinterpretation expands and the time required for quality checking increases.
 
+* **From data capture to data driven** -  
+
+* **From admin to case management** - 
+
 * **From admin to request management** -
 
 * **From dependency to self-service** - There is little or no capacity for FBOs or other parts of the FSA to self-serve in finding and, where appropriate, maintaining approvals information. By identifying workflows and individuals tasks, we can pick out those tasks that could be candidates for self-service and reducing the heavy reliance on manual information distribution. Allowing people to self-serve does not mean open access to everything. By mapping out workflows and tasks to a more granular level we can identify where self-service is most relevant and design technology to enable people to support themselves with a 'just enough' approach. 
 
-* **From performance targets to continuous improvement** -
+* **From performance targets to continuous improvement** - Current key performance indicators focus on time-based deadlines for completing particular tasks. In some cases, such as where an FBO adopts a seasonal pattern of operations, these indicators cannot be achieved for practical reasons and become irrelevant. The current silo-based nature of the approvals lifecycle makes it difficult to smooth over the break points in the process and track the success of approvals end-to-end. By making the approval as centre of attention rather than the task, we can start to reduce these silos, measure end-to-end process success, and address areas for improvement.
 
 
 ## Enabling change
@@ -56,7 +60,9 @@ First, the Service Proposal defines an Approval as:
 * Having three elements: an FBO, a premises, and one or more activities.
 * Being made up of a collection of pieces of data and information about those elements that is maintained over time.
 
-Second, the Service Proposal accepts that:
+Second, the Service Proposal works on the assumption that:
+* An **approval is not a one-off decision** or event but something that continues over a period of time, or lifecycle.
+* An approval has a different status at various points in the lifecycle, and these statuses can refer to the FBO, the premises, and/or one or more activities. Typically, a status is 'Not yet approved', 'Approved', and 'No longer approved'.
 * The **lifecycle** of an approval is comprised of a number of **workflows**, more or less aligned with business processes.
 * Work done to an approval is largely about creating and maintaining data and information, and communicating those changes to the right people at the right time.
 * Work is completed through one or more '**jobs to be done**', or tasks. 
@@ -67,17 +73,10 @@ Second, the Service Proposal accepts that:
 
 
 
+## Approvals re-imagined 
+Core components
 
 
-
-
-
-
-
-
- 
-
-## Core components
 
 
 ## Service outcomes
