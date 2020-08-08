@@ -43,7 +43,7 @@ An approval is something that an FBO needs throughout the period they are regula
 
 ## Enabling change
 
-To enables these transitions, we need to lay out some basic definitions. These are not necessarily new, but they are not really currently captured. They become more critical if there is to be any attempt to digitise, automate, and/or leverage data from new ways of working.
+To enables these transitions, we need to lay out some basic definitions. These are not necessarily new, but they become more critical if there is to be any attempt to digitise, automate, and/or leverage data from new ways of working.
 
 First, the Service Proposal defines an Approval as:
 * Being part of an ongoing relationship between a FBO and the FSA.
