@@ -26,7 +26,7 @@ The Service Proposal uses the following working principles:
 
 
 ### Steering a shift in mindset
-Any change in the way longstanding work gets done will need, or bring about, a shift in the way people view and understand how things work. To help steer that change, we can see a future Approvals service moving the FSA:
+Any change in the way longstanding work gets done will need, or bring about, a shift in the way people view and understand how things work. To help steer that change, we can imagine a future Approvals service as moving the FSA:
 
 * **From forms to enduring records and usable data** - Today, information that supports approvals is largely collected, created, and maintained using forms. These forms may be online but they are based on traditional data collection methods which were designed for paper records. We don't need to think like that now; we have technology and tools available that mean we can rethink how we collect, manage and share information and leverage the data it provides. 
 
