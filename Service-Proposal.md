@@ -1,21 +1,26 @@
 IN PROGRESS
 
 ## 
-## When is it right to modernise?
+## When is it right to modernise Approvals?
 
-Food business operators are required by law to seek approval from the Food Standards Agency (FSA) and/or other competent authority before commencing food production activities. An approval helps to define how and when they will be regulated and monitored as part of the effort to safeguard food safety in the UK. 
+Food business operators are required by law to seek approval from the Food Standards Agency (FSA) and/or other competent authority before commencing food production activities. An approval helps to define how and when they will be regulated and monitored as part of the effort to safeguard food safety and animal health in the UK. 
 
 Where the FSA is the competent authority for an activity, the path to approval has evolved over time as the FSA has brought together earlier agencies and regulatory bodies. As with many organisations, processes, procedures and tools have been inherited, adapted, and revised over time, typically in a piece-meal way, in response to the needs at a particular time. 
 
-The Service Proposal sets out a vision for updating the way Approvals are delivered. It describes how processes and procedures could be modernised in an appropriate way, applying technology at a level that is relevant to the work being done and the context in which it is completed. While the proposal focuses on the role of digitisation, it does not assume technology is the only answer and highlights where other structural elements, such as service design and operational policy, could help to drive improvements and efficiencies. 
+This Service Proposal sets out a vision for updating the way Approvals are delivered. It describes how processes and procedures could be modernised in an appropriate way, applying technology at a level that is relevant to the work being done and the context in which it is completed. While the proposal focuses on the role digitisation can play, it does not assume technology or automation is the only answer and highlights where other structural elements, such as service design and operational policy, could help to drive improvements and efficiencies. 
 
 
 ## Re-imagining Approvals as a service
 In the Service Lifecycle, we have demonstrated how "Approvals" is not simply a set of administrative tasks but part of a broader process that enables a Food Business Operator (FBO) to operate. We've seen that the process involves numerous teams, roles and individuals across the FSA and beyond. We have seen how the FBO is not just a 'customer' of the FSA but a key player in ensuring approvals can function as a way of delivering official controls.
 
-We have shown that although it would be possible to ringfence those admin tasks, redesign procedures and update the tools used, in practice they do not function in isolation and that by viewing things with a wider service lens it is possible to see how smaller incremental changes in one place can drive benefits up- and downstream.
+We have shown that although it would be possible to ringfence those admin tasks, redesign procedures, and update the tools used, in practice they do not function in isolation and that by viewing things with a wider service lens it is possible to see how smaller incremental changes in one place can drive benefits up- and downstream.
 
-By representing Approvals as a series of lifecycle stages, workflows and tasks we set up an environment where it becomes easier to deconstruct the way things work today; re-imagine how they could be done in future; and put them back together in ways that facilitate continuous improvement both externally to the FBO experience, and internally to the FSA ways of working.
+By representing Approvals as a series of lifecycle stages, workflows and tasks we set up an environment where it becomes easier to deconstruct the way things work today; re-imagine how they could be done in future; and put them back together in ways that creates space for continuous improvement both externally in the FBO experience, and internally to the FSA ways of working.
+
+Deconstructing the current process allows us to distinguish between workflows and tasks that are about managing requests, and those that are about administering approvals over time. This means we can start to apply an approach based on service management good practice as we re-imagine how approvals could work.
+
+Deconstructing the current process also allows us to reveal more clearly where Approvals depends on human intervention, and where this needs to be preserved and ideally enhanced in any future service. At various points through the Approvals lifecycle, expertise is needed to support decision making with veterinary, legal, food standards and policy judgement and experience. We can hopefully start to pick out what data and information is needed at those points and make sure it is available, accessible, and usable.
+
 
 ### Service Proposal principles:
 The Service Proposal uses the following working principles: 
