@@ -3,7 +3,9 @@ IN PROGRESS
 ## 
 ## When is it right to modernise?
 
-Food business operators are required by law to seek approval from the Food Standards Agency (FSA) and/or other competent authority before commencing food production activities. An approval helps to define how and when they will be regulated and monitored as part of the effort to safeguard food safety in the UK. Where the FSA is the competent authority for an activity, the path to approval has evolved over time as the FSA has brought together earlier agencies and regulatory bodies. As with many organisations, processes, procedures and tools have been inherited, adapted, and revised over time, typically in a piece-meal way, in response to the needs at a particular time. 
+Food business operators are required by law to seek approval from the Food Standards Agency (FSA) and/or other competent authority before commencing food production activities. An approval helps to define how and when they will be regulated and monitored as part of the effort to safeguard food safety in the UK. 
+
+Where the FSA is the competent authority for an activity, the path to approval has evolved over time as the FSA has brought together earlier agencies and regulatory bodies. As with many organisations, processes, procedures and tools have been inherited, adapted, and revised over time, typically in a piece-meal way, in response to the needs at a particular time. 
 
 The Service Proposal sets out a vision for updating the way Approvals are delivered. It describes how processes and procedures could be modernised in an appropriate way, applying technology at a level that is relevant to the work being done and the context in which it is completed. While the proposal focuses on the role of digitisation, it does not assume technology is the only answer and highlights where other structural elements, such as service design and operational policy, could help to drive improvements and efficiencies. 
 
