@@ -40,7 +40,7 @@ An approval is something that an FBO needs throughout the period they are regula
 
 * **From data entry to information management** - Because information collection has been fixed on form-filling, it has naturally lead to a need to transfer that information into various systems. As different systems or new business processes have been introduced the workload of collecting and entering information has increased and become more time-consuming. Whenever large amounts of information are being re-keyed manually the scope for error or misinterpretation expands and the time required for quality checking increases.
 
-* **From data capture to data driven** -  
+* **From data capture to data driven** -  The focus today is on capturing information from FBOs at the start of their relationship with the FSA and repeatedly through the time they require an approval. That information is logged in multiple systems for use by different departments and teams in the FSA but it cannot be described as data that can be leveraged, at least not easily. Using the information being captured to identify regional or seasonal trends, or manage and deploy resources as effectively as possible is difficult and an entirely manual task of reviewing and extracting facts and figures.
 
 * **From admin to case management** - 
 
