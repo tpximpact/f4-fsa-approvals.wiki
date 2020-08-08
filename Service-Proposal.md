@@ -15,7 +15,7 @@ In the Service Lifecycle, we have demonstrated how "Approvals" is not simply a s
 
 We have shown that although it would be possible to ringfence those admin tasks, redesign procedures, and update the tools used, in practice they do not function in isolation and that by viewing things with a wider service lens it is possible to see how smaller incremental changes in one place can drive benefits up- and downstream.
 
-By representing Approvals as a series of lifecycle stages, workflows and tasks we set up an environment where it becomes easier to deconstruct the way things work today; re-imagine how they could be done in future; and put them back together in ways that creates space for continuous improvement both externally in the FBO experience, and internally to the FSA ways of working.
+By representing Approvals as a series of lifecycle stages, workflows and tasks we set up an environment where it becomes easier to deconstruct the way things work today; re-imagine how they could be done in future; and put them back together in ways that creates space for continuous improvement both externally in the FBO experience, and internally to the FSA ways of working. It makes it easier to decide the amount of digitisation and automation at a level that is appropriate and proportionate for the work being done.
 
 Deconstructing the current process allows us to distinguish between workflows and tasks that are about managing requests, and those that are about administering approvals over time. This means we can start to apply an approach based on service management good practice as we re-imagine how approvals could work.
 
