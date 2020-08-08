@@ -29,6 +29,7 @@ The Service Proposal uses the following working principles:
 * Automation where it makes sense.
 * Self-service where it is possible.
 
+These principles mean we can right-size a future solution for the scope, scale and volumes of approvals work.
 
 ### Steering a shift in mindset
 Any change in the way longstanding work gets done will need, or bring about, a shift in the way people view and understand how things work. To help steer that change, we can imagine a future Approvals service as moving the FSA:
