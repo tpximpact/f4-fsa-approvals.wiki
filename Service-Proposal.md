@@ -33,9 +33,9 @@ An approval is something that an FBO needs throughout the period they are regula
 
 * **From data entry to information management** - Because information collection has been fixed on form-filling, it has naturally lead to a need to transfer that information into various systems. As different systems or new business processes have been introduced the workload of collecting and entering information has increased and become more time-consuming. Whenever large amounts of information are being re-keyed manually the scope for error or misinterpretation expands and the time required for quality checking increases.
 
-* **From dependency to self-service** - There is little or no capacity for FBOs or other parts of the FSA to self-serve in finding and, where appropriate, maintaining approvals information. By identifying workflows and individuals tasks, we can pick out those tasks that could be candidates for self-service and reducing the heavy reliance on manual information distribution.
+* **From admin to request management** -
 
-* **From admin to request management** - 
+* **From dependency to self-service** - There is little or no capacity for FBOs or other parts of the FSA to self-serve in finding and, where appropriate, maintaining approvals information. By identifying workflows and individuals tasks, we can pick out those tasks that could be candidates for self-service and reducing the heavy reliance on manual information distribution.
 
 * **From performance targets to continuous improvement** -
 
