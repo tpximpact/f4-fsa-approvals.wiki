@@ -21,6 +21,7 @@ By representing Approvals as a series of lifecycle stages, workflows and tasks w
 The Service Proposal uses the following working principles: 
 
 * Digitisation where it is right.
+* Automation where it makes sense.
 * Self-service where it is possible.
 
 
@@ -35,7 +36,7 @@ An approval is something that an FBO needs throughout the period they are regula
 
 * **From admin to request management** -
 
-* **From dependency to self-service** - There is little or no capacity for FBOs or other parts of the FSA to self-serve in finding and, where appropriate, maintaining approvals information. By identifying workflows and individuals tasks, we can pick out those tasks that could be candidates for self-service and reducing the heavy reliance on manual information distribution.
+* **From dependency to self-service** - There is little or no capacity for FBOs or other parts of the FSA to self-serve in finding and, where appropriate, maintaining approvals information. By identifying workflows and individuals tasks, we can pick out those tasks that could be candidates for self-service and reducing the heavy reliance on manual information distribution. Allowing people to self-serve does not mean open access to everything. By mapping out workflows and tasks to a more granular level we can identify where self-service is most relevant and design technology to enable people to support themselves with a 'just enough' approach. 
 
 * **From performance targets to continuous improvement** -
 
