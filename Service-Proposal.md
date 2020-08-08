@@ -35,6 +35,8 @@ An approval is something that an FBO needs throughout the period they are regula
 
 * **From dependency to self-service** - There is little or no capacity for FBOs or other parts of the FSA to self-serve in finding and, where appropriate, maintaining approvals information. By identifying workflows and individuals tasks, we can pick out those tasks that could be candidates for self-service and reducing the heavy reliance on manual information distribution.
 
+* **From admin to request management** - 
+
 * **From performance targets to continuous improvement** -
 
 
@@ -56,9 +58,9 @@ Second, the Service Proposal accepts that:
 * Workflows and tasks are typically triggered by an event, such as a request to create or change something. Completing one workflow or task may trigger another to start.
 
 
-## A future approvals service
 
-Adopting a request management mindset
+
+
 
 
 
