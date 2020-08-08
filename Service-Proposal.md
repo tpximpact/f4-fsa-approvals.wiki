@@ -10,7 +10,7 @@ Where the FSA is the competent authority for an activity, the path to approval h
 The Service Proposal sets out a vision for updating the way Approvals are delivered. It describes how processes and procedures could be modernised in an appropriate way, applying technology at a level that is relevant to the work being done and the context in which it is completed. While the proposal focuses on the role of digitisation, it does not assume technology is the only answer and highlights where other structural elements, such as service design and operational policy, could help to drive improvements and efficiencies. 
 
 
-### Re-imagining Approvals as a service
+## Re-imagining Approvals as a service
 In the Service Lifecycle, we have demonstrated how "Approvals" is not simply a set of administrative tasks but part of a broader process that enables a Food Business Operator (FBO) to operate. We've seen that the process involves numerous teams, roles and individuals across the FSA and beyond. We have seen how the FBO is not just a 'customer' of the FSA but a key player in ensuring approvals can function as a way of delivering official controls.
 
 We have shown that although it would be possible to ringfence those admin tasks, redesign procedures and update the tools used, in practice they do not function in isolation and that by viewing things with a wider service lens it is possible to see how smaller incremental changes in one place can drive benefits up- and downstream.
