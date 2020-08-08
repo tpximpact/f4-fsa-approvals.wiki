@@ -1,31 +1,40 @@
 IN PROGRESS
 
 ## 
+## When is it right to modernise?
 
-In the Service Lifecycle, we have demonstrated how "Approvals" is not simply a set of administrative tasks but part of a broader process that enables a Food Business Operator (FBO) to operate, and which involve numerous teams, roles and individuals across the Food Standards Agency (FSA) and beyond.
+Food business operators are required by law to seek approval from the Food Standards Agency (FSA) and/or other competent authority before commencing food production activities. An approval helps to define how and when they will be regulated and monitored as part of the effort to safeguard food safety in the UK. Where the FSA is the competent authority for an activity, the path to approval has evolved over time as the FSA has brought together earlier agencies and regulatory bodies. As with many organisations, processes, procedures and tools have been inherited, adapted, and revised over time, typically in a piece-meal way, in response to the needs at a particular time. 
+
+The Service Proposal sets out a vision for updating the way Approvals are delivered. It describes how processes and procedures could be modernised in an appropriate way, applying technology at a level that is relevant to the work being done and the context in which it is completed. While the proposal focuses on the role of digitisation, it does not assume technology is the only answer and highlights where other structural elements, such as service design and operational policy, could help to drive improvements and efficiencies. 
+
+
+### Re-imagining Approvals as a service
+In the Service Lifecycle, we have demonstrated how "Approvals" is not simply a set of administrative tasks but part of a broader process that enables a Food Business Operator (FBO) to operate. We've seen that the process involves numerous teams, roles and individuals across the FSA and beyond. We have seen how the FBO is not just a 'customer' of the FSA but a key player in ensuring approvals can function as a way of delivering official controls.
 
 We have shown that although it would be possible to ringfence those admin tasks, redesign procedures and update the tools used, in practice they do not function in isolation and that by viewing things with a wider service lens it is possible to see how smaller incremental changes in one place can drive benefits up- and downstream.
 
 By representing Approvals as a series of lifecycle stages, workflows and tasks we set up an environment where it becomes easier to deconstruct the way things work today; re-imagine how they could be done in future; and put them back together in ways that facilitate continuous improvement both externally to the FBO experience, and internally to the FSA ways of working.
 
+### Service Proposal principles:
+The Service Proposal uses the following working principles: 
 
-## Establishing core principles
+* Digitisation where it is right.
+* Self-service where it is possible.
 
-The Service Proposal is based on a set of principles that help us define the
 
-* 
+### Steering a shift in mindset
+Any change in the way longstanding work gets done will need, or bring about, a shift in the way people view and understand how things work. To help steer that change, we can see a future Approvals service moving the FSA:
 
-Transitions
+* **From forms to enduring records and usable data** - Today, information that supports approvals is largely collected, created, and maintained using forms. These forms may be online but they are based on traditional data collection methods which were designed for paper records. We don't need to think like that now; we have technology and tools available that mean we can rethink how we collect, manage and share information and leverage the data it provides. 
 
-The Service Proposal sets up cultural and mindset shifts:
+An approval is something that an FBO needs throughout the period they are regulated by the FSA. The FSA uses approvals to deliver its legislative obligations and ensure enough of the right people are in the right place at the right time to protect food safety. It is a living set of information that must be accurate and up to date. Modern tools allow us to treat it like that in real, or near-real, time.
 
-* From forms to enduring records and usable data - 
+* **From data entry to information management** - Because information collection has been fixed on form-filling, it has naturally lead to a need to transfer that information into various systems. As different systems or new business processes have been introduced the workload of collecting and entering information has increased and become more time-consuming. Whenever large amounts of information are being re-keyed manually the scope for error or misinterpretation expands and the time required for quality checking increases.
 
-* From data entry to information management - Today, information that supports approvals is largely collected, created, and maintained using forms. These forms may be online but they are based on traditional data collection tools which were designed for paper data management. 
+* **From dependency to self-service** - There is little or no capacity for FBOs or other parts of the FSA to self-serve in finding and, where appropriate, maintaining approvals information. By identifying workflows and individuals tasks, we can pick out those tasks that could be candidates for self-service and reducing the heavy reliance on manual information distribution.
 
-* From dependency to self-service - There is little or no capacity for FBOs or other parts of the FSA to self-serve in finding and, where appropriate, maintaining approvals information. By identifying workflows and individuals tasks, we can pick out those tasks that could be candidates for self-service and reducing the heavy reliance on manual information distribution.
+* **From performance targets to continuous improvement** -
 
-* From performance targets to continuous improvement - 
 
 ## Enabling change
 
