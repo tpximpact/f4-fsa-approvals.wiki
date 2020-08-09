@@ -82,8 +82,7 @@ The future approvals service would be comprised of three key layers:
 ### User enablement
 User enablement is delivered by:
 * User-focussed access points that lower the barriers to engage with the approvals process.<br><br>For FBOs, this means the facility to supply the information required to gain approval and then to update that information as required by the process.
-<br><br>For the Approvals Team, this means the facility to view information about an approval, track work that is carried out on that approval, 
-<br><br>For other stakeholders in the approvals lifecycle, this means having the facility to view information about an approval, track work that is carried out on that approval, and interact with the process at specified points. For example, to be assigned a task and to confirm when that task has been completed.
+<br><br>For the Approvals Team, this means the facility to view information about an approval; assign, accept and perform work to create, manage and maintain an approval; and track work that is carried out on that approval by stakeholders across the FSA.<br><br>For other stakeholders in the approvals lifecycle, this means having the facility to view information about an approval that is relevant to their role; track work that is carried out on that approval; and interact with the process at specified points. For example, to be assigned a task and to confirm when that task has been completed.
 
 ### Workflow enablement
 Workflow enablement is delivered by:
