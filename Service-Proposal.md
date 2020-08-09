@@ -61,6 +61,7 @@ First, the Service Proposal defines an Approval as:
 Second, the Service Proposal works on the assumption that:
 * An **approval is not a one-off decision** or event but something that continues over a period of time, or lifecycle.
 * An approval has a different status at various points in the lifecycle, and these statuses can refer to the FBO, the premises, and/or one or more activities. Typically, a status is 'Not yet approved', 'Approved', and 'No longer approved'.
+* Moving an approval through the lifecycle is a mix of administrative tasks and decision-driven actions. Decisions require analysis of information available at a given moment and judgement based on business rules and expertise knowledge.
 * The **lifecycle** of an approval is comprised of a number of **workflows**, more or less aligned with business processes.
 * Work done to an approval is largely about creating and maintaining data and information, and communicating those changes to the right people at the right time.
 * Work is completed through one or more '**jobs to be done**', or tasks. 
@@ -69,10 +70,14 @@ Second, the Service Proposal works on the assumption that:
 * Workflows and tasks are typically triggered by an event, such as a request to create or change something. Completing one workflow or task may trigger another to start.
 
 
-
-
 ## Approvals re-imagined 
-Core components
+A future approvals service is 
+
+To deliver, the service would be comprised of three core components:
+
+* Tools that enable user-focussed interaction.
+* Workflow
+* Data modelling and storage
 
 
 
