@@ -45,7 +45,7 @@ This refers to data that is currently held in **E&P**, and the **SIR** system as
 ## Example of API Use
 
 ![Example use of API diagram](https://user-images.githubusercontent.com/4345596/89120252-c010a080-d4ac-11ea-9d58-4316c3f78491.jpg)
-_Fig 3: An example use of the API to manage a set of activities_ [Open In New Tab](https://user-images.githubusercontent.com/4345596/89120252-c010a080-d4ac-11ea-9d58-4316c3f78491.jpg)
+_Fig 3: An example use of the API to manage a set of activities_ [Open Image](https://user-images.githubusercontent.com/4345596/89120252-c010a080-d4ac-11ea-9d58-4316c3f78491.jpg)
 
 To make it clearer, Figure 3 illustrates how this API could be used to model a set of activities.
 
