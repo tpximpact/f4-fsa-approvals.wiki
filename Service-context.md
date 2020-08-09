@@ -9,8 +9,37 @@
 
 ## Governance overview
 
-- [ ] List international and national legal context and drivers (Service Lead)
-- [ ] List key internal and external policy guidance (Service Lead)
+Approvals are a requirement of the legislation governing food safety, animal health, and traceability. Governance is multi-layered, starting with EU and UK domestic regulations and accompanied by FSA operational policy and guidance.
+
+The key pieces of legislation that govern approvals are:
+
+### Regulations for FBOs
+
+* Regulation (EC) No. 178/2002 Food Law
+* Regulation (EC) No. 852/2004 General rules on hygiene
+* Regulation (EC) No. 853/2004 Specific hygiene rules for products of animal origin
+
+### Regulations for the Competent Authority
+
+* Regulation (EC) No. 178/2002 Food Law
+* Regulation (EC) No.882/2004 General rules for official controls
+* Regulations (EC) No. 854/2004 Specific rules for official controls on products of animal origin
+
+### Key documentation
+The legislative and regulatory requirements governing approvals are interpreted by the FSA in the following sections of the Manual for Official Controls:
+* [Ch.1 - Introduction](https://drive.google.com/file/d/1y7HSAIX7y7DPtwO-lMsNiOGNylpRR3lD/view?usp=sharing)
+* [Ch.4.2 - HACCP based procedures](https://drive.google.com/file/d/1uznIhj75PfaX4AY9-qna-9pmEhXXFKll/view?usp=sharing)
+* [Ch.7 - Enforcement](https://drive.google.com/file/d/1MX-1fForgvrBXCEPLHT5D2LYLM-6ow_q/view?usp=sharing) with a particular focus on the Intervention Protocol.
+
+The legislative, regulatory and procedural requirements covering approvals are documented in the following sections of the Meat Industry Guide:
+* [Ch.1 - Introduction](https://drive.google.com/file/d/1yeKETNiG4CMJqK5PpuEk8r-kZOki0tf5/view?usp=sharing)
+* [Ch.2 - Design and Facilities](https://drive.google.com/file/d/1P18vYtv-FEmIS9765lHVVoUm-U_zGQJ1/view?usp=sharing)
+* [Ch.9 - HACCP Principles](https://drive.google.com/file/d/1knR9vY5gE88qaFCU6MdvmgHsk38UaIqj/view?usp=sharing)
+
+The FSA's operational policy is documented and made available in:
+* [Operational Policy for the Approval of Food Establishments  Undertaken by the Food Standards Agency (Feb 2020)](https://drive.google.com/file/d/1mfwCVscm0r-hgkjY6TV1FvrpDv05PGSp/view?usp=sharing)
+
 - [ ] Identify key service components that have defined governance constraints  (Service Lead)
 - [ ] Summarise legal or similar status of service outputs (Service Lead)
 
+**Note**. Links are provided to the versions of documentation used at the time of this discovery (June-August 2020).
