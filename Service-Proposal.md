@@ -13,7 +13,7 @@ This Service Proposal sets out a vision for updating the way Approvals are deliv
 ## Re-imagining Approvals as a service
 In the Service Lifecycle, we have demonstrated how "Approvals" is not simply a set of administrative tasks but part of a broader process that enables a Food Business Operator (FBO) to operate. We've seen that the process involves numerous teams, roles and individuals across the FSA and beyond. We have seen how the FBO is not just a 'customer' of the FSA but a key player in ensuring approvals can function as a way of delivering official controls.
 
-We have shown that although it would be possible to ringfence those admin tasks, redesign procedures, and update the tools used, in practice they do not function in isolation and that by viewing things with a wider service lens it is possible to see how smaller incremental changes in one place can drive benefits up- and downstream.
+We have shown that although it would be possible to ringfence those admin tasks, redesign procedures, and update the tools used, in practice these tasks do not function in isolation and that with a wider service lens it is possible to see how smaller incremental changes in one place can drive benefits up- and downstream.
 
 By representing Approvals as a series of lifecycle stages, workflows and tasks we set up an environment where it becomes easier to deconstruct the way things work today; re-imagine how they could be done in future; and put them back together in ways that creates space for continuous improvement both externally in the FBO experience, and internally to the FSA ways of working. It makes it easier to decide the amount of digitisation and automation at a level that is appropriate and proportionate for the work being done.
 
