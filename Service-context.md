@@ -41,7 +41,7 @@ The FSA's operational policy is documented and made available in:
 
 **Note**. Links are provided to the versions of documentation used at the time of this discovery (June-August 2020).
 
-## Governance constraints
+### Governance constraints
 
 - [ ] Identify key service components that have defined governance constraints  (Service Lead)
 - [ ] Summarise legal or similar status of service outputs (Service Lead)
