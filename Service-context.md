@@ -25,7 +25,7 @@ The key pieces of legislation that govern approvals are:
 * Regulation (EC) No.882/2004 General rules for official controls
 * Regulations (EC) No. 854/2004 Specific rules for official controls on products of animal origin
 
-### Key documentation
+### Policy and procedure documentation
 The legislative and regulatory requirements governing approvals are interpreted by the FSA in the following sections of the Manual for Official Controls:
 * [Ch.1 - Introduction](https://drive.google.com/file/d/1y7HSAIX7y7DPtwO-lMsNiOGNylpRR3lD/view?usp=sharing)
 * [Ch.4.2 - HACCP based procedures](https://drive.google.com/file/d/1uznIhj75PfaX4AY9-qna-9pmEhXXFKll/view?usp=sharing)
