@@ -6,7 +6,7 @@ The service blueprint provides a view of the end-to-end service, the task-level 
 
 For this discovery/prototyping project, there are two service blueprints:
 * An 'As Is' blueprint describing Approvals as they operate in July 2020.
-* A 'To Be' blueprint depicting where touchpoints could change in relation to the Service Proposal.
+* A 'To Be' blueprint depicting where touchpoints could change in relation to the Service Proposal and the prototypes created as part of this discovery.
 
 The context for the blueprint is [<service context>](service-context).
 
@@ -36,7 +36,7 @@ Based on research and analysis in [<discovery timeframe>](timeline-and-ceremonie
 **Note.** 
 
 
-Activities that relate to operating the service are also included as 'jobs to be done'. These tend to run in parallel to the main service delivery. They are often the things that 'just happen' and which can be easy to dismiss as being separate from FCI and CCIR.
+Activities that relate to operating the service are also included as 'jobs to be done'. These tend to run in parallel to the main service delivery. They are often the things that 'just happen' and which can be easy to dismiss as being separate from approvals.
 
 ## Enabling components
 Each column in the blueprint shows an enabling component, such as the user/stakeholder, governance, and the information and/or technology being used. It also shows any metrics and the constraints that should be taken into account when designing and operating the service.
