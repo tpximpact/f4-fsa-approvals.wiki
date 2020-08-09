@@ -45,3 +45,9 @@ However, the internal work processes of the approvals team, and the form of repo
 An additional significant source of work is copying data from the central system of record (E&P, via SSRS reports) into open publication systems.  There is already a semi-digital solution here, with systems such as APMS handling part of the conversion.  It is questionable whether this should require any manual input from the approvals team at all, and could instead be built from the system of record directly.  If the data available in this system is exposed via an API, this reduces the complexity of this task.  
 
 Systems like APMS are simply providing a new form for the approvals team to fill in, relying on human judgement to convert between different data structures, such as the different hierarchy between FSA activities and the EU mandated hierarchy to be displayed in the open data formats.  They are also required due to the need to merge FSA approved establishments with **Local Authority** approved establishments, which are given to the team in an unstructured format over email.
+
+APMS entry is a time consuming task, and involves:
+* Re-entering an address
+* Mapping the approved activities from the FSA structure to the APMS data structure.
+
+Both of these tasks could be automated by pulling this data from the central system of record, and mapping it where necessary.  The approvals team are also responsible for keying in data from local authorities, which are recieved by email.  An examination of why this is necessary, or why the local authorities cannot enter this data themselves has not be conducted, but would further reduce manual data entry by the approvals team.
