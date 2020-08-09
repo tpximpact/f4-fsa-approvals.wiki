@@ -71,16 +71,16 @@ Second, the Service Proposal works on the assumption that:
 
 
 ## Approvals re-imagined 
-Re-imagining Approvals as a service means adopting a service management approach and implementing customer service good practice. This approach provides the framework for changing the perception of approvals from an administrative process to a case management system.
+Re-imagining Approvals as a service means **adopting a service management approach** and **implementing customer service good practice**. This approach provides the framework for changing the perception of approvals from an administrative process to a case management system.
 
-The concept focuses on the continuing relationship between an FBO and the FSA, and the use of the approval to manage and maintain that relationship.
+The concept **focuses on the continuing relationship between an FBO and the FSA**, and the use of the approval to manage and maintain that relationship.
 This is based on the idea that an approval is a data asset with attributes and a status. Attributes must always include an FBO, a premises, and one or more activity.
 
 Work is done whenever any one of the attributes is changed. 
 
-Each action is logged and timestamped against the approval so an audit trail is created that provides a readily available record of the engagement between the FBO and the FSA. 
+Each action is logged and timestamped against the approval so **an audit trail is created that provides a readily available record of the engagement between the FBO and the FSA**. 
 
-This audit trail also provides data that can be leveraged to monitor and manage FSA workloads, resources and efficiencies.
+This audit trail also provides **data that can be leveraged to monitor and manage FSA workloads, resources, performance and efficiencies**.
 
 The future approvals service would be comprised of three key layers:
 
