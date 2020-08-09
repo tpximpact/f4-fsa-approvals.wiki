@@ -51,3 +51,5 @@ APMS entry is a time consuming task, and involves:
 * Mapping the approved activities from the FSA structure to the APMS data structure.
 
 Both of these tasks could be automated by pulling this data from the central system of record, and mapping it where necessary.  The approvals team are also responsible for keying in data from local authorities, which are recieved by email.  An examination of why this is necessary, or why the local authorities cannot enter this data themselves has not be conducted, but would further reduce manual data entry by the approvals team.
+
+The mapping between APMS and open publication (Octopub), involves manually exporting and uploading CSVs.  There does not appear to be any human intervention needed here, these systems have just not currently been designed to talk to each other.
