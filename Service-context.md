@@ -3,9 +3,22 @@
 - [ ] Summarise service scope and where the service fits into the organisation's programme of business activities (Service Lead)
 - [ ] Summarise the operational structure, including high-level customer, staffing and transactional volumes of key service outputs (Service Lead)
 
+### Operational structure:
+**Customer base**
+* 169-197 x FBOs submitting applications for approvals per year between 2016-19.
 
+**Fulfilment**
 
+* 6 x Approvals Team administrators
+* 9 x Field Veterinary Leads
+* 18 x Field Veterinary Coordinators
 
+* Approvals Panel
+
+**Dependencies**
+* Revenue & Accounting Team
+* Audit Team (RDOT)
+* Field Inspection Team (Field Ops)
 
 ## Governance overview
 
@@ -42,9 +55,4 @@ The FSA's operational policy is documented and made available in:
 **Note**. Links are provided to the versions of documentation used at the time of this discovery (June-August 2020).
 
 ### Governance constraints
-
-- [ ] Identify key service components that have defined governance constraints  (Service Lead)
-- [ ] Summarise legal or similar status of service outputs (Service Lead)
-
-* The FSA is required by Government to publish a list of approved establishments. 
 * As a government agency, the FSA is required to meet forthcoming guidelines governing accessibility of its public platforms and tools. Any future approvals solution must comply with [The Public Sector Bodies (Websites and Mobile Applications) (No. 2) Accessibility Regulations 2018](https://www.legislation.gov.uk/uksi/2018/952/contents/made) which comes into force in September 2020.
