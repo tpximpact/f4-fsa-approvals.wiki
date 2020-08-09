@@ -46,4 +46,5 @@ The FSA's operational policy is documented and made available in:
 - [ ] Identify key service components that have defined governance constraints  (Service Lead)
 - [ ] Summarise legal or similar status of service outputs (Service Lead)
 
-* The FSA must publish 
+* The FSA is required by Government to publish a list of approved establishments. 
+* As a government agency, the FSA is required to meet forthcoming guidelines governing accessibility of its public platforms and tools. Any future approvals solution must comply with [The Public Sector Bodies (Websites and Mobile Applications) (No. 2) Accessibility Regulations 2018](https://www.legislation.gov.uk/uksi/2018/952/contents/made) which comes into force in September 2020.
