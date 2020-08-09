@@ -71,23 +71,32 @@ Second, the Service Proposal works on the assumption that:
 
 
 ## Approvals re-imagined 
-Re-imagining Approvals as a service means implementing a service management approach and adopting customer service good practice. This approach provides the framework for changing the perception of approvals from an administrative process to a case management system.
+Re-imagining Approvals as a service means adopting a service management approach and implementing customer service good practice. This approach provides the framework for changing the perception of approvals from an administrative process to a case management system.
+
+The concept focuses on the continuing relationship between an FBO and the FSA, and the use of the approval to manage and maintain that relationship.
+This is based on the idea that an approval is a data asset with attributes and a status. Attributes must always include an FBO, a premises, and one or more activity.
+
+Work is done whenever any one of the attributes is changed.
+
+Each action is logged and timestamped against the approval so an audit trail is created that provides a readily available record of the engagement between the FBO and the FSA. 
+
+This audit trail also provides data that can be leveraged to monitor and manage FSA workloads, resources and efficiencies.
 
 The future approvals service would be comprised of three key layers:
 
 * **User enablement** - Tools that facilitate user-focussed interaction, capture information and knowledge, and trigger workflows and tasks.
 * **Workflow enablement** - Work management tools and procedures that can initiate and track automated tasks and enhance manual work.
-* **Information enablement** - Data modelling that automates the capture, storage and redistribution of information, to support automated tasks and enhanced manual work.  
+* **Information enablement** - Data modelling that structures the capture, storage and redistribution of information so that it supports automated tasks, enhanced manual work, and reporting.  
 
 ### User enablement
 User enablement is delivered by:
-* User-focussed access points that lower the barriers to engage with the approvals process.<br><br>For FBOs, this means the facility to supply the information required to gain approval and then to update that information as required by the process.
+* User-focussed access points that lower the barriers to engage with the approvals process.<br><br>For FBOs, this means the facility to supply the information required to gain approval and then to update that information as required by the process. The first step is to enable FBOs to apply for approval online via the food.gov website.
 <br><br>For the Approvals Team, this means the facility to view information about an approval; assign, accept and perform work to create, manage and maintain an approval; and track work that is carried out on that approval by stakeholders across the FSA.<br><br>For other stakeholders in the approvals lifecycle, this means having the facility to view information about an approval that is relevant to their role; track work that is carried out on that approval; and interact with the process at specified points. For example, to be assigned a task and to confirm when that task has been completed.
 
 ### Workflow enablement
 Workflow enablement is delivered by:
-* Workflow diagrams that break the end-to-end approvals lifecycle into a series of outcome-specific flows and show the potential path(s) to completing approvals work. These act as 'wiring diagrams' between the user/system interaction points and the data flow that underpins each transaction in the process.
-* A workflow engine that manages triggers and tasks, and helps to automate the approvals process.
+* Workflow diagrams that break the end-to-end approvals lifecycle into a series of outcome-specific flows and show the available path(s) to completing approvals work. These act as 'wiring diagrams' between the user/system interaction points and the data flow that underpins each transaction in the process.
+* A workflow engine that manages triggers and end points, either automating actions or notifying the relevant stakeholder(s) to complete a task. Triggers can be automated and/or controlled manually as appropriate.
 
 ### Information enablement
 Information enablement is delivered by:
@@ -95,9 +104,8 @@ Information enablement is delivered by:
 * API models that facilitate the sharing and redistribution of data from approvals to relevant systems at appropriate times.
 
 
-
 ## Service outcomes
-* Silo working is reduced or removed as approvals are managed and maintained collaboratively across the FSA as part of a lifecycle involving multiple stakeholders.
+* Silo working is reduced or removed as approvals are managed and maintained collaboratively across the FSA as part of a lifecycle involving multiple stakeholders. 
 * Data is made more available and usable as information is re-designed and re-organised so that it can be re-used and re-purposed. 
-* 
+* By automating tasks where appropriate, space is created to reinvent the support provided to FBOs. This could include in-screen/field-level guidance, live chat/text, and an expansion of the phone support currently available which has created a good reputation for the Approvals Team among the FBO community.
 
