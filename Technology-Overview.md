@@ -32,11 +32,13 @@ There are two reports built manually from the approvals log data.
 * The HOD Report manually aggregates the approvals data for each FVL, determining how many missed deadlines each has had.
 * The fortnightly FVL report is sent to each of the three FVLs assigned to each approvals team member, to prompt them on nearing deadlines, and to provide their deadlines for the next time period.
 
+Limitations of these reports are that they are costly in effort to build, due to requiring manual assembly.
+
 In addition to the above, an approval involves interactions with many teams or specialists via email.  For example, financial background checks take place when an FBO applies for approval, which are co-ordinated through emails sent between the finance team and the approvals team.
 
 Finally, data is published to [data.gov.uk](https://data.gov.uk/), and to [data.food.gov.uk](https://data.food.gov.uk/catalog) to comply with open data standards.  FSA data is merged with Local Authority approved establishments and inserted into APMS (A K2 system).  The local authority data is recieved via email, and is provided in an unstructured format that is hard to automate.
 
-Limitations of these reports are that they are costly in effort to build, due to requiring manual assembly.
+The current approach for publishing the open data via Octopub is described as 'flaky', frequently not working, or having an inability to function if lots of FSA data uploads are happening at the same time.
 
 # Files
 
