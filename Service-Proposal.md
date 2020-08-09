@@ -25,9 +25,9 @@ Deconstructing the current process also allows us to reveal more clearly where A
 ### Service Proposal principles:
 The Service Proposal uses the following working principles: 
 
-* Digitisation where it is right.
+* Digitisation where it is possible.
 * Automation where it makes sense.
-* Self-service where it is possible.
+* Self-service where it is right.
 
 These principles mean a future solution can be right-sized for the scope, scale and volumes of approvals work.
 
@@ -71,14 +71,29 @@ Second, the Service Proposal works on the assumption that:
 
 
 ## Approvals re-imagined 
-Re-imagining Approvals as a service means implementing good practice from customer service.
+Re-imagining Approvals as a service means implementing a service management approach and adopting customer service good practice. This approach provides the framework for changing the perception of approvals from an administrative process to a case management system.
 
-To enable adeliver, the service would be comprised of three core components:
+The future approvals service would be comprised of three key layers:
 
-* Tools that enable user-focussed interaction.
-* Workflow
-* Data modelling and storage
+* **User enablement** - Tools that facilitate user-focussed interaction, capture information and knowledge, and trigger workflows and tasks.
+* **Workflow enablement** - Work management tools and procedures that can initiate and track automated tasks and enhance manual work.
+* **Information enablement** - Data modelling that automates the capture, storage and redistribution of information, to support automated tasks and enhanced manual work.  
 
+### User enablement
+User enablement is delivered by:
+* User-focussed access points that lower the barriers to engage with the approvals process.<br><br>For FBOs, this means the facility to supply the information required to gain approval and then to update that information as required by the process.
+<br><br>For the Approvals Team, this means the facility to view information about an approval, track work that is carried out on that approval, 
+<br><br>For other stakeholders in the approvals lifecycle, this means having the facility to view information about an approval, track work that is carried out on that approval, and interact with the process at specified points. For example, to be assigned a task and to confirm when that task has been completed.
+
+### Workflow enablement
+Workflow enablement is delivered by:
+* Workflow diagrams that break the end-to-end approvals lifecycle into a series of outcome-specific flows and show the potential path(s) to completing approvals work. These act as 'wiring diagrams' between the user/system interaction points and the data flow that underpins each transaction in the process.
+* A workflow engine that manages triggers and tasks, and helps to automate the approvals process.
+
+### Information enablement
+Information enablement is delivered by:
+* Data modelling that define data types and states that can be used to trigger and control workflows and tasks.
+* API models that facilitate the sharing and redistribution of data from approvals to relevant systems at appropriate times.
 
 
 
