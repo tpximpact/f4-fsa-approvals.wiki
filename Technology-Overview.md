@@ -21,7 +21,7 @@ Limitations of this data store are that it is unwieldy, due to using an excel sp
 This is a small part of the larger central data system, the 'Single Information Repository' database.  It holds information about an FBO who is currently operating, what activities are performed and at which sites, what the status they are operating under is, and locations of their sites and contact/legal addresses such as billing addresses.
 
 ![E&P Overview](https://user-images.githubusercontent.com/4345596/89121507-6cf01b00-d4b7-11ea-8efa-3e61d2077b61.jpg)
-_Fig 1: An overview of the rough structure of E&P as has been determined to date_
+_Fig 1: An overview of the rough structure of E&P as has been determined to date_ [Expand image](https://user-images.githubusercontent.com/4345596/89121507-6cf01b00-d4b7-11ea-8efa-3e61d2077b61.jpg)
 
 Limitations of this data store are that input to it is from an inflexible interface, another set of forms for the approvals team to enter data into.  Data export is either from that interface, or from SSRS reports against the database.  In its current form, it could not be easily used as a record store to link data against from other systems.
 
