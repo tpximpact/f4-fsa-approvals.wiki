@@ -39,7 +39,11 @@ The legislative, regulatory and procedural requirements covering approvals are d
 The FSA's operational policy is documented and made available in:
 * [Operational Policy for the Approval of Food Establishments  Undertaken by the Food Standards Agency (Feb 2020)](https://drive.google.com/file/d/1mfwCVscm0r-hgkjY6TV1FvrpDv05PGSp/view?usp=sharing)
 
+**Note**. Links are provided to the versions of documentation used at the time of this discovery (June-August 2020).
+
+## Governance constraints
+
 - [ ] Identify key service components that have defined governance constraints  (Service Lead)
 - [ ] Summarise legal or similar status of service outputs (Service Lead)
 
-**Note**. Links are provided to the versions of documentation used at the time of this discovery (June-August 2020).
+* The FSA must publish 
