@@ -1,4 +1,4 @@
-The process for an FBO application and approval relies heavily on manual activities, data entry into electronic systems, spreadsheets and emails.  This section of the wiki
+The process for an FBO application and approval relies heavily on manual activities, data entry into electronic systems, spreadsheets and emails.  The following pages:
 
 * Examines the current data operations that are performed
 * Discusses possible technical approaches - [Link](https://github.com/notbinary/fsa-approvals/wiki/High-Level-Technology-Approaches)
