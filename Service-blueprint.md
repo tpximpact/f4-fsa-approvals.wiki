@@ -21,7 +21,7 @@ The blueprint addresses a service-level view; the user-level experience is addre
 
 Each row in the blueprint represents a stage or activity in the service lifecycle. Each stage is broken down to show the **'jobs to be done'**, the activities that make up how **Approvals** are delivered as part of a much longer sequence of **'from the farm to the fork'** activities.
 
-This gives us a sense of the tasks involved in delivering an end-to-end service, and shows that Approvals is neither a standalone pieces of work nor a purely administrative task.
+This gives us a sense of the tasks involved in delivering an end-to-end service, and shows that Approvals is neither a standalone, one-off piece of work nor a purely administrative task.
 
 Based on research and analysis in [<discovery timeframe>](timeline-and-ceremonies), the blueprint has been designed around the following stages in the approval by the FSA journey:
 
