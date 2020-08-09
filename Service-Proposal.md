@@ -90,18 +90,18 @@ The future approvals service would be comprised of three key layers:
 
 ### User enablement
 User enablement is delivered by:
-* User-focussed access points that lower the barriers to engage with the approvals process.<br><br>For FBOs, this means the facility to supply the information required to gain approval and then to update that information as required by the process. The first step is to enable FBOs to apply for approval online via the food.gov website.
+* **User-focussed access points that lower the barriers to engage with the approvals process**.<br><br>For FBOs, this means the facility to supply the information required to gain approval and then to update that information as required by the process. The first step is to enable FBOs to apply for approval online via the food.gov website.
 <br><br>For the Approvals Team, this means the facility to view information about an approval; assign, accept and perform work to create, manage and maintain an approval; and track work that is carried out on that approval by stakeholders across the FSA.<br><br>For other stakeholders in the approvals lifecycle, this means having the facility to view information about an approval that is relevant to their role; track work that is carried out on that approval; and interact with the process at specified points. For example, to be assigned a task and to confirm when that task has been completed.
 
 ### Workflow enablement
 Workflow enablement is delivered by:
-* Workflow diagrams that break the end-to-end approvals lifecycle into a series of outcome-specific flows and show the available path(s) to completing approvals work. These act as 'wiring diagrams' between the user/system interaction points and the data flow that underpins each transaction in the process.
-* A workflow engine that manages triggers and end points, either automating actions or notifying the relevant stakeholder(s) to complete a task. Triggers can be automated and/or controlled manually as appropriate.
+* **Workflow diagrams that break the end-to-end approvals lifecycle into a series of outcome-specific flows and show the available path(s) to completing approvals work**. These act as 'wiring diagrams' between the user/system interaction points and the data flow that underpins each transaction in the process.
+* **A workflow engine that manages triggers and end points**, either automating actions or notifying the relevant stakeholder(s) to complete a task. Triggers can be automated and/or controlled manually as appropriate.
 
 ### Information enablement
 Information enablement is delivered by:
-* Data modelling that define data types and states that can be used to trigger and control workflows and tasks.
-* API models that facilitate the sharing and redistribution of data from approvals to relevant systems at appropriate times.
+* **Data modelling that define data types and states** that can be used to trigger and control workflows and tasks.
+* **API models that facilitate the sharing and redistribution of data** from approvals to relevant systems at appropriate times.
 
 
 ## Service outcomes
