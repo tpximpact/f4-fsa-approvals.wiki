@@ -1,6 +1,9 @@
-(This document is a work in progress)
-
 # Digitisation of the application form
+Prototypes of this work are available here: <need link to prototype write up>
+
+Whether a digital form would entirely replace the paper form is a business consideration.  While it would come with significant benefits: having the data instantly and accurately mapped to a valid digital format, if paper forms also needed to be supported some form of manual input would still be necessary.  There would still be value in this digital form however, as it could be used by the approvals team when entering data, reducing the effort of translating between very different formats, e.g. application form to approvals log, or application form to E&P.
+
+Once the data is stored from the digital application form, mapping it into the central data store would depend on implementation.  If E&P continues to be this store, work would need to be commissioned to create a valid data structure that could be mapped into E&P.  If instead an appropriate API is available, this work is significantly reduced, and does not rely on a third party.  This is a theme of this recommendations page.  Being dependent on a third party to perform any tasks to get data into or out of the central database in an automated manner will slow any potential change, and means the FSA does not truly own their data.
 
 # Exposing and linking to FSA data via APIs
 It is beyond the scope of this document to propose a replacement for E&P or SIR.  The data that relates to an approved application is already stored in E&P, so the database is clearly fit for that purpose.  Previous extensions have been made to SIR and E&P, such as for timesheeting, via Civica, so developing extensions to this system _could_ follow a similar format.  However, the technical approach of previous extensions has apparently been to build data structures and use NHibernate to map them into an SIR format.  General limitations of this technical approach have already been covered [here](https://github.com/notbinary/fsa-timesheeting/wiki/technology-overview#timesheet-system).  
