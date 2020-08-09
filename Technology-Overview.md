@@ -65,4 +65,12 @@ The core issues with the data stores and processes above are that:
 * Aggregation of information in the approvals log is done manually
 * It is hard to build a picture of the entire lifecycle of one entry in the approvals log from an auditing perspective
 
+Critically, all of the manual processes, data entry and interaction with flaky systems are **not** one off tasks, but must be re-done every time any relevant data changes for an FBO.  E.g. An FBO adding a new approved activity would involve updating:
+* The approvals log,
+* Wisdom (If there were scanned documents involved)
+* E&P
+* APMS
+* Octopub
+* Data.Gov.UK
+
 The following pages will examine what data needs to be stored and read from the perspective of the approvals team with a view to reducing the duplication of data, and manual effort to maintain a view of an FBOs approval journey.  Various technical options and considerations are presented to improve this system.
