@@ -71,9 +71,9 @@ Second, the Service Proposal works on the assumption that:
 
 
 ## Approvals re-imagined 
-A future approvals service is 
+Re-imagining Approvals as a service means implementing good practice from customer service.
 
-To deliver, the service would be comprised of three core components:
+To enable adeliver, the service would be comprised of three core components:
 
 * Tools that enable user-focussed interaction.
 * Workflow
@@ -83,4 +83,7 @@ To deliver, the service would be comprised of three core components:
 
 
 ## Service outcomes
+* Silo working is reduced or removed as approvals are managed and maintained collaboratively across the FSA as part of a lifecycle involving multiple stakeholders.
+* Data is made more available and usable as information is re-designed and re-organised so that it can be re-used and re-purposed. 
+* 
 
