@@ -14,6 +14,16 @@ Regardless of whether these these systems are replaced, they also currently focu
 
 If the central data for the FSA exists in an accessible data format, such as an API, this reduces the complexity of improving the approvals team's workflows.  Most of the additional manual work for the approvals team is around tracking **who** is needed to gather or update data for that central store, and **when** they are expected to do it by.  This data is covered in the next section.
 
+# Extending the FSA data models to account for non-approved FBOs, and ensuring flexibility of this data
+Take this scenario:
+_An FBO applies for FSA approval.  They then cancel their request at some point in the lifecycle before being even conditionally approved._
+
+This is an instance of data that would not currently be able to be stored in E&P, as the approvals team do not enter data into this system until at least conditional approval is granted.  However, this data still must exist as an entity in order to be referenced for approvals purposes, e.g. assigning an FVL.
+
+While it is _possible_ to work around this, to create a separate data store that holds 'approvals only' data, and then to map that data into the central system at the point conditional approval is granted, this will present a wide variety of problems.  A 'shadow' data structure that almost entirely maps to the 'real' data structures would need to be maintained.  Complexity will emerge when linking other data to an 'Establishment' that now might exist in one, or both of these structures.  For example, the uploaded documents that initially might point to an 'Approval', must all be changed to point to an 'Approved Establishment'.
+
+A better way forward is to get this data into the central data system as soon as possible, and have it excluded from reports or systems that only want to deal with approved establishments (e.g. Open data publication reports).  This allows separating data concerns, i.e. there is 'approvals' data, which only relates to case management and task organisation, and 'establishment' data, which relates to the FSA's model of an establishment, whether or not it is approved.
+
 # Adopting or building a central 'work/case management' system
 The majority of the information that is handled by the approvals team relates to internal work activity.  Examples are: assisting in managing the case-load of an FVL, and ensuring that FBO interactions happen within their allocated time.
 
