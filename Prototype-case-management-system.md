@@ -3,9 +3,9 @@
 - [Wireframe (Miro)](https://miro.com/app/board/o9J_ko1N5ok=/)
 
 # Overview
-![Case management dashboard view](/uploads/design/overview.png "The overview view of all of a user's open cases and new notifications and updates")
+![Case management dashboard view](uploads/design/overview.png "The overview view of all of a user's open cases and new notifications and updates")
 
-![A single case view](/uploads/design/caseview.png "An individual case")
+![A single case view](uploads/design/caseview.png "An individual case")
 
 
 The case management system is a prototype system envisaged for use by the Approvals team throughout the life-cycle of an approval. It seeks to replace the multiple systems in use for approvals - the Approvals Log (Microsoft Excel spreadsheet), APMS, and E&P (see [next steps](#further-consideration-and-next-steps) for information on how this could work). The system would have jobs going on in the background - pulling in the approvals application form submissions, storing files including supporting documents, photos, and PDFs for instance. Different teams within the FSA will have access to this system so they can make use of the same data and view and update the process of the approval. Once approved the FBO will remain within this system and be viewable for the time that they have an active approval with the FSA. Once withdrawn they would be retained within the system/database for the period of time required by the FSA.
@@ -42,42 +42,42 @@ The teams within the FSA are working in isolation with their tools/systems. This
 
 ### The grid
 The prototype has been created using a 12 column grid system. This grid allows for flexibility for different elements of the design. It is suitable for the modular approach that has been taken here.
-![Image of the grid system used to design the prototype](/uploads/design/the-grid.png "The grid in action")
+![Image of the grid system used to design the prototype](uploads/design/the-grid.png "The grid in action")
 
 ### FSA Pattern Library
 The colours and typefaces have been taken directly from the [FSA pattern library](https://pl.food.gov.uk). Other elements have taken inspiration from exisiting elements in the pattern library. have been designed with similar elements from the pattern library:
 - **Notifications** - Notifications for the user take a cue from the [Latest news](https://pl.food.gov.uk/#latestNews) element in the FSA pattern library. They are used on the overview page to alert the user of updates to any cases they are attached to. If another team member completes an action, they will be informed of this.
-  ![Notifications on the overscreen](/uploads/design/notifications.png "Notifications in the prototype")
+  ![Notifications on the overscreen](uploads/design/notifications.png "Notifications in the prototype")
 
 - **Checklists** - The overview screen uses the design component for checklists from the pattern library. Once completed a job will show a tick beside it.
-  ![Work for this week in the prototype](/uploads/design/work-for-this-week.png "Notifications in the prototype")
+  ![Work for this week in the prototype](uploads/design/work-for-this-week.png "Notifications in the prototype")
 
 ### Cards
 Cards are used in the prototype as a method of displaying pieces of related information to the user. They can be scaled up to become wider if necessary. They can be swapped in and out where necessary. They should be used to convey grouped information for a given heading, rather than information that is not related or relevant to each other. Cards have the additional benefit that they can be easily reconfigured for different screen sizes. Whether that is a wide screen desktop vs a smaller laptop, a tablet or a mobile device. Cards can be stacked, the column width and how many cards can fit in these can be automatically scaled and the ordering can be maintained. This can work well when building this as an accessible website. The user can use the keyboard tab button to quickly move through the headings of the cards, clicking into the card they need in order to find out more (this would need to be tested in order to validate).
-![Cards for the case view](/uploads/design/cards.png "Cards highlighted in use on the case view page")
-![Card for general information](/uploads/design/card-general.png "Single sized card for general information")
-![Card for additional documents](/uploads/design/card-uploads.png "Double sized card for additional forms")
+![Cards for the case view](uploads/design/cards.png "Cards highlighted in use on the case view page")
+![Card for general information](uploads/design/card-general.png "Single sized card for general information")
+![Card for additional documents](uploads/design/card-uploads.png "Double sized card for additional forms")
 
 Cards can also be seen in the review process - each heading from the form is contained within a card that the user will sequentially review.
-![Cards for the review process](/uploads/design/cards-review.png "Cards used in the review process")
+![Cards for the review process](uploads/design/cards-review.png "Cards used in the review process")
 
 ### Timeline
 The timeline is an important new feature of the case view screen. It provides at-a-glance information about the current stage, completed work and upcoming work relating to this approval. It is useful as if an FBO wants to know where their application is, the approvals team can quickly answer this question along with what is coming up.
-![The timeline](/uploads/design/timeline.png "The timeline for this case")
+![The timeline](uploads/design/timeline.png "The timeline for this case")
 
 The jobs to do will be created upon submission automatically in the back-end of the system. In this example we see up to the approval FBO feedback report as we do not know what they will do after this - continue with the approval or withdraw.
 
 The current job is highlighted to the user in the form of a small card. A call-to-action will be attached to this if the user has to complete a task. If the user does not have a job to do - because the job is with another team member - they will see what the job is and who it is currently with.
-![Timeline job to do](/uploads/design/timeline-current-cta.png "Timeline job to do with call to action")
-![Timeline job to do](/uploads/design/timeline-current.png "Timeline job to do for another user")
+![Timeline job to do](uploads/design/timeline-current-cta.png "Timeline job to do with call to action")
+![Timeline job to do](uploads/design/timeline-current.png "Timeline job to do for another user")
 
 Completed jobs will appear above the current stage.
-![The timeline](/uploads/design/timeline-current-full.png "The timeline for this case")
+![The timeline](uploads/design/timeline-current-full.png "The timeline for this case")
 
 ### Drawer view
 Where there is a small amount of interaction required we do not send the user to a separate page (such as when reviewing an application). We will show the user the interaction through the sliding drawer view. A judgement approach should be used when approaching the type of data/interactions to be put into a drawer view. An email is a good example of an approriate usage for this device. The user has a relatively simple task to perform with limited options. Likewise, assigning a case to another user.
-![Drawer view reassigning a case](/uploads/design/reassign.png "Drawer view for reassinging a case to another team memeber")
-![Drawer view emailing an FBO](/uploads/design/email.png "Drawer view for Emailing an FBO")
+![Drawer view reassigning a case](uploads/design/reassign.png "Drawer view for reassinging a case to another team memeber")
+![Drawer view emailing an FBO](uploads/design/email.png "Drawer view for Emailing an FBO")
 
 *Care would need to be taken to ensure this is accessible and user acceptance testing would need to be completed to ensure it is usable.*
 
