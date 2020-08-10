@@ -85,7 +85,7 @@ Where there is a small amount of interaction required we do not send the user to
 ![Drawer view reassigning a case](uploads/design/reassign.png "Drawer view for reassinging a case to another team memeber")
 ![Drawer view emailing an FBO](uploads/design/email.png "Drawer view for Emailing an FBO")
 
-****Care will need to be taken to ensure this is accessible and user acceptance testing would need to be completed to ensure it is usable.*
+***Care will need to be taken to ensure this is accessible and user acceptance testing would need to be completed to ensure it is usable.*
 
 ## Results and feedback
 When presented to the Approvals team the design was met with positive response. 
