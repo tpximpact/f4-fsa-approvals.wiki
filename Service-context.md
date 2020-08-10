@@ -1,10 +1,24 @@
 ## Operational context
 
-Approvals and the FSA
+### Approvals and the Food Standards Agency
 
-As part of the measures to safeguard food safety and animal health in the UK, Food Business Operators (FBOs) must seek approval from the relevant Competent Authority prior to commencing specified activities. An approval determines how and when the FBO will be monitored and regulated through their operational life. The Competent Authority responsible is determined by the activity being undertaken.
+As part of the measures to safeguard food safety and animal health in the UK, Food Business Operators (FBOs) must seek approval from the relevant Competent Authority prior to commencing specified food production activities. An approval determines how and when the FBO will be monitored and regulated through their operational life. The Competent Authority responsible is determined by the activity being undertaken and the circumstances of the individual FBO. In the UK, an FBO needs to be granted approval from either the FSA and/or a local authority (England and Wales) or district council (Northern Ireland).
 
-- [ ] Summarise service scope and where the service fits into the organisation's programme of business activities (Service Lead)
+Food Standards Scotland is the competent authority in Scotland, although the FSA is responsible for maintaining and publishing UK-wide approvals information.
+
+The approval is a living record; it must be maintained so it is current and accurately reflects the activities the FBO wishes to carry out. There is a burden of responsibility on both the FBO to provide current and accurate information about their operations, and on the FSA to grant and report approval for regulated activities.
+
+### Approvals in the FSA service value chain
+As part of the Operations Transformation work started in 2018, there are five key areas of activity in the FSA's service value chain. Approvals is the first of these.
+* Approvals
+* Inspections
+* Sampling & Testing
+* Audit
+* Enforcement
+
+Approvals is the service where the FSA 'gets to know the FBO'. Information collected through approvals underpins all of the other services. It helps determine what activities need to be inspected, tested, sampled, and audited and the resources required to do so; knowing what activities are approved and under what circumstances helps determine which regulations are in force and when an FBO is or isn't compliant.
+
+
 - [ ] Summarise the operational structure, including high-level customer, staffing and transactional volumes of key service outputs (Service Lead)
 
 ### Operational structure:
@@ -13,9 +27,9 @@ As part of the measures to safeguard food safety and animal health in the UK, Fo
 
 **Fulfilment**
 
-* 6 x Approvals Team administrators
-* 9 x Field Veterinary Leads
-* 18 x Field Veterinary Coordinators
+* 6 x Approvals Team administrators (RDOT)
+* 9 x Field Veterinary Leads (Field Ops)
+* 18 x Field Veterinary Coordinators (Field Ops)
 
 * Approvals Panel
 
@@ -23,6 +37,9 @@ As part of the measures to safeguard food safety and animal health in the UK, Fo
 * Revenue & Accounting Team
 * Audit Team (RDOT)
 * Field Inspection Team (Field Ops)
+
+
+**Note.** The scope of this discovery extends to meat plant approvals. It is recognised that there is a wider scope of other sectors and further authorisations, and that future service and product initiatives could leverage the output from here.
 
 ## Governance overview
 
