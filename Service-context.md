@@ -9,7 +9,7 @@ Food Standards Scotland is the competent authority in Scotland, although the FSA
 The approval is a living record; it must be maintained so it is current and accurately reflects the activities the FBO wishes to carry out. There is a burden of responsibility on both the FBO to provide current and accurate information about their operations, and on the FSA to grant and report approval for regulated activities.
 
 ### Approvals in the FSA service value chain
-As part of the Operations Transformation work started in 2018, there are five key areas of activity in the FSA's service value chain. Approvals is the first of these.
+As defined within the Operations Transformation Programme, there are five key areas of activity in the FSA's service value chain. Approvals is the first of these.
 * Approvals
 * Inspections
 * Sampling & Testing
