@@ -32,6 +32,8 @@ Ownership of the approvals process rests within Regulatory Delivery and Operatio
 * 9 x Field Veterinary Leads (Field Ops)
 * 18 x Field Veterinary Coordinators (Field Ops)
 
+**Note.** Field Ops staff are not dedicated to approvals work and have other responsibilities to deliver inspections which may take precedence.
+
 **Approvals Decision Making Panel**
 
 The Approvals Panel is convened to handle contentious cases. It brings together senior civil service, legal, veterinary and approvals team expertise to review FVL recommendations and advise on more complex or contentious decisions. The terms of reference for the panel lists its core membership as:
