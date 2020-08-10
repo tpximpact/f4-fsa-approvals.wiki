@@ -20,14 +20,26 @@ An approval can be:
 * Withdrawn by the FSA when it is evident that the FBO will not or cannot reach the required levels of compliance.
 
 ## Mission
-Approvals is where the FSA 
-- [ ] Elaboate what the service enables, key goal, and principal challenge. (Service Lead)
+Approvals is the service where the FSA 'gets to know the FBO'. Information collected through approvals underpins all of the other services by which the FSA delivers the Official Controls to safeguard food safety in the UK. It helps determine what activities need to be inspected, tested, sampled, and audited and the resources required to do so; knowing what activities are approved and under what circumstances helps determine which regulations are in force, when compliance breaches occur, and how enforcement can be applied. 
+
+Having an accurate picture of the FBO also ensures that the FSA can recoup the costs of inspection and that services are invoiced accurately and timely.
+
+With this in mind, it is critical that the FSA has an up to date understanding of the FBO's operations. This has historically been managed via form-based information sharing and data capture in various systems but this approach is increasingly labour-intensive and at odds with a move towards digital services.
 
 ## Vision
 - [ ] Elaborate the strategic goal for how the service is expected to operate. (Service Lead)
 
 ## Goals
+
+
 - [ ] List the successful outcomes of the service, noting where these are currently under-performed (ie, there is a defined service improvement goal, which may or may not be related to this discovery) (Service Lead)
+
+* Submitting information
+* Capturing information
+* Work management
+* 
+
+The Success Criteria section provides an overview of specific goals, and these are also captured against each 'job to be done' in the Service Blueprint.
 
 ## Service Components 
 - [ ] Define the key service components under scrutiny in this discovery, and summarise related known context (Service Lead)
