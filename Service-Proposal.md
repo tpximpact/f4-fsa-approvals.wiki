@@ -1,6 +1,3 @@
-IN PROGRESS
-
-## 
 ## What does it mean to 'modernise' Approvals?
 
 Food business operators are required by law to seek approval from the Food Standards Agency (FSA) and/or other competent authority before commencing food production activities. An approval helps to define how and when they will be monitored and regulated as part of the effort to safeguard food safety and animal health in the UK. 
