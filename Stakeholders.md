@@ -50,7 +50,7 @@ All local authorities and district councils in the UK are stakeholders in mainta
 * 11 x district councils in Northern Ireland
 * 32 x local authorities in Scotland
 
-Note. The 
+**Note.** The [Service Blueprint](https://github.com/notbinary/fsa-approvals/wiki/service-blueprint) provides a detailed view of all stakeholders and touchpoints with the approvals lifecycle.
 
 
 ## User segments
