@@ -58,7 +58,7 @@ Cards are used in the prototype as a method of displaying pieces of related info
 
 ![Cards for the case view](uploads/design/cards.png "Cards highlighted in use on the case view page")
 ![Card for general information](uploads/design/card-general.png "Single sized card for general information")
-![Card for additional documents](uploads/design/card-uploads.png "Double sized card for additional forms")
+![Card for additional documents](uploads/design/cards-uploads.png "Double sized card for additional forms")
 
 Cards can also be seen in the review process - each heading from the form is contained within a card that the user will sequentially review.
 
