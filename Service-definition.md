@@ -10,9 +10,9 @@ Approvals are granted based on the information provided by FBOs regarding the ac
 
 The approval is a living record; it must be maintained so it is current and accurately reflects the activities the FBO wishes to carry out. There is a burden of responsibility on both the FBO to provide current and accurate information about their operations, and on the FSA to grant and report approval for regulated activities.
 
-Reviewing or changing an approval can be driven by an FBO request or based on the outcome of an FSA audit inspection.
+Changing an approval can be driven by an FBO request or be based on the outcome of an FSA audit inspection. An approval may be placed under review where an FBO is non-compliant with the regulations or seen to be operating outside the activities for which is is approved.
 
-An Advisory Visit can be requested whereby the FSA provides pre-approval guidance to an FBO as a paid-for (£340) service. This does not guarantee or fast-track the approval process, and does not replace the system of assessment visits.
+An Advisory Visit can be requested whereby the FSA provides pre-approval guidance to an FBO as a paid-for (£340) service. This does not guarantee approval or fast-track the process, and does not replace the system of assessment visits.
 
 An approval can be:
 * Surrendered by the FBO when they close operations or no longer carry out activities that require FSA approval.
@@ -20,6 +20,7 @@ An approval can be:
 * Withdrawn by the FSA when it is evident that the FBO will not or cannot reach the required levels of compliance.
 
 ## Mission
+Approvals is where the FSA 
 - [ ] Elaboate what the service enables, key goal, and principal challenge. (Service Lead)
 
 ## Vision
