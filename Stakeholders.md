@@ -1,16 +1,57 @@
 ## Service stakeholders 
 
-The service stakeholders identified for this discovery cover the roles and/or teams involved in delivering <one-line statement or summary of service>.
+The service stakeholders identified for this discovery cover the roles and/or teams involved in delivering the Approvals Lifecycle.
 
-- [ ] Identify relevant stakeholder groupings for this service (Service Lead)
-- [ ] List internal and external stakeholders (Service Lead)
+**Customer base**
+* 169-197 x FBOs submitting applications for approvals per year between 2016-19.
+* All approved establishments in the UK which must be entered in the Approved Premises Management System managed by the FSA and published on the food.gov website.
 
-## Stakeholder mapping
+**Fulfilment**
 
-For each stakeholder, the mapping describes their role and influence on the service, and their objective or interest in ensuring the service operates successfully.
+Ownership of the approvals process rests within Regulatory Delivery and Operational Transformation (RDOT). In practice, approvals are delivered by a blended team of approvals administrators and field veterinary staff from RDOT and Field Opeations.
 
-- [ ] Insert stakeholder mapping image 
-- [ ] Link to mapping document
+* 6 x Approvals Team administrators (RDOT)
+* 9 x Field Veterinary Leads (Field Ops)
+* 18 x Field Veterinary Coordinators (Field Ops)
+
+**Note.** Field Ops staff are not dedicated to approvals work and have other responsibilities to deliver inspections which may take precedence.
+
+**Approvals Decision Making Panel**
+
+The Approvals Panel is convened to handle contentious cases. It brings together senior civil service (the Single Authorised Officer), legal, veterinary and approvals team expertise to review FVL recommendations and advise on more complex or contentious decisions. The terms of reference for the panel lists its core membership as:
+* Head of Operations Assurance Division or Head of Field Operations Legal (excluding the Director of Regulatory and Legal Strategy)
+* Director of Wales (where applicable)
+* Approvals Manager (minutes) or other representative from Approvals and Registration Team
+* The Field Veterinary Leader making the recommendation
+* Operations Head Veterinarian
+
+**Dependencies**
+
+The approvals lifecycle cannot be completed without the involvement of:
+* Revenue & Accounting Team
+* Audit Team (RDOT)
+* Field Inspection Team (Field Ops)
+
+**Other FSA stakeholders**
+Other stakeholders within the FSA include those teams who plan and manage resources, oversee contracts with partner and client organisations, and implement business change.
+* Contracts & SLA Team (RDOT)
+* Change & Business Implementation (Field Ops)
+* Ops Transformation Programme
+
+**External stakeholders**
+Competent authorities for approvals is determined by the activity being undertaken by the FBO. 
+
+At various times, an FBO will need to liaise with one or both of the FSA and their local authority/district council. There may be a transfer of approval from the FSA to local authority/district council or vice versa where an FBO add or removes activities from its operations.
+* 343 x local authorities in England & Wales
+* 11 x district councils in Northern Ireland
+
+All local authorities and district councils in the UK are stakeholders in maintaining the public list of all approved establishments which is the responsibility of the FSA but includes establishments approved by other competent authorities. The Approvals Team keys in data from authorities England and Wales; Northern Ireland keys in its own data; data is collected from Scotland.
+* 343 x local authorities in England & Wales
+* 11 x district councils in Northern Ireland
+* 32 x local authorities in Scotland
+
+Note. The 
+
 
 ## User segments
 
