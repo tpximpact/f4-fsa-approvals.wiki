@@ -8,8 +8,6 @@ For this discovery/prototyping project, there are two service blueprints:
 * An 'As Is' blueprint describing Approvals as they operate in July 2020.
 * A 'To Be' blueprint depicting where touchpoints could change in relation to the Service Proposal and the prototypes created as part of this discovery.
 
-The context for the blueprint is [<service context>](service-context).
-
 Touchpoints on the blueprint contain a marker and/or brief statement which should act as triggers for anyone involved in designing or running the service.
 
 The blueprint addresses a service-level view; the user-level experience is addressed elsewhere in [user segments](user-needs#user-segments), [personas](personas), and [user stories](user-stories).
