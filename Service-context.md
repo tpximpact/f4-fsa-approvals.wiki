@@ -21,9 +21,11 @@ Approvals is the service where the FSA 'gets to know the FBO'. Information colle
 
 ### Operational structure:
 **Customer base**
-* 169-197 x FBOs submitting applications for approvals per year between 2016-19.
+* 169-197 x FBOs submitting applications for approvals per year between 2016-19.<br><br>This comprises: 40% applications for new approvals; 46% applications for additional activities; and 13% for re-approvals.
+
 
 **Fulfilment**
+
 Ownership of the approvals process rests within Regulatory Delivery and Operational Transformation (RDOT). In practice, approvals are delivered by a blended team of approvals administrators and field veterinary staff from RDOT and Field Opeations.
 
 * 6 x Approvals Team administrators (RDOT)
@@ -31,6 +33,7 @@ Ownership of the approvals process rests within Regulatory Delivery and Operatio
 * 18 x Field Veterinary Coordinators (Field Ops)
 
 **Approvals Decision Making Panel**
+
 The Approvals Panel is convened to handle contentious cases. It brings together senior civil service, legal, veterinary and approvals team expertise to review FVL recommendations and advise on more complex or contentious decisions. The terms of reference for the panel lists its core membership as:
 * Head of Operations Assurance Division or Head of Field Operations Legal (excluding the Director of Regulatory and Legal Strategy)
 * Director of Wales (where applicable)
@@ -39,6 +42,7 @@ The Approvals Panel is convened to handle contentious cases. It brings together 
 * Operations Head Veterinarian
 
 **Dependencies**
+
 The approvals lifecycle cannot be completed without the involvement of:
 * Revenue & Accounting Team
 * Audit Team (RDOT)
