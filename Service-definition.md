@@ -24,25 +24,42 @@ Approvals is the service where the FSA 'gets to know the FBO'. Information colle
 
 Having an accurate picture of the FBO also ensures that the FSA can recoup the costs of inspection and that services are invoiced accurately and timely.
 
-With this in mind, it is critical that the FSA has an up to date understanding of the FBO's operations. This has historically been managed via form-based information sharing and data capture in various systems but this approach is increasingly labour-intensive and at odds with a move towards digital services.
+With this in mind, it is critical that the FSA has an up to date understanding of the FBO's operations. This has historically been managed via form-based information sharing and data capture in various systems but this approach is increasingly labour-intensive and at odds with a broader move within the FSA towards digital services.
 
-## Vision
-- [ ] Elaborate the strategic goal for how the service is expected to operate. (Service Lead)
+## Vision and goals
+A successful approvals service means that:
 
-## Goals
+* An FBO can submit information about their business and intended operation to the FSA.
+* An FBO can update information about their business and/or operations to the FSA.
+* An FBO can quickly ascertain their approval status.
+<br<br>
+* The Approvals Team can capture information from FBOs.
+* The Approvals Team can log requests and actions performed against an approval.
+* The Approvals Team can notify relevant stakeholders, inside and outside the FSA, regarding work on approvals.
+<br<br>
+* Field Veterinary experts can reference and act upon approvals information.
+* Field Veterinary experts can contribute to the information that enables the FSA to 'know the FBO' and apply the right regulation at the right time.
+<br<br>
+* The Approvals Panel can reference and act upon approvals information and either uphold or challenge Field Veterinary recommendations.
+<br<br>
+* FSA teams and individuals who contribute to the approvals lifecycle, particularly in Finance and the Audit teams, can review approvals information and collaborate on tasks.
+<br<br>
+* The FSA can leverage approvals information to meet its regulatory and reporting obligations.
 
+Current key performance indicators are primarily focussed on:
+* An overall objective to deliver full approval within six months of conditional approval being granted.<br><br>While this target is generally achieved, the lack of segmentation (recognising variations in the sector) means that KPIs are immediately undermined in . A key example is the approval of seasonal operating patterns which cannot, for operational purposes, be completed within the six month timeframe.
+* Deadlines designed to time-box the completion specific assessment visit related tasks, such as responding to an initial FBO enquiry within 10 days and quality checking FVL assessment reports within five days. Anecdotal evidence from user research suggests FBOs are happy with the turnaround time for reports and recommendations.
 
-- [ ] List the successful outcomes of the service, noting where these are currently under-performed (ie, there is a defined service improvement goal, which may or may not be related to this discovery) (Service Lead)
+Charging for advisory visits was introduced in April 2019 to reduce the number of FBOs using the visits as a form of free consultancy that consume significant amounts of FSA expert time. Numbers of visits roughly halved (21 visits logged between July 2019 and February 2020) in the year after charging was introduced albeit from a relatively low base. Ensuring FBO readiness to apply for approval appears to be an ongoing issue.
 
-* Submitting information
-* Capturing information
-* Work management
-* 
+There are no apparent strategic targets around minimising an FBO's "time to operations", even taking into an account that in most cases an FBO must be granted conditional approval and be assessed once operating before full approval is granted. Anecdotal evidence from user research suggests that while the gaps between assessment visits was seen as practical and providing time for FBOs to respond and act, the overall process could seem relentless and designed to find reasons to reject rather than enable compliance. There is potentially a disconnect between the administrative and the assessment approach to approvals.
 
 The [Success Criteria](https://github.com/notbinary/fsa-approvals/wiki/success-criteria) section provides an overview of specific goals, and these are also captured against each 'job to be done' in the [Service Blueprint](https://github.com/notbinary/fsa-approvals/wiki/service-blueprint).
 
 ## Service Components 
-- [ ] Define the key service components under scrutiny in this discovery, and summarise related known context (Service Lead)
-
-
-
+The key service components explored in this discovery are:
+* The way FBOs provide the information needed to apply for approval.
+* The way the Approvals Team receives and captures application for approval information.
+* The way the Approvals Team initiates and logs the tasks to manage and maintain approvals.
+* The way the stakeholders in the approvals process interact, share information, and collaborate on tasks that impact approvals.
+* The way the FSA defines, stores, and leverages data relating to approvals.
