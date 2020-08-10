@@ -27,6 +27,7 @@ Having an accurate picture of the FBO also ensures that the FSA can recoup the c
 With this in mind, it is critical that the FSA has an up to date understanding of the FBO's operations. This has historically been managed via form-based information sharing and data capture in various systems but this approach is increasingly labour-intensive and at odds with a broader move within the FSA towards digital services.
 
 ## Vision and goals
+### Visualising success
 A successful approvals service means that:
 
 * An FBO can submit information about their business and intended operation to the FSA.
@@ -45,7 +46,8 @@ A successful approvals service means that:
 * FSA teams and individuals who contribute to the approvals lifecycle, particularly in Finance and the Audit teams, can review approvals information and collaborate on tasks.
 <br><br>
 * The FSA can leverage approvals information to meet its regulatory and reporting obligations.
-<br><br>
+
+### Measuring goals
 Current key performance indicators are primarily focussed on:
 * An overall objective to deliver full approval within six months of conditional approval being granted.<br><br>While this target is generally achieved, the lack of segmentation (recognising variations in the sector) means that KPIs are immediately undermined in . A key example is the approval of seasonal operating patterns which cannot, for operational purposes, be completed within the six month timeframe.
 * Deadlines designed to time-box the completion specific assessment visit related tasks, such as responding to an initial FBO enquiry within 10 days and quality checking FVL assessment reports within five days. Anecdotal evidence from user research suggests FBOs are happy with the turnaround time for reports and recommendations.
@@ -54,7 +56,7 @@ Charging for advisory visits was introduced in April 2019 to reduce the number o
 
 There are no apparent strategic targets around minimising an FBO's "time to operations", even taking into an account that in most cases an FBO must be granted conditional approval and be assessed once operating before full approval is granted. Anecdotal evidence from user research suggests that while the gaps between assessment visits was seen as practical and providing time for FBOs to respond and act, the overall process could seem relentless and designed to find reasons to reject rather than enable compliance. There is potentially a disconnect between the administrative and the assessment approach to approvals.
 
-The [Success Criteria](https://github.com/notbinary/fsa-approvals/wiki/success-criteria) section provides an overview of specific goals, and these are also captured against each 'job to be done' in the [Service Blueprint](https://github.com/notbinary/fsa-approvals/wiki/service-blueprint).
+The [Success Criteria](https://github.com/notbinary/fsa-approvals/wiki/success-criteria) section provides an overview of specific outcomes, and these are also captured against each 'job to be done' in the [Service Blueprint](https://github.com/notbinary/fsa-approvals/wiki/service-blueprint).
 
 ## Service Components 
 The key service components explored in this discovery are:
