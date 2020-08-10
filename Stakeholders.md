@@ -33,12 +33,14 @@ The approvals lifecycle cannot be completed without the involvement of:
 * Field Inspection Team (Field Ops)
 
 **Other FSA stakeholders**
+
 Other stakeholders within the FSA include those teams who plan and manage resources, oversee contracts with partner and client organisations, and implement business change.
 * Contracts & SLA Team (RDOT)
 * Change & Business Implementation (Field Ops)
 * Ops Transformation Programme
 
 **External stakeholders**
+
 Competent authorities for approvals is determined by the activity being undertaken by the FBO. 
 
 At various times, an FBO will need to liaise with one or both of the FSA and their local authority/district council. There may be a transfer of approval from the FSA to local authority/district council or vice versa where an FBO add or removes activities from its operations.
