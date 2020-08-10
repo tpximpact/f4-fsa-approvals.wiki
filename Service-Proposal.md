@@ -62,9 +62,9 @@ Second, the Service Proposal works on the assumption that:
 * The **lifecycle** of an approval is comprised of a number of **workflows**, more or less aligned with business processes.
 * Work done to an approval is largely about creating and maintaining data and information, and communicating those changes to the right people at the right time.
 * Work is completed through one or more '**jobs to be done**', or tasks. 
-* Tasks can be in different states, typically 'Waiting to be done', 'Doing', and 'Done' although they may have more defined and descriptive labels depending on the task and audience.
-* Tasks can be assigned to a role and/or individual. Individuals are allocated to roles.
-* Workflows and tasks are typically triggered by an event, such as a request to create or change something. Completing one workflow or task may trigger another to start.
+* **Tasks can be in different states**, typically 'Waiting to be done', 'Doing', and 'Done' although they may have more defined and descriptive labels depending on the task and audience.
+* **Tasks can be assigned to a role and/or individual**. Individuals are allocated to roles.
+* **Workflows and tasks are typically triggered by an event**, such as a request to create or change something. Completing one workflow or task may trigger another to start.
 
 
 ## Approvals re-imagined 
