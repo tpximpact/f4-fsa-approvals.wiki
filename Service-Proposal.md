@@ -16,7 +16,7 @@ By representing Approvals as a series of lifecycle stages, workflows and tasks w
 
 Deconstructing the current process allows us to distinguish between workflows and tasks that are about managing requests, and those that are about administering approvals over time. This means we can start to apply an approach based on service management good practice as we re-imagine how approvals could work.
 
-Deconstructing the current process also allows us to reveal more clearly where Approvals depends on human intervention, and where this needs to be preserved and ideally enhanced in any future service. At various points through the Approvals lifecycle, expertise is needed to support decision making with veterinary, legal, food standards and policy judgement and experience. We can hopefully start to pick out what data and information is needed at those points and make sure it is available, accessible, and usable.
+Deconstructing the current process also allows us to reveal more clearly where Approvals depends on human intervention, and where this needs to be preserved and ideally enhanced in any future service. At various points through the Approvals lifecycle, expertise is needed to support decision making with veterinary, legal, food standards and policy judgement and experience. We can hopefully start to pick out what data and information is needed at those points and make sure it is available, accessible, consistent, and usable.
 
 
 ### Service Proposal principles:
