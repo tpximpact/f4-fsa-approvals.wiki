@@ -102,7 +102,7 @@ Information enablement is delivered by:
 
 
 ## Service outcomes
-Based on our user research, and analysis of the current interaction points, service design and data structures, this Service Proposal seeks to address five key problems.
+Based on our user research, and analysis of the current interaction points, service design, and data structures, this Service Proposal seeks to address five key problems.
 
 ### Five targets
 * **Remove the dependency on email**<br><br>Communication, submitting information, and sharing data is heavily dependent on email and manual intervention. Although some data transfer is in place between specific systems, the bulk of task and knowledge management relies on email and attachments.<br><br>By introducing a customer service style system and a case management approach, tasks and knowledge sharing is managed through a common platform with access determined by role and function. Approvals information may need to be stored in external repositories depending on the FSA's IT strategy and data policies, but it is managed, maintained and accessed from a common entry point. Communications and notifications are also connected to tasks and form part of a consistent audit trail, rather than Outlook (both shared and individual mailboxes) becoming a separate knowledge store in itself.
