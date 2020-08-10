@@ -32,20 +32,20 @@ A successful approvals service means that:
 * An FBO can submit information about their business and intended operation to the FSA.
 * An FBO can update information about their business and/or operations to the FSA.
 * An FBO can quickly ascertain their approval status.
-<br<br>
+<br><br>
 * The Approvals Team can capture information from FBOs.
 * The Approvals Team can log requests and actions performed against an approval.
 * The Approvals Team can notify relevant stakeholders, inside and outside the FSA, regarding work on approvals.
-<br<br>
+<br><br>
 * Field Veterinary experts can reference and act upon approvals information.
 * Field Veterinary experts can contribute to the information that enables the FSA to 'know the FBO' and apply the right regulation at the right time.
-<br<br>
+<br><br>
 * The Approvals Panel can reference and act upon approvals information and either uphold or challenge Field Veterinary recommendations.
-<br<br>
+<br><br>
 * FSA teams and individuals who contribute to the approvals lifecycle, particularly in Finance and the Audit teams, can review approvals information and collaborate on tasks.
-<br<br>
+<br><br>
 * The FSA can leverage approvals information to meet its regulatory and reporting obligations.
-
+<br><br>
 Current key performance indicators are primarily focussed on:
 * An overall objective to deliver full approval within six months of conditional approval being granted.<br><br>While this target is generally achieved, the lack of segmentation (recognising variations in the sector) means that KPIs are immediately undermined in . A key example is the approval of seasonal operating patterns which cannot, for operational purposes, be completed within the six month timeframe.
 * Deadlines designed to time-box the completion specific assessment visit related tasks, such as responding to an initial FBO enquiry within 10 days and quality checking FVL assessment reports within five days. Anecdotal evidence from user research suggests FBOs are happy with the turnaround time for reports and recommendations.
