@@ -1,6 +1,23 @@
 ## Definition 
 
-- [ ] Summary of why the service exists, who is involved and where it fits into organisational activity. (Service Lead)
+### Approvals and the Food Standards Agency
+
+As part of the measures to safeguard food safety and animal health in the UK, Food Business Operators (FBOs) must seek approval from the relevant Competent Authority prior to commencing specified food production activities. An approval determines how and when the FBO will be monitored and regulated through their operational life. The Competent Authority responsible is determined by the activity being undertaken and the circumstances of the individual FBO. In the UK, an FBO needs to be granted approval from either the FSA and/or their local authority (England and Wales) or district council (Northern Ireland).
+
+Food Standards Scotland is the competent authority in Scotland, although the FSA is responsible for maintaining and publishing UK-wide approvals information.
+
+Approvals are granted based on the information provided by FBOs regarding the activities they wish to carry out and their operational readiness, and a series of announced and unannounced assessment visits and recommendations by field veterinary experts. Where the field veterinary lead is satisfied that the FBO meets initial requirements, a status of Conditional Approval can be granted. An FBO must be assessed once they are are operating before they can be granted Full Approval. Full Approval must be granted within six months of the initial conditional approval.
+
+The approval is a living record; it must be maintained so it is current and accurately reflects the activities the FBO wishes to carry out. There is a burden of responsibility on both the FBO to provide current and accurate information about their operations, and on the FSA to grant and report approval for regulated activities.
+
+Reviewing or changing an approval can be driven by an FBO request or based on the outcome of an FSA audit inspection.
+
+An Advisory Visit can be requested whereby the FSA provides pre-approval guidance to an FBO as a paid-for (£340) service. This does not guarantee or fast-track the approval process, and does not replace the system of assessment visits.
+
+An approval can be:
+* Surrendered by the FBO when they close operations or no longer carry out activities that require FSA approval.
+* Suspended by the FSA when audit or other inspections identify deficiencies in the FBO's operations and the FBO is implementing a plan of remedial action.
+* Withdrawn by the FSA when it is evident that the FBO will not or cannot reach the required levels of compliance.
 
 ## Mission
 - [ ] Elaboate what the service enables, key goal, and principal challenge. (Service Lead)
