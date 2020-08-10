@@ -1,5 +1,9 @@
 ## Operational context
 
+Approvals and the FSA
+
+As part of the measures to safeguard food safety and animal health in the UK, Food Business Operators (FBOs) must seek approval from the relevant Competent Authority prior to commencing specified activities. An approval determines how and when the FBO will be monitored and regulated through their operational life. The Competent Authority responsible is determined by the activity being undertaken.
+
 - [ ] Summarise service scope and where the service fits into the organisation's programme of business activities (Service Lead)
 - [ ] Summarise the operational structure, including high-level customer, staffing and transactional volumes of key service outputs (Service Lead)
 
