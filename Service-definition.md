@@ -39,7 +39,7 @@ With this in mind, it is critical that the FSA has an up to date understanding o
 * Work management
 * 
 
-The Success Criteria section provides an overview of specific goals, and these are also captured against each 'job to be done' in the Service Blueprint.
+The [Success Criteria](https://github.com/notbinary/fsa-approvals/wiki/success-criteria) section provides an overview of specific goals, and these are also captured against each 'job to be done' in the [Service Blueprint](https://github.com/notbinary/fsa-approvals/wiki/service-blueprint).
 
 ## Service Components 
 - [ ] Define the key service components under scrutiny in this discovery, and summarise related known context (Service Lead)
