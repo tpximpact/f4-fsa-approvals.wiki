@@ -20,7 +20,7 @@ Approvals is the service where the FSA 'gets to know the FBO'. Information colle
 
 **Fulfilment**
 
-Ownership of the approvals process rests within Regulatory Delivery and Operational Transformation (RDOT). In practice, approvals are delivered by a blended team of approvals administrators and field veterinary staff from RDOT and Field Opeations.
+Ownership of the approvals process rests within Regulatory Delivery and Operational Transformation (RDOT). In practice, approvals are delivered by a blended team of approvals administrators and field veterinary staff from RDOT and Field Operations. Work is organised on a regional basis with the team being allocated to an area and the clusters of FBOs within them. There can be considerable variation across the country in terms of number and type of FBO due to local traditions and conditions.
 
 * 6 x Approvals Team administrators (RDOT)
 * 9 x Field Veterinary Leads (Field Ops)
