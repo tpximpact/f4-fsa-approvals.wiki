@@ -29,3 +29,15 @@ when an event is completed for an application
 ```
 
 One complexity in automation will come from the fact that events are repeated in a different context.  For example, an FVL will visit multiple times, triggering the same workflow.
+
+It is worth mentioning that automating the move between statuses is potentially less valuable than automating the **tasks** that are associated with a status.  For example, it is potentially quite useful to determine work that must always be done, such as conducting background checks for an application, or raising invoices, and create and assign these tasks automatically.  This removes the need for the approvals team to send emails and update systems, by directly assigning the task to the individual that must perform it, and giving them a method for updating that same system when the task is complete.
+
+In contrast, determining that **all** tasks are complete to a satisfactory standard in an area may still need to be a human task, with an approvals officer moving the status from 'Applied' to 'Conditionally Approved'.  The proposals here are more to do with giving that user the ability to make that decision based on information gathered in a single area, rather than automating the entire process.
+
+## Sub Statuses
+The statuses here could be far more granular, or could be detailed further by surfacing what events are still open.  For example, the 'Applied' status covers the entire lifecycle from conducting background checks, to waiting for an FVL to arrange a visit and return a report.
+
+These events could be surfaced as sub-statuses, for example:
+* Application Received - Conducting Background Checks
+* Application Received - FVL Assigned
+* Application Received - FVL to visit FBO

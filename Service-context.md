@@ -1,28 +1,50 @@
 ## Operational context
 
-Approvals and the FSA
+### Approvals in the FSA service value chain
+As defined within the Operations Transformation Programme, there are five key areas of activity in the FSA's service value chain. Approvals is the first of these.
+* Approvals
+* Inspections
+* Sampling & Testing
+* Audit
+* Enforcement
 
-As part of the measures to safeguard food safety and animal health in the UK, Food Business Operators (FBOs) must seek approval from the relevant Competent Authority prior to commencing specified activities. An approval determines how and when the FBO will be monitored and regulated through their operational life. The Competent Authority responsible is determined by the activity being undertaken.
+Approvals is the service where the FSA 'gets to know the FBO'. Information collected through approvals underpins all of the other services. It helps determine what activities need to be inspected, tested, sampled, and audited and the resources required to do so; knowing what activities are approved and under what circumstances helps determine which regulations are in force, when compliance breaches occur, and how enforcement can be applied.
 
-- [ ] Summarise service scope and where the service fits into the organisation's programme of business activities (Service Lead)
-- [ ] Summarise the operational structure, including high-level customer, staffing and transactional volumes of key service outputs (Service Lead)
 
 ### Operational structure:
 **Customer base**
 * 169-197 x FBOs submitting applications for approvals per year between 2016-19.
 
+**Note.** This comprises: 40% applications for new approvals; 46% applications for additional activities; and 13% for re-approvals.
+
+
 **Fulfilment**
 
-* 6 x Approvals Team administrators
-* 9 x Field Veterinary Leads
-* 18 x Field Veterinary Coordinators
+Ownership of the approvals process rests within Regulatory Delivery and Operational Transformation (RDOT). In practice, approvals are delivered by a blended team of approvals administrators and field veterinary staff from RDOT and Field Opeations.
 
-* Approvals Panel
+* 6 x Approvals Team administrators (RDOT)
+* 9 x Field Veterinary Leads (Field Ops)
+* 18 x Field Veterinary Coordinators (Field Ops)
+
+**Note.** Field Ops staff are not dedicated to approvals work and have other responsibilities to deliver inspections which may take precedence.
+
+**Approvals Decision Making Panel**
+
+The Approvals Panel is convened to handle contentious cases. It brings together senior civil service, legal, veterinary and approvals team expertise to review FVL recommendations and advise on more complex or contentious decisions. The terms of reference for the panel lists its core membership as:
+* Head of Operations Assurance Division or Head of Field Operations Legal (excluding the Director of Regulatory and Legal Strategy)
+* Director of Wales (where applicable)
+* Approvals Manager (minutes) or other representative from Approvals and Registration Team
+* The Field Veterinary Leader making the recommendation
+* Operations Head Veterinarian
 
 **Dependencies**
+
+The approvals lifecycle cannot be completed without the involvement of:
 * Revenue & Accounting Team
 * Audit Team (RDOT)
 * Field Inspection Team (Field Ops)
+
+**Note.** The scope of this discovery extends to meat plant approvals. It is recognised that there is a wider scope of other sectors and further authorisations, and that future service and product initiatives could leverage the output from here.
 
 ## Governance overview
 
