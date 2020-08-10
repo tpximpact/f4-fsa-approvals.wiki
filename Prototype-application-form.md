@@ -2,6 +2,8 @@
 - [Application form user flow (Miro)](https://miro.com/app/board/o9J_kpUXKYg=/)
 
 # Overview
+The approvals application form forms the first interaction that the FBO has with the FSA. It is a paper document that the user prints out and completes and sends via post or email back to the FSA. This document may be accompanied by supporting documentation from the FBO. It is then reviewed by the relevant member of the approvals team (the assigned team member is based on the location of the establishment, that is, whichever area/cluster it sits in) and is manually entered into the Approvals log (Excel), APMS, and E&P systems. 
+
 The approvals application form is currently completely paper-based. It is a Microsoft Word document that is downloaded, printed and sent by the FBO to the FSA. This is not ideal, as it requires that users have a word processor that supports this format. We identified early in the project that the approvals application form would be a candidate for prototyping. Many other Government services are going digital and the introduction of accessibility legislation means there is a need to provide suitable tools to allow for user completion. We identified that the [Government Digital Service (GDS) Prototyping Toolkit](https://govuk-prototype-kit.herokuapp.com/docs) would be ideal for testing our hypotheses. The GDS Prototyping Toolkit is a tried and tested set of tools designed for prototyping and made accessible. By leveraging this we were able to build a digital application form in a short amount of time.
 
 The first step for this prototype was to move the form as-is to the digital format, this was completed in Week 2 and was a proof of concept to ensure that this approach would be viable.
