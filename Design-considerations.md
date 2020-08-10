@@ -7,3 +7,7 @@ The prototyping is a tool to test our understanding on the problem and understan
 - facilitating better tracking of applications
 - reducing manual overheads for managing the service
 - meeting internal and external user needs through the application process
+
+Prototypes have been evolved based around the following use cases: 
+- [applying for an approval](Prototype-application-form)
+- [managing an approval](Prototype-case-management-system)
