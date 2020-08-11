@@ -12,6 +12,8 @@ Defining codes based on the status of an approval, the action in the lifecycle, 
 It is not currently possible to report on the time it takes an FBO to achieve either conditional or full approval.
 A six month to completion deadline is currently in place from the time an FBO is granted conditional approval. However, there is a considerable amount of application assessment work across multiple teams before conditional approval can be granted.
 
+The approval process requires a staged progression towards full approval meaning there will always be a limit to how much the time it takes for an FBO to reach approved operations. However, consistent data would allow the Approvals Team to spot trends, identify common roadblocks or pinch points, and differentiate issues that may depend on the size or scale of the FBO.
+
 
 
 
