@@ -46,13 +46,13 @@ Other stakeholders within the FSA include those teams who , and implement busine
 **External stakeholders**
 
 Competent authorities for approvals is determined by the activity being undertaken by the FBO. At various times, an FBO will need to liaise with one or both of the FSA and their local authority/district council. There may be a transfer of approval from the FSA to local authority/district council or vice versa where an FBO add or removes activities from its operations.
-* 343 x local authorities in England & Wales
-* 11 x district councils in Northern Ireland
+* **343 x local authorities in England & Wales**
+* **11 x district councils in Northern Ireland**
 
 All local authorities and district councils in the UK are stakeholders in maintaining the public list of all approved establishments which is the responsibility of the FSA but includes establishments approved by other competent authorities. The Approvals Team keys in data from authorities England and Wales; Northern Ireland keys in its own data; data is collected from Scotland.
-* 343 x local authorities in England & Wales
-* 11 x district councils in Northern Ireland
-* 32 x local authorities in Scotland
+* **343 x local authorities in England & Wales**
+* **11 x district councils in Northern Ireland**
+* **32 x local authorities in Scotland**
 
 **Note.** The [Service Blueprint](https://github.com/notbinary/fsa-approvals/wiki/service-blueprint) provides a detailed view of all stakeholders and touchpoints with the approvals lifecycle.
 
