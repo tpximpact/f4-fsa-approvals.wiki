@@ -1,17 +1,18 @@
 **Delivery**
 
 - [Key themes](themes)
-- [Prioritised recommendations](recommendations)
+- [Recommendations](recommendations)
 - [Service Proposal](service-proposal) 
-- [Implementation Backlog](implemenation-backlog)
+- [Implementation Backlog](implementation-backlog)
+- [Interim](interim-service-assessment) and [Final Service Assessment](service-assessment)
 
 **Service**
 
-- [Definition](service-definition) (including vision, goals and objectives)
-- [Service Blueprint](service-blueprint) (including business process map and key system touchpoints)
+- [Definition](service-definition) (including vision, goals and service components)
+- [Service Blueprint](service-blueprint) 
 - [Metrics](volume-and-metrics)
-- [Alignment](service-context) within business context
-- [Constraints](success-criteria-and-service-constraints) (including [policy and legislation](service-definition#))
+- [Alignment](service-context) within business context(including [policy and legislation](service-context#governance-overview))
+- [Constraints](success-criteria-and-service-constraints) 
 
 **Users**
 
@@ -22,11 +23,12 @@
 - [Pain points and opportunities](Pain-points-and-opportunities)
 
 **Interaction & Prototypes**
-- [Application Form](Prototype-application-form)
-- [Case Management](Prototype-case-management-system)
+- [Application form](Prototype-application-form)
+- [Case management](Prototype-case-management-system)
 
 **Technology & Data**
 
-- [Current architecture](Technology-architecture)
-- [High-level data flows](Data-flows) (internal and external ecosystems)
+- [Technology approaches](High-Level-Technology-Approaches) and [future considerations](Future-Technology-Recommendations)
+- [Workflow and Status](Technology---Workflow-&-Statuses)
+- [API](Data-and-API) and [usage considerations](Uses-of-the-API)
 - Potential [common components](common-components) 
