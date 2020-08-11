@@ -31,10 +31,7 @@ Based on research and analysis in [<discovery timeframe>](timeline-and-ceremonie
 * No longer approved
 
 
-**Note.** 
-
-
-Activities that relate to operating the service are also included as 'jobs to be done'. These tend to run in parallel to the main service delivery. They are often the things that 'just happen' and which can be easy to dismiss as being separate from approvals.
+**Note.** Activities that relate to operating the service are also included as 'jobs to be done'. These tend to run in parallel to the main service delivery. They are often the things that 'just happen' and which can be easy to dismiss as being separate from approvals.
 
 ## Enabling components
 Each column in the blueprint shows an enabling component, such as the user/stakeholder, governance, and the information and/or technology being used. It also shows any metrics and the constraints that should be taken into account when designing and operating the service.
