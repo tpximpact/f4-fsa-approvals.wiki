@@ -1,4 +1,4 @@
-WORKFLOW LINKS TO BE ADDED 12/8/2020
+REMAINING WORKFLOW LINKS TO BE ADDED 12/8/2020
 
 ## Service Timeline vs Approvals Lifecycle
 An approval is a living record; it must be maintained so it is current and accurately reflects the activities the FBO wishes to carry out. There is a burden of responsibility on both the FBO to provide current and accurate information about their operations, and on the FSA to grant and report approval for regulated activities.
