@@ -12,7 +12,7 @@
 - [Service Blueprint](service-blueprint) 
 - [Metrics](volume-and-metrics)
 - [Alignment](service-context) within business context (including [policy and legislation](service-context#governance-overview))
-- [Constraints](success-criteria-and-service-constraints) 
+- [Success Criteria and Constraints](success-criteria-and-service-constraints) 
 
 **Users**
 
