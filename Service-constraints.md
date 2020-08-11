@@ -16,7 +16,9 @@ Constraints could be:
 This section provides a summary of the constraints at each stage in the approvals lifecycle. A full mapping of constraints against individual jobs to be done is provided in the [Service Blueprint](https://github.com/notbinary/fsa-approvals/wiki/service-blueprint).
 
 ### Before approval
-
+| Lifecycle  | Success criteria                                                                                 | Constraints                                                                                                                                                        |
+|------------|--------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Enquiry    | An FBO can find information about approvals.<br>An FBO can find how/where to apply for approval. | Varying levels of FBO digital literacy.<br>Anecdotal evidence from user research that other agencies,  such as Local Authorities direct FBOs to the food.gov site. |
 
 
 ### Conditional approval
