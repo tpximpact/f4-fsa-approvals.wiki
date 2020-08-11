@@ -34,12 +34,12 @@ The following workflows have been created as part of this discovery. These workf
 * [Workflow 3.1: Collect prepayment for advisory visit](https://drive.google.com/file/d/19VridFopJ1dPMPEyGounGcyY2WD-DNg-/view?usp=sharing)
 * [Workflow 3.2: Schedule advisory visit](https://drive.google.com/file/d/1kLqPkfvbutO5IqmzZWEyw-GetY8A34RV/view?usp=sharing)
 * [Workflow 3.3: Conduct advisory visit](https://drive.google.com/file/d/13bYuw2Ys_uPBzdscXdcbDVETbjo8rL_u/view?usp=sharing)
-* Workflow 4.1: Schedule assessment visit #1
-* Workflow 4.2: Conduct assessment visit #1
-* Workflow 5: Refuse approval
-* Workflow 6: Grant conditional approval
-* Workflow 7.1: Schedule unannounced visit
-* Workflow 7.2: Conduct unannounced visit
+* [Workflow 4.1:  Schedule assessment visit #1](https://drive.google.com/file/d/13G8LzdCRQYyRizVTEF9rpg_qHDlUXk7W/view?usp=sharing)
+* [Workflow 4.2: Conduct assessment visit #1](https://drive.google.com/file/d/17nyrIfVlK14uoXRHRcjSu7_f8YHEm4ZN/view?usp=sharing)
+* [Workflow 5.0: Refuse approval](https://drive.google.com/file/d/1c6yQtm7GrRUXe5qiuGXhRfw-375yaRLp/view?usp=sharing)Workflow 5: Refuse approval
+* [Workflow 6.0: Grant conditional approval](https://drive.google.com/file/d/1twEDmZwBeS8kJegKD9Emnseouv2XCBF3/view?usp=sharing)
+* [Workflow 7.1: Schedule unannounced visit](https://drive.google.com/file/d/1HWMj7D0ayw4Y-amoUpWM9DYcahdRikzB/view?usp=sharing)
+* [Workflow 7.2: Conduct unannounced visit](https://drive.google.com/file/d/1YwzkTGrUSDsPyeFIXWLzTWnhsEJnyOCz/view?usp=sharing)
 * Workflow 8.1: Schedule assessment visit #2
 * Workflow 8.2: Conduct assessment visit #2
 * Workflow 9: Grant extended conditional approval
