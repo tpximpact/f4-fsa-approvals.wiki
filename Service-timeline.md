@@ -14,6 +14,6 @@ Within the lifecycle there are a number of task-specific deadlines which help to
 
 The Approvals Lifecycle shows this as a series of workflows, with each workflow made up of a sequence of triggers, actions and tasks. 
 
-[INSERT LINK TO LIFECYCLE DIAGRAM / INSERT IMAGE]
+Click to view the [Approvals Lifecycle](https://drive.google.com/file/d/1P_vAGrQjXrsqebcCfbrhLXhV9X0gXBRR/view?usp=sharing).
 
  
