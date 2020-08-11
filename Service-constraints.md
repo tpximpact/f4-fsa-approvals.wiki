@@ -13,4 +13,24 @@ Constraints could be:
 * **Known unknowns** - Things we know will have an impact but can't clearly define at the moment.
 
 ## Identified service constraints
-This section provides a summary of the constraints identified in the service analysis of this discovery. A full mapping of constraints against individual jobs to be done is provided in the [Service Blueprint](https://github.com/notbinary/fsa-approvals/wiki/service-blueprint).
+This section provides a summary of the constraints at each stage in the approvals lifecycle. A full mapping of constraints against individual jobs to be done is provided in the [Service Blueprint](https://github.com/notbinary/fsa-approvals/wiki/service-blueprint).
+
+### Before approval
+
+
+
+### Conditional approval
+
+
+### Extended conditional approval
+
+
+### Full approval
+
+
+### Approval under review
+
+
+
+
+### No longer FSA approved
