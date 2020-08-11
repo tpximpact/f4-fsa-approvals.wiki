@@ -40,8 +40,8 @@ The following workflows have been created as part of this discovery. These workf
 * [Workflow 6.0: Grant conditional approval](https://drive.google.com/file/d/1twEDmZwBeS8kJegKD9Emnseouv2XCBF3/view?usp=sharing)
 * [Workflow 7.1: Schedule unannounced visit](https://drive.google.com/file/d/1HWMj7D0ayw4Y-amoUpWM9DYcahdRikzB/view?usp=sharing)
 * [Workflow 7.2: Conduct unannounced visit](https://drive.google.com/file/d/1YwzkTGrUSDsPyeFIXWLzTWnhsEJnyOCz/view?usp=sharing)
-* Workflow 8.1: Schedule assessment visit #2
-* Workflow 8.2: Conduct assessment visit #2
+* [Workflow 8.1: Schedule assessment visit #2](https://drive.google.com/file/d/1YwzkTGrUSDsPyeFIXWLzTWnhsEJnyOCz/view?usp=sharing)
+* [Workflow 8.2: Conduct assessment visit #2](https://drive.google.com/file/d/1YwzkTGrUSDsPyeFIXWLzTWnhsEJnyOCz/view?usp=sharing)
 * Workflow 9: Grant extended conditional approval
 * Workflow 10.1: Schedule assessment visit #3
 * Workflow 10.2: Conduct assessment visit #3
