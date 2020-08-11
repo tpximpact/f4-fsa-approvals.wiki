@@ -47,20 +47,25 @@ The paper form does not currently ask for this. When first presented to the Appr
 
 ### SSRS checks - asking for full name
 We heard in interviews with the team that this was a problem when running this check. If a user has not given their full first name or middle name the check may not find an existing record. We can address this by asking for full first and middle name and last name explicitly on the form. This will result in more reliable data.
-(PICTURE)
+![Form question asking for first, middle and last name](uploads/design/form/name.png "Asking for full name")
 
 ### Conditionally revealing further questions
-On the activities and throughput page the user will first be presented with a list of activities that relate to the establishment that they are seeking approval for. When they select an activity the throughput question will be displayed. This reduces the amount of inputs on the screen. 
-(PICTURE BEFORE)
-(PICTURE AFTER REVEAL)
+On the activities and throughput page the user will first be presented with a list of activities that relate to the establishment that they are seeking approval for. 
+![Form question asking for the type of establishment](uploads/design/form/est-type.png "Establishment type choices")
+
+When they select an activity the throughput question will be displayed. This reduces the amount of inputs on the screen. 
+![Conditionally revealing questions before](uploads/design/form/conditional-before.png "Conditionally revealing further questions before")
+![Conditionally revealing questions after](uploads/design/form/conditional-after.png "Conditionally revealing further questions after")
 
 In the first iteration of the prototype, the user was shown all the establishment types. Based on what they ticked the activities would then be shown, followed by the throughput inputs for the selected activities. This was updated to be two pages based on feedback and suggestions of the Approvals team
 
 ### Additional documents
-Alongside the form, the FBO must submit additional documentation - HACCP, floor plans, geographical locations adn various other documents. These currently can be recieved by the team via email or post (or in some cases faxed) after the application has been sent in. By allowing these to be submitted in a digital form we are providing ease of use for the team and FBOs, improved security and efficiency. These can be uploaded in the form on the relevant pages using the upload input
-(PICTURE)
-We inform the user at the start of the process of the forms they will require in order to complete the application.
-(PICTURE)
+Alongside the form, the FBO must submit additional documentation - HACCP, floor plans, geographical locations adn various other documents. We inform the user at the start of the process of the forms they will require in order to complete the application.
+![Start page stating the additional documents required to complete the application](uploads/design/form/which-docs.png "Start page listing required documents to complete the applications")
+
+These currently can be recieved by the team via email or post (or in some cases faxed) after the application has been sent in. By allowing these to be submitted in a digital form we are providing ease of use for the team and FBOs, improved security and efficiency. These can be uploaded in the form on the relevant pages using the upload input:
+
+![Form question asking for the HACCP to be uploaded](uploads/design/form/additional-docs.png "Asking for additional documents")
 
 
 ## Results and feedback
