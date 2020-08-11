@@ -52,7 +52,7 @@ To enable these transitions, we need to lay out some definitions and working ass
 
 First, the Service Proposal defines an Approval as:
 * Being part of an ongoing relationship between a FBO and the FSA.
-* Having three elements: an FBO, a premises, and one or more activities.
+* Having four elements: a competent authority, an FBO, a premises, and one or more activities.
 * Being made up of a collection of pieces of data and information about those elements that is maintained over time.
 
 Second, the Service Proposal works on the assumption that:
