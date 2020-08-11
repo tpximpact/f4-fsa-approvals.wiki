@@ -15,12 +15,12 @@ Digital skills and confidence, especially amongst external users, is not high, s
 
 **Frustrating Themes:** 
 
-*   Manual, Pressured = digital / data-driven application process (application form, FBO view, workflow enabled)
-*   Fragmented, Fractured, Isolated = digital case management (single source of truth)
-*   Value = service recommendations priorities 
+*   Manual, Pressured = address through digital / data-driven application process (application form, FBO view, workflow-enabled)
+*   Fragmented, Fractured, Isolated = address through digital case management (provides a single source of truth)
+*   Misvalued = address through service recommendations priorities 
     * Measure for outcomes
-    * Enable Food Business Operators
     * Operate across silos
+    * Enable Food Business Operators
 
 **Premise:** improve data capture to support improved data flow
 
@@ -55,7 +55,7 @@ Digital skills and confidence, especially amongst external users, is not high, s
    * adopt and prepare [GDS-style accessibility statement](https://www.gov.uk/government/publications/sample-accessibility-statement)
   * ensure potential solution providers have clear, committed and timely accessibility roadmaps 
    * undertake and incorporate [assisted digital support](https://www.gov.uk/service-manual/helping-people-to-use-your-service) research 
-   * Ensure that content and language is reviewed for clarity, context and accessibility
+   * ensure that content and language is reviewed for clarity, context and accessibility
 
 ### Foundations
 
@@ -86,7 +86,7 @@ Digital skills and confidence, especially amongst external users, is not high, s
     * permissions and visibility across teams
     * extensibility for other lifecycle stages
 
-### Unlock
+### Unlock Benefits
 
 * **Develop FBO gateway roadmap** 
    * Extend digital application form to secure FBO gateway / portal
