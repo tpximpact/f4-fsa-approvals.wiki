@@ -1,7 +1,7 @@
 
-The technology recommendations for SOR and Rotas build on the recommendations for Timesheeting: an **incremental, systemic technology transformation** from a single system (SIR) with additional stand-alone applications and tools (SOR, Rotas) to a set of focused single-responsibility service components able to collaborate in delivering an integrated, data-enabled Inspection Resourcing service.
+The technology recommendations for SOR and Rotas build on the [recommendations for Timesheeting](https://github.com/notbinary/fsa-timesheeting/wiki/technology-recommendations): an **incremental, systemic technology transformation** from a single system (SIR) with additional stand-alone applications and tools (SOR, Rotas) to a set of focused single-responsibility service components able to collaborate in delivering an integrated, data-enabled Inspection Resourcing service.
 
-Two orienting design principles are indicated by research to date (including Timesheeting): 
+Two orienting design principles are indicated by research to date (including the [Timesheeting discovery](https://github.com/notbinary/fsa-timesheeting/wiki/)): 
 
  * focus on designing "just enough" technology to meet user needs and optimise user experience in order to make efficient use of staff time and cognitive resources; and 
  * prioritise machine-readable interfaces to make it possible for data to be held once and accessed at source/reused by any component of the service, enabling data to flow through an integrated whole-system.

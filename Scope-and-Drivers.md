@@ -7,10 +7,10 @@ The service to **approve establishments** is run as a primarily manual service. 
 ## Goals
 
 The discovery is looking to understand the needs and opportunities for 
-- improving the flow and integration of approval application data
-- facilitating better tracking of applications
-- reducing manual overheads for managing the service
-- meeting internal and external user needs through the application process 
+- improving the **flow and integration** of approval application data
+- facilitating better **tracking** of applications
+- reducing manual **overheads** for managing the service
+- meeting **internal and external user needs** through the application process 
 
 This will support the design and development of prototypes for digitally enabling the approvals service, including ensuring compliance with accessibility and official controls legislation.
 

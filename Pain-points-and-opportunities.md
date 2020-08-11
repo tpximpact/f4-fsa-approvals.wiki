@@ -25,7 +25,7 @@ Approvals service users fall into three main categories:
 * Photo report 
 * Advisory visit 
 
-Other users
+### Other users
 
 Other internal users are involved and have different service responsibilities and goals, including: 
 * FVC - carry out approvals inspection visits 
