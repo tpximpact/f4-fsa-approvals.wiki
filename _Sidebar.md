@@ -37,7 +37,7 @@
 * [User segments](User-segments)
 * [Personas](personas)
 * [User needs](user-needs)
-* [Prototype story mapping](prototype-story-mapping)
+* [User story mapping](user-story-mapping)
 * [Prototype analysis](prototype-analysis)
 
 **Interaction**
