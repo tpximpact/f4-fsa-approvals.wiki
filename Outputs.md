@@ -11,7 +11,7 @@
 - [Definition](service-definition) (including vision, goals and service components)
 - [Service Blueprint](service-blueprint) 
 - [Metrics](volume-and-metrics)
-- [Alignment](service-context) within business context(including [policy and legislation](service-context#governance-overview))
+- [Alignment](service-context) within business context (including [policy and legislation](service-context#governance-overview))
 - [Constraints](success-criteria-and-service-constraints) 
 
 **Users**
@@ -23,8 +23,8 @@
 - [Pain points and opportunities](Pain-points-and-opportunities)
 
 **Interaction & Prototypes**
-- [Application form](Prototype-application-form)
-- [Case management](Prototype-case-management-system)
+- [Application form](Prototype-application-form) (including flow and [walkthrough](https://docs.google.com/presentation/d/1cw2D73TyoVzXEIHy8MeSo0C9oRKcKF56NxCXL0CzXyk/))
+- [Case management](Prototype-case-management-system) (including flow and [walkthrough](https://docs.google.com/presentation/d/1abtTl6nrRpIaoVVyteuMqVftp1CLeli0jyFCovo_zTU/))
 
 **Technology & Data**
 
