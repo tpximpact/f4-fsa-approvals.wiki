@@ -46,7 +46,7 @@ Between 2016 and 2019, the FSA Approvals team has logged 169-197 approval applic
 *   40% for new approvals
 *   13% for  re-approvals
 
-The majority of approvals requests are granted. Approximately 10% are rejected by the FSA and ~2% are not taken forward by the FBO. Most applications that go through to Full Approval typically take 9 months to resolve. There are multiple touchpoints and interactions for each case, but these are unquantified, and existing ways of working do not enable easy tracking of interactions.
+The majority of approvals requests are granted. Current application records do not support accurate or easy reporting on outcome volumes or durations. Approximately 10% are rejected by the FSA and ~2% are not taken forward by the FBO. Most applications that go through to Full Approval typically take 9 months to resolve. There are multiple touchpoints and interactions for each case, but these are unquantified, and existing ways of working do not enable easy tracking of interactions.
 
 As well as application requests from FBOs, the team handle over 20 requests triggered by internal processes, such as audit outcomes, routine inspections, or third-party notice. 
 
