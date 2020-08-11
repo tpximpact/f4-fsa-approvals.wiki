@@ -20,6 +20,8 @@ The Approvals data is processed and checked for completeness by the Approvals Su
 
 Finance will verify application information.
 
+Approvals Coordinator and Leads will interrogate the FBO data.
+
 Once the application is considered 'complete' the Field Veterinary Leader (FVL) who covers the area in which the FBO wants to operate will arrange a visit. 
 
 The FVL will access the Approvals application data before arranging a suitable time for an inspection visit. 
