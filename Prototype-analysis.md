@@ -33,6 +33,6 @@ Same | About the same as good as the current application.
 Better | Better than the current application
 
 We can then work to:
-- revisit and improve any functions that score a minus rating.
-- ensure all functions deliver the same or better outcome as the current application.
-- fine-tune functions with a positive rating.
+- revisit and improve any functions that score a _Worse_ rating.
+- ensure all functions deliver the _Same_ or better outcome as the current application.
+- fine-tune functions with a _Better_ rating.
