@@ -17,6 +17,8 @@ References:
 * [Prototypes](Design-considerations)
 * [Supporting presentation]()
 
+See also [Interim Service Assessment](interim-service-assessment).
+
 ***
 
 ## Assessment Panel
