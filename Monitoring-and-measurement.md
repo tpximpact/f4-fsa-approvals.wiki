@@ -1,12 +1,18 @@
 ## Future service metrics
-Production reporting is currently a fully manual, labour-intensive task. There is no consistency in the information being demanded, and therefore created. The current Approvals Log simply does not enable effective reporting of service metrics. The frequent use of free text means information must be interpreted.
+Production reporting is currently a fully manual, labour-intensive task. There is not consistency in the information being demanded, and therefore created. The current Approvals Log simply does not enable effective reporting of service metrics. The frequent use of free text means any measurement must be interpreted from information rather than extrapolated from data.
 
 A future approvals service would enable more typical, and standardised, service management reporting. These should be implemented to support continuous improvement as a critical part of ensuring the service remains fit for purpose. Continuous improvement means having an ongoing approach to monitoring and measuring all the elements that make up a service and refining them as situations and business needs change.
 
 ### Approval status
+Ascertaining the current status of an approval or its position in the approvals lifecycle is dependent on the information captured in the Approvals Log. Different status codes are used between the Log and other systems, particularly E&P. A number of legacy codes also remain in all systems but have not necessarily been de-activated making it challenging to track and trace individual approvals or trends.
+
+Defining codes based on the status of an approval, the action in the lifecycle, and the future, current or past state of that action, and then aligning these codes with other data repositories would help measure the productivity of the service.
 
 ### 'Average time to operate' and 'Total time to operate'
 It is not currently possible to report on the time it takes an FBO to achieve either conditional or full approval.
+A six month to completion deadline is currently in place from the time an FBO is granted conditional approval. However, there is a considerable amount of application assessment work across multiple teams before conditional approval can be granted.
+
+
 
 
 
