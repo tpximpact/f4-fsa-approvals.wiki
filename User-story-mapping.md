@@ -2,9 +2,9 @@
 
 ### Current story map
 
-This shows current and prototype user stories, with the user needs that are being met by the prototype being moved out to the right. 
+This shows user stories for a new approvals application as it currently works. 
 
-[![Prototype and current User Story Mapping](uploads/Prototype%20story%20map.jpg)](uploads/Prototype%20story%20map.jpg)
+[![Current User Story Mapping](uploads/Approvals%20Story%20Mapping.jpg)](uploads/Approvals%20Story%20Mapping.jpg)
 
 More detail on [user needs](https://github.com/notbinary/fsa-approvals/wiki/user-needs). 
 
