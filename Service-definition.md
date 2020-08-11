@@ -56,7 +56,7 @@ Charging for advisory visits was introduced in April 2019 to reduce the number o
 
 There are no apparent strategic targets around minimising an FBO's "time to operations", even taking into an account that in most cases an FBO must be granted conditional approval and be assessed once operating before full approval is granted. Anecdotal evidence from user research suggests that while the gaps between assessment visits was seen as practical and providing time for FBOs to respond and act, the overall process could seem relentless and designed to find reasons to reject rather than enable compliance. There is potentially a disconnect between the administrative and the assessment approach to approvals.
 
-The [Success Criteria](https://github.com/notbinary/fsa-approvals/wiki/success-criteria) section provides an overview of specific outcomes, and these are also captured against each 'job to be done' in the [Service Blueprint](https://github.com/notbinary/fsa-approvals/wiki/service-blueprint).
+The [Success Criteria](success-criteria=and-service-constraints) section provides an overview of specific outcomes, and these are also captured against each 'job to be done' in the [Service Blueprint](https://github.com/notbinary/fsa-approvals/wiki/service-blueprint).
 
 ## Service Components 
 The key service components explored in this discovery are:
