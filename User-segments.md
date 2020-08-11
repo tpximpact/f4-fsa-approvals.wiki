@@ -16,7 +16,13 @@ Secondary user roles encompass occasional supporting casts or adjacent actors wh
 
 Approvals data is created by FBO during the Approvals application process. 
 
-The Approvals data is processed and checked for completeness by the Approvals Support Officer. Once the application is considered 'complete' the Field Veterinary Leader (FVL) who covers the area in which the FBO wants to operate will arrange a visit. 
+The Approvals data is processed and checked for completeness by the Approvals Support Officer. All data goes through the Approvals Support Officer. 
+
+Finance will verify application information.
+
+Once the application is considered 'complete' the Field Veterinary Leader (FVL) who covers the area in which the FBO wants to operate will arrange a visit. 
 
 The FVL will access the Approvals application data before arranging a suitable time for an inspection visit. 
+
+The FVC will access the Approvals application data before arranging a suitable time for an inspection visit. 
 
