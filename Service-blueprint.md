@@ -42,6 +42,3 @@ Each column in the blueprint shows an enabling component, such as the user/stake
 This means we can cross-reference factors across the lifecycle of the service and keep the bigger picture in mind. It means we can identify priorities and ensure the right people are involved in the right way and at the right time.
 
 The service blueprint allows us to focus on improving each job to be done with an awareness of all the corresponding touchpoints; or we can focus on a particular component such as a piece of technology and review which jobs to be done it impacts. We can minimise the risk of fixing things in isolation.
-
-### Points to call out
-
