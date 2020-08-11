@@ -8,7 +8,6 @@ Research [observations](https://github.com/notbinary/fsa-approvals/wiki/Approval
 
 Secondary user roles encompass occasional supporting casts or adjacent actors who are important to consider alongside the core user groups. However, some secondary users group roles were considered significant enough to also synthesised into Persona and also elaborated with [user needs](https://github.com/notbinary/fsa-approvals/wiki/user-needs).
 
-USER SEGMENTS MAP IMAGE
 [![User Segments Map](uploads/User%20segments%20map.jpg)](uploads/User%20segments%20map.jpg)
 
 ## Roles and Relationships to Data Flow
