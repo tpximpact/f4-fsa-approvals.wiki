@@ -5,8 +5,8 @@ The service stakeholders identified for this discovery cover the roles and/or te
 The principal stakeholder groups identified for targeted research in this discovery are described in the [User Segments](User-segments) section.
 
 **Customer base**
-* 169-197 x FBOs submitting applications for approvals per year between 2016-19.
-* All approved establishments in the UK (all of which must be entered in the Approved Premises Management System managed by the FSA and published on the food.gov website, regardless of who the competent authority is).
+* **169-197 x FBOs** submitting applications for approvals per year between 2016-19.
+* **All approved establishments in the UK** (all of which must be entered in the Approved Premises Management System managed by the FSA and published on the food.gov website, regardless of who the competent authority is).
 
 **Fulfilment**
 
