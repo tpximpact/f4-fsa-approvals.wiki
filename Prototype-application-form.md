@@ -1,5 +1,6 @@
 - [Prototype application form](https://fsa-approvals-application-form.herokuapp.com/start)
 - [Application form user flow (Miro)](https://miro.com/app/board/o9J_kpUXKYg=/)
+- [Application form walkthrough](https://docs.google.com/presentation/d/1cw2D73TyoVzXEIHy8MeSo0C9oRKcKF56NxCXL0CzXyk/edit?usp=sharing)
 
 # Overview
 The approvals application form forms the first interaction that the FBO has with the FSA. It is a paper document that the user prints out and completes and sends via post or email back to the FSA. This document may be accompanied by supporting documentation from the FBO. It is then reviewed by the relevant member of the approvals team (the assigned team member is based on the location of the establishment, that is, whichever area/cluster it sits in) and is manually entered into the Approvals log (Excel), APMS, and E&P systems. 
@@ -11,7 +12,7 @@ We identified early in the project that the approvals application form would be 
 The first step for this prototype was to move the form as-is to the digital format, this was completed in Week 2 and was a proof of concept to ensure that this approach would be viable. In the following weeks we reviewed the suitability of this straight transfer and found that the flow did not work with the digital format. We created a [new flow](https://miro.com/app/board/o9J_kpUXKYg=/), this grouped the relevant questions together and asked more business questions up-front. This allows for follow-up questions to be conditionally displayed to the user, rather than have them complete questions only to find them to be irrelevant to their application later. The form should be considered very much a prototype. There is more to do on it and it must be user tested before going to production.
 
 ## Walkthrough
-(LINK TO WALKTHROUGH HERE)
+[Application form walkthrough](https://docs.google.com/presentation/d/1cw2D73TyoVzXEIHy8MeSo0C9oRKcKF56NxCXL0CzXyk/edit?usp=sharing)
 
 ### Upon submission
 Upon submitting the application a few back-office processes will be started:
