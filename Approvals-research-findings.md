@@ -146,7 +146,7 @@ A overview of the survey results:
 [![Survey result 3](uploads/Survey%203.png)](uploads/Survey%203.png)
 
 ### Survey Question 4
-[![Survey result 4](uploads/Survey%204.jpg)](uploads/Survey%204.jpg)
+[![Survey result 4](uploads/Survey%204.png)](uploads/Survey%204.png)
 
 ### Survey Question 5
 [![Survey result 5](uploads/Survey%205.png)](uploads/Survey%205.png)
