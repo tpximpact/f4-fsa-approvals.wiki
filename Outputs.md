@@ -16,10 +16,10 @@
 **Users**
 
 - [Segments](User-segments) - see also [Stakeholders](stakeholders) 
-- [Personas](User-personas) 
+- [Personas](Personas) 
 - [User needs](User-Needs)
-- [Journey map](User-journey)
-- [Pain points and opportunities](Pain-points-and-opportunities) landscape 
+- [Story map](User-story-mapping)
+- [Pain points and opportunities](Pain-points-and-opportunities)
 
 **Interaction & Prototypes**
 
