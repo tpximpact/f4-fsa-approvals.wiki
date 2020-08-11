@@ -8,11 +8,16 @@ Ascertaining the current status of an approval or its position in the approvals 
 
 Defining codes based on the status of an approval, the action in the lifecycle, and the future, current or past state of that action, and then aligning these codes with other data repositories would help measure the productivity of the service.
 
+### Productivity
+Current reports include production statistics such as numbers of applications, advisory visits, and assessments, as well as the number of times reporting or approval completion deadlines have been missed. All of this data is collated manually by FVCs.
+
+A future approvals service would automate the generation of productivity reports. A further level of granularity, such as identifying different types of FBO would also enable improved service monitoring and allow for greater segmentation in the way approvals are delivered and supported.
+
 ### 'Average time to operate' and 'Total time to operate'
-It is not currently possible to report on the time it takes an FBO to achieve either conditional or full approval.
+It is not currently easy to report on the time it takes an FBO to achieve either conditional or full approval.
 A six month to completion deadline is currently in place from the time an FBO is granted conditional approval. However, there is a considerable amount of application assessment work across multiple teams before conditional approval can be granted.
 
-The approval process requires a staged progression towards full approval meaning there will always be a limit to how much the time it takes for an FBO to reach approved operations. However, consistent data would allow the Approvals Team to spot trends, identify common roadblocks or pinch points, and differentiate issues that may depend on the size or scale of the FBO.
+The approval process requires a staged progression towards full approval meaning there will always be a limit to how much the time it takes for an FBO to reach approved operations. However, consistent data would allow the Approvals Team to spot trends, identify common roadblocks or pinch points, and differentiate issues that may depend on the size or scale of the FBO. A time to operate report would assist with segmentation initiatives and allow for realistic performance indicators.
 
 
 
