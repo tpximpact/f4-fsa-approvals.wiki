@@ -28,10 +28,10 @@ The following workflows have been created as part of this discovery. These workf
 
 * [Workflow 1.0: Enquiry](https://drive.google.com/file/d/1ZwkAKa2tTBTRn66ZZdLMVpkV02jRaOib/view?usp=sharing)
 * [Workflow 2.1: Submit request for approval](https://drive.google.com/file/d/1MkA-W9ve6hcANeFp9X7UXXuxKAz1v5IE/view?usp=sharing)
-* Workflow 2.2: Validate application for approval
-* Workflow 3.1: Collect prepayment for advisory visit
-* Workflow 3.2: Schedule advisory visit
-* Workflow 3.3: Conduct advisory visit
+* [Workflow 2.2: Validate application for approval](https://drive.google.com/file/d/1LHtBoj7ycZDdxS8EcZkFS8lLOBRqny2W/view?usp=sharing)
+* [Workflow 3.1: Collect prepayment for advisory visit](https://drive.google.com/file/d/19VridFopJ1dPMPEyGounGcyY2WD-DNg-/view?usp=sharing)
+* [Workflow 3.2: Schedule advisory visit](https://drive.google.com/file/d/1kLqPkfvbutO5IqmzZWEyw-GetY8A34RV/view?usp=sharing)
+* [Workflow 3.3: Conduct advisory visit](https://drive.google.com/file/d/13bYuw2Ys_uPBzdscXdcbDVETbjo8rL_u/view?usp=sharing)
 * Workflow 4.1: Schedule assessment visit #1
 * Workflow 4.2: Conduct assessment visit #1
 * Workflow 5: Refuse approval
