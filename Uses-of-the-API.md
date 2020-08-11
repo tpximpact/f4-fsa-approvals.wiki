@@ -98,7 +98,12 @@ The above details the data interactions that would happen over time for an appro
 
 This however **assumes that it is possible to have an establishment lifecycle beyond, or before that of the core data entity**.
 
-For example, an FBO that has just applied might not have an establishment to link to, but still needs somewhere to store premise information, [Operator](https://foodstandardsagency.github.io/enterprise-data-models/entities/operator.html) information, [Activities](https://foodstandardsagency.github.io/enterprise-data-models/entities/activity.html) and all other items that would eventually constitute an approved [Establishment](https://foodstandardsagency.github.io/enterprise-data-models/entities/establishment.html).
+For example, an FBO that has just applied might not have an establishment record in E&P to link to, but still needs somewhere to store:
+* Premise information
+* [Operator](https://foodstandardsagency.github.io/enterprise-data-models/entities/operator.html) information,
+* [Activities](https://foodstandardsagency.github.io/enterprise-data-models/entities/activity.html) 
+
+and all other items that would eventually constitute an approved [Establishment](https://foodstandardsagency.github.io/enterprise-data-models/entities/establishment.html).  What this means is that a new and unapproved establishment is not stored in E&P until it is approved, and therefore is not currently a suitable record against which to store the tasks necessary for reaching approval, such as background/finance checks and FVL visits.
 
 Ideally this information would live in the system of record as soon as possible, which raises the question of whether it is suitable to have a 'Pre-Establishment' entity existing alongside Establishments.  Given that the reference data standards refer to establishments as being 'Approved Establishments' this suggests this is not the intention.
 
@@ -107,6 +112,11 @@ One possibility is to have establishment, operator and premises information stor
 
 ### Option 2 - Storing this information in an 'Approvals' system
 An alternative is to store this information in a dedicated approvals system, which then creates an establishment record at the point the establishment is operating under some form of approval.  The complexity that comes from this is the need to maintain and read from two separate data stores to get the full picture of an FBO at a point in time.
+
+To illustrate, imagine an application is received for an FBO.  This data, the collection of operators, the premise is held in an applications only system until conditional approval is granted at which point it enters the 'real' data set.  It is now complex to query between approved and unapproved establishments, for example, to cross check operators and premises.  If this data was in a flat structure with a flag to say "This establishment is only at the application stage", querying across applications and approved (or even revoked) establishments and operators becomes much easier.
+
+### Option 3 - Making the 'Case' the parent of all data.
+A third alternative is 
 
 ## Centralising the Assignee
 Links to the **Person** data entry in the sketches.
