@@ -16,6 +16,8 @@ The proposed statuses from the workflow diagrams are the following:
 * Withdrawn
 * Change Requested
 
+These are an accurate description of the states an application moves through (the horizontal stages of [the timeline](https://github.com/notbinary/fsa-approvals/wiki/service-timeline)).  The exact names of these states, and the final set of states, given that they are critical to internal process understanding, and might be publicly surfaced to an FBO, should derive from user testing in a real implementation.
+
 Some of these statuses warrant more internal 'tasks/events' than others.  For example, **Applied** contains a wide variety of work such as background checks and FVL visits.
 
 The following pseudocode illustrates how a change to an event could trigger a status change.  This does not necessarily mean that this process would **have** to be automated, as if all required information is surfaced easily, the human decision of changing a status would not generate a significant amount of work.
