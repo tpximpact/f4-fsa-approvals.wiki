@@ -16,7 +16,6 @@
 - [Recommendations](recommendations)
 - [Service Proposal](service-proposal)
 - [Backlog](implementation-backlog)
-- [Interim Service Assessment](interim-service-assessment)
 - [Service Assessment](service-assessment)
 
 **Meat Plant Approvals Service**
