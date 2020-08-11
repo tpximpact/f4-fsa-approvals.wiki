@@ -115,9 +115,6 @@ An alternative is to store this information in a dedicated approvals system, whi
 
 To illustrate, imagine an application is received for an FBO.  This data, the collection of operators, the premise is held in an applications only system until conditional approval is granted at which point it enters the 'real' data set.  It is now complex to query between approved and unapproved establishments, for example, to cross check operators and premises.  If this data was in a flat structure with a flag to say "This establishment is only at the application stage", querying across applications and approved (or even revoked) establishments and operators becomes much easier.
 
-### Option 3 - Making the 'Case' the parent of all data.
-A third alternative is 
-
 ## Centralising the Assignee
 Links to the **Person** data entry in the sketches.
 
