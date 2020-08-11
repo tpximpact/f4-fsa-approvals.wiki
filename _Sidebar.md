@@ -34,6 +34,7 @@
 
 * [Approvals research findings](approvals-research-findings)
 * [Pain points and opportunities](pain-points-and-opportunities)
+* [User segments](User-segments)
 * [Personas](personas)
 * [User story map segments](user-story-map-segments)
 * [User needs](user-needs)
