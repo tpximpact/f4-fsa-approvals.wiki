@@ -6,7 +6,7 @@ The principal stakeholder groups identified for targeted research in this discov
 
 **Customer base**
 * 169-197 x FBOs submitting applications for approvals per year between 2016-19.
-* All approved establishments in the UK (which must be entered in the Approved Premises Management System managed by the FSA and published on the food.gov website).
+* All approved establishments in the UK (all of which must be entered in the Approved Premises Management System managed by the FSA and published on the food.gov website, regardless of who the competent authority is).
 
 **Fulfilment**
 
@@ -30,18 +30,18 @@ The Approvals Panel is convened to handle contentious cases. It brings together 
 **Dependencies**
 
 The approvals lifecycle cannot be completed without the involvement of:
-* Revenue & Accounting Team - Completing financial background checks prior to application assessment; invoicing and collection of Advisory Visit pre-payment; ongoing charging for inspection services.
-* Audit Team (RDOT) - Audit visit outcomes determine the ongoing status of an approval and may recommend a review of approval.
-* Field Inspection Team (Field Ops) - Providing field veterinary resources to fulfil approval assessments; ongoing role in inspections and enabling regulation and compliance.
+* **Revenue & Accounting Team** - Completing financial background checks prior to application assessment; invoicing and collection of Advisory Visit pre-payment; ongoing charging for inspection services.
+* **Audit Team (RDOT)** - Audit visit outcomes determine the ongoing status of an approval and may recommend a review of approval.
+* **Field Inspection Team (Field Ops)** - Providing field veterinary resources to fulfil approval assessments; ongoing role in inspections and enabling regulation and compliance.
 
 **Other FSA stakeholders**
 
 Other stakeholders within the FSA include those teams who , and implement business change.
-* FSA Legal - Providing legislative and regulatory guidance, and participating in Approval Panel reviews.
-* Contracts & SLA Team (RDOT) - Planning and managing resources; Overseeing contracts with partner and client organisations.
-* Change & Business Implementation (Field Ops) - Implementing new ways of working in operations.
-* Ops Transformation Programme - Assessing current policies and procedures and developing future ways of working.
-* Veterinary Services - Designing the FSA's veterinary policy.
+* **FSA Legal** - Providing legislative and regulatory guidance, and participating in Approval Panel reviews.
+* **Contracts & SLA Team (RDOT)** - Planning and managing resources; Overseeing contracts with partner and client organisations.
+* **Change & Business Implementation (Field Ops)** - Implementing new ways of working in operations.
+* **Ops Transformation Programme** - Assessing current policies and procedures and developing future ways of working.
+* **Veterinary Services** - Designing the FSA's veterinary policy.
 
 **External stakeholders**
 
