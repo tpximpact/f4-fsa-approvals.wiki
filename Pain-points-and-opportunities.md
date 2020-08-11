@@ -1,9 +1,9 @@
 ## Key pain points identified 
 
 Approvals service users fall into three main categories:
-1. * Food Business Operators prepare and submit applications (subject)
-2. * Approvals Team Officers manage and coordinate requests (owner)
-3. * Field Veterinary Leaders assess establishments (contributor)
+* Food Business Operators prepare and submit applications (subject)
+* Approvals Team Officers manage and coordinate requests (owner)
+* Field Veterinary Leaders assess establishments (contributor)
 
 ### Subject - Food Business Operator (FBO)
 * Better general guidance in the application form
