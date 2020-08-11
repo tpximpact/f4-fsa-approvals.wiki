@@ -12,7 +12,12 @@ Touchpoints on the blueprint contain a marker and/or brief statement which shoul
 
 The blueprint addresses a service-level view; the user-level experience is addressed elsewhere in [user segments](user-segments), [personas](personas), and [user story map](user-story-mapping).
 
-- [ ] Insert service blueprint image (Service Lead)
+* Excel:<br><br>
+ [FSA Approvals To Be Service Blueprint (August 2020)](https://drive.google.com/file/d/1Bwb2AYlsRmqvFtaSSt2zhUGEvjBB19yA/view?usp=sharing)<br>[FSA Approvals As Is Service Blueprint (July 2020)](https://drive.google.com/file/d/1yMSyxScdDrn2bS0YzTz5GD0UJCCfP5ta/view?usp=sharing)
+
+* Google Sheets:<br><br>
+ [FSA Approvals To Be Service Blueprint (August 2020)](https://docs.google.com/spreadsheets/d/1OqAqZWGjtNgHq_Oz-0mgSDp0NIL-C01RVVdxWoUOQAI/edit?usp=sharing)<br>[FSA Approvals As Is Service Blueprint (July 2020)](https://docs.google.com/spreadsheets/d/1T-amAD_FqKhkP0VWd_lHOQMT9bbsP0_F-u5qm0VStkY/edit?usp=sharing)
+
 
 
 ## Service lifecycle, stages, and 'jobs to be done'
