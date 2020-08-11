@@ -1,15 +1,16 @@
 ## User segments
 
-- [ ] List principal and additional user segments (User Research Lead)
-- [ ] Identify unique grouping characteristic of each user segment (User Research Lead)
+The user segments identified for targeted research in this discovery cover the roles and/or teams involved in the Approvals service. 
 
-The user segments identified for this discovery cover the roles and/or teams involved in <one line summary of key service operations or components within discovery scope>.  
-* These are the main candidates for user research. 
-* [Personas](user-research#about-personas) for priority user segments are elaborated with [user needs](user-needs). 
+Primary user roles are those that are directly involved as either as _subject_, _owner_ or _contributor_. 
 
-### Principal User Segments
+Research [observations](https://github.com/notbinary/fsa-approvals/wiki/Approvals-research-findings)from Primary user group interviews are synthesised into Personas. [Personas](https://github.com/notbinary/fsa-approvals/wiki/personas)for priority user segments are further elaborated with [user needs](https://github.com/notbinary/fsa-approvals/wiki/user-needs). 
 
+Secondary user roles encompass occasional supporting casts or adjacent actors who are important to consider alongside the core user groups. However, some secondary users group roles were considered significant enough to also synthesised into Persona and also elaborated with [user needs](https://github.com/notbinary/fsa-approvals/wiki/user-needs).
 
+USER SEGMENTS MAP IMAGE
 
-### Additional User Segments 
+## Roles and Relationships to Data Flow
+
+IMAGE FROM JAMIE - DATA FLOW
 
