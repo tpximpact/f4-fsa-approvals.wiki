@@ -73,9 +73,9 @@ Re-imagining Approvals as a service means **adopting a service management approa
 The concept **focuses on the continuing relationship between an FBO and the FSA**, and the use of the approval to manage and maintain that relationship.
 
 
-This model is based on the idea that an approval is a data asset with attributes and a status. Attributes must always include an FBO, a premises, and one or more activity. Imagining an approval in terms of data and attributes gives us the building blocks to create a digitised service.
+This model is based on the idea that an approval is a data asset with attributes and a status. Attributes must always include a competent authority, an FBO, a premises, and one or more activity. **Imagining an approval in terms of data and attributes gives us the building blocks to create a digitised service**.
 
-Work is done whenever any one of the attributes is changed. Each action is logged and timestamped against the approval so **an audit trail is created that provides a readily available record of the engagement between the FBO and the FSA**. 
+**Work is done whenever any one of the attributes is changed**. Each action is logged and timestamped against the approval so **an audit trail is created that provides a readily available record of the engagement between the FBO and the FSA**. 
 
 This audit trail also provides **data that can be leveraged to monitor and manage FSA workloads, resources, performance and efficiencies**.
 
