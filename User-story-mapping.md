@@ -1,16 +1,16 @@
-## Prototype user story mapping
+## User story mapping
 
-### Prototype and current story map
+### Current story map
 
 This shows current and prototype user stories, with the user needs that are being met by the prototype being moved out to the right. 
 
 [![Prototype and current User Story Mapping](uploads/Prototype%20story%20map.jpg)](uploads/Prototype%20story%20map.jpg)
 
-### Prototype user story map
+### Possible story map
 
 This shows what the user story map would look like and what is covered by the prototype. Notice that many user needs, such as keying data into multiple applications is now covered by the prototype. 
 
-[![Prototype User Story Map](uploads/Proto%20without%20removed%20stories.jpg)](uploads/Proto%20without%20removed%20stories.jpg)
+[![Possible User Story Map](uploads/Proto%20without%20removed%20stories.jpg)](uploads/Proto%20without%20removed%20stories.jpg)
 
 ### User stories removed 
 
