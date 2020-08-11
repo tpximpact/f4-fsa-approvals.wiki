@@ -2,6 +2,8 @@ Food Standards Agency. 12 August 2020.
 
 Assessment Panel [Outcome](#outcome) | [Recommendations](#assessment-panel-recommendations) | [Observations](#assessment-panel-observations)
 
+Team Observations:
+
 1. [What was the initial problem you were asked to look into?](#what-was-the-initial-problem-you-were-asked-to-look-into)
 2. [Align stakeholders around the definition of the problem and recommendations.](#align-stakeholders-around-the-definition-of-the-problem-and-recommendations)
 3. [Identify all of the service users and their experience of the current service (where one exists).](#identify-all-of-the-service-users-and-their-experience-of-the-current-service-where-one-exists)
