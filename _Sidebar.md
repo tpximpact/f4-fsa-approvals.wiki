@@ -11,7 +11,7 @@
 
 **Discovery**
 
-- [Scope](scope)
+- [Scope](scope-and-drivers)
 - [Findings](themes)
 - [Recommendations](recommendations)
 - [Service Proposal](service-proposal)
