@@ -3,6 +3,10 @@
 - [Wireframe (Miro)](https://miro.com/app/board/o9J_ko1N5ok=/)
 - [Prototype system walkthrough](https://docs.google.com/presentation/d/1abtTl6nrRpIaoVVyteuMqVftp1CLeli0jyFCovo_zTU/edit?usp=sharing)
 
+The prototype is also available as a single PDF and a zipped folder of individual images for each screen:
+- [PDF version of the prototype approvals case management system](https://drive.google.com/file/d/1IkAulmP4-TD88xySs3Dcg-_KVgQw2X_i/view?usp=sharing)
+- [Zipped folder of individual screens from the prototype system](https://drive.google.com/file/d/1y08aLUctJimNaOcQ0seQuEoulq_DWnmy/view?usp=sharing)
+
 # Overview
 ![Case management dashboard view](uploads/design/overview.png "The overview view of all of a user's open cases and new notifications and updates")
 
