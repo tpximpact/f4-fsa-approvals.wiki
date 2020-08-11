@@ -25,7 +25,6 @@
 * [Stakeholders](stakeholders)
 * [Service Blueprint](service-blueprint) 
 * [Timeline](service-timeline)
-* 
 * [Volumes and Metrics](volumes-and-metrics)
 * [Success Criteria and Service Constraints](success-criteria-and-service-constraints)
 * [Monitoring and Measurement](monitoring-and-measurement)
