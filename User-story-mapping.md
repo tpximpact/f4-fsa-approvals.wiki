@@ -4,6 +4,8 @@
 
 This shows current and prototype user stories, with the user needs that are being met by the prototype being moved out to the right. 
 
+More detail on [user needs](https://github.com/notbinary/fsa-approvals/wiki/user-needs). 
+
 [![Prototype and current User Story Mapping](uploads/Prototype%20story%20map.jpg)](uploads/Prototype%20story%20map.jpg)
 
 ### Possible story map
