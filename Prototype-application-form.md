@@ -1,4 +1,6 @@
 - [Prototype application form (prototype)](https://fsa-approvals-application-form.herokuapp.com/start)
+  - Username: **fosshouse**
+  - Password: **mallard**
 - [Prototype application form (code on wiki)](https://github.com/notbinary/fsa-approvals/tree/master/Prototypes/approvals-application-form)
 - [Application form user flow (Miro)](https://miro.com/app/board/o9J_kpUXKYg=/)
 - [Application form user flow (PDF)](https://drive.google.com/file/d/1SrzdhG0TwD3gAu2ZOAH7tmxGZR7RYVeV/view?usp=sharing)
