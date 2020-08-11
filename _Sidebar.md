@@ -36,7 +36,6 @@
 * [Pain points and opportunities](pain-points-and-opportunities)
 * [User segments](User-segments)
 * [Personas](personas)
-* [User story map segments](user-story-map-segments)
 * [User needs](user-needs)
 * [Prototype story mapping](prototype-story-mapping)
 * [Prototype analysis](prototype-analysis)
