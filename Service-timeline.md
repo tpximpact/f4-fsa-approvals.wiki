@@ -28,6 +28,7 @@ The Approvals Lifecycle comprises a number of workflows - strings of processes a
 
 The following workflows have been created as part of this discovery. These workflows cover the interactions and tasks from an FBO making an initial enquiry about approvals; through application; operating with an approval; and ending FSA approval.
 
+* [Key to workflows](https://drive.google.com/file/d/1uVpD6YmwaySxLAoxl53NIaF9jKHYGQ0G/view?usp=sharing)
 * [Workflow 1.0: Enquiry](https://drive.google.com/file/d/1ZwkAKa2tTBTRn66ZZdLMVpkV02jRaOib/view?usp=sharing)
 * [Workflow 2.1: Submit request for approval](https://drive.google.com/file/d/1MkA-W9ve6hcANeFp9X7UXXuxKAz1v5IE/view?usp=sharing)
 * [Workflow 2.2: Validate application for approval](https://drive.google.com/file/d/1LHtBoj7ycZDdxS8EcZkFS8lLOBRqny2W/view?usp=sharing)
