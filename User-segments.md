@@ -12,7 +12,7 @@ Secondary user roles encompass occasional supporting casts or adjacent actors wh
 
 ## Roles and Relationships to Data Flow
 
-IMAGE FROM JAMIE - DATA FLOW
+[![Roles and Relationships to Data Flow](uploads/Roles%20and%20relationships%20to%20data%20flow.jpg)](uploads/Roles%20and%20relationships%20to%20data%20flow.jpg)
 
 Approvals data is created by FBO during the Approvals application process. 
 
