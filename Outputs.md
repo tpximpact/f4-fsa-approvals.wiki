@@ -31,4 +31,3 @@
 - [Technology approaches](High-Level-Technology-Approaches) and [future considerations](Future-Technology-Recommendations)
 - [Workflow and Status](Technology---Workflow-&-Statuses)
 - [API](Data-and-API) and [usage considerations](Uses-of-the-API)
-- Potential [common components](common-components) 
