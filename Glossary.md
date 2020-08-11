@@ -7,4 +7,4 @@ FBO | Food Business Operator |
  FVL | Field Veterinary Leader | Conducts advisory and inspection visits for approval requests, and makes recommendations to refuse or grant approval. 
  HOD | Head of Operational Delivery | Field Ops senior management who receive Approvals reporting. 
  Registration |  | Reserved term applied to Dairy operators. Compare with Approval. 
-
+SDP  | Service Delivery Partner | At time of writing, Eville & Jones, who are contracted to provide vets and meat inspectors for FSA controlled activities. 
