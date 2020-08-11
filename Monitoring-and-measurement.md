@@ -13,13 +13,12 @@ Current reports include production statistics such as numbers of applications, a
 
 A future approvals service would automate the generation of productivity reports. A further level of granularity, such as identifying different types of FBO would also enable improved service monitoring and allow for greater segmentation in the way approvals are delivered and supported.
 
+### Workload planning
+Demand on FVL time is constrained and difficult to manage, particularly as a lack of centralised information makes it difficult to predict or monitor workload trends. By adopting a request and service management approach, and defining workflows with trackable, timestamped tasks it would become easier to spot pinch points in the process and resource clashes. There is a value in collaborating over shared expert resource, and a risk of creating 'super silos' by simply assigning duplicate resources when the problems might be resolved with improved workforce management data.
+
+
 ### 'Average time to operate' and 'Total time to operate'
 It is not currently easy to report on the time it takes an FBO to achieve either conditional or full approval.
 A six month to completion deadline is currently in place from the time an FBO is granted conditional approval. However, there is a considerable amount of application assessment work across multiple teams before conditional approval can be granted.
 
 The approval process requires a staged progression towards full approval meaning there will always be a limit to how much the time it takes for an FBO to reach approved operations. However, consistent data would allow the Approvals Team to spot trends, identify common roadblocks or pinch points, and differentiate issues that may depend on the size or scale of the FBO. A time to operate report would assist with segmentation initiatives and allow for realistic performance indicators.
-
-
-
-
-
