@@ -13,3 +13,4 @@ Constraints could be:
 * **Known unknowns** - Things we know will have an impact but can't clearly define at the moment.
 
 ## Identified service constraints
+This section provides a summary of the constraints identified in the service analysis of this discovery. A full mapping of constraints against individual jobs to be done is provided in the 
