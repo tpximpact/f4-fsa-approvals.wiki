@@ -13,7 +13,7 @@ The principal stakeholder groups identified for targeted research in this discov
 Ownership of the approvals process rests within Regulatory Delivery and Operational Transformation (RDOT). In practice, approvals are delivered by a blended team of approvals administrators and field veterinary staff from RDOT and Field Operations.
 
 * **6 x Approvals Team administrators** (RDOT)
-* **9 x **Field Veterinary Leads** (Field Ops)
+* **9 x Field Veterinary Leads** (Field Ops)
 * **18 x Field Veterinary Coordinators** (Field Ops)
 
 **Note.** Field Ops staff are not dedicated to approvals work and have other responsibilities to deliver inspections which may take precedence.
