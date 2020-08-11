@@ -62,4 +62,6 @@ Each workflow is constrained by governance (legislative and organisational polic
 
 By breaking the service timeline into workflows, we can address specific bottlenecks, break points, user needs, and other issues while still being able to reassemble the workflow strings into an overarching service. 
 
+Workflows can be used to guide product design and development.
+
  
