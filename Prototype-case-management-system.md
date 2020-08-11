@@ -1,6 +1,12 @@
-- [Prototype case management system (****Approvals team view****) (Adobe XD)](https://xd.adobe.com/view/ff961b8e-4c4a-4424-955e-514140b2e5c0-aac5/)
-- [Prototype case management system (****FVL view****) (Adobe XD)](https://xd.adobe.com/view/08cd1d27-7333-4bdc-9b7f-9f4b9684b0b1-5d9e/)
+- [Prototype case management system (****Approvals team view****) (Clickable prototype)](https://xd.adobe.com/view/ff961b8e-4c4a-4424-955e-514140b2e5c0-aac5/)
+- [Prototype case management system (****FVL view****) (Clickable prototype)](https://xd.adobe.com/view/08cd1d27-7333-4bdc-9b7f-9f4b9684b0b1-5d9e/)
 - [Wireframe (Miro)](https://miro.com/app/board/o9J_ko1N5ok=/)
+- [Wireframe (PDF)](https://drive.google.com/file/d/1kJc8otCif-YVLQvGlvu2taNTzPQDeTwG/view?usp=sharing)
+- [Prototype system walkthrough](https://docs.google.com/presentation/d/1abtTl6nrRpIaoVVyteuMqVftp1CLeli0jyFCovo_zTU/edit?usp=sharing)
+
+The prototype is also available as a single PDF and a zipped folder of individual images for each screen:
+- [PDF version of the prototype approvals case management system](https://drive.google.com/file/d/1IkAulmP4-TD88xySs3Dcg-_KVgQw2X_i/view?usp=sharing)
+- [Zipped folder of individual screens from the prototype system](https://drive.google.com/file/d/1y08aLUctJimNaOcQ0seQuEoulq_DWnmy/view?usp=sharing)
 
 # Overview
 ![Case management dashboard view](uploads/design/overview.png "The overview view of all of a user's open cases and new notifications and updates")
@@ -22,7 +28,7 @@ For this scenario we are logged into the system as a member of the Approvals tea
 If at any point you are unsure of where to go next you can click anywhere on the screen and a blue highlight will be shown, indicating where to click to progress. You can also use the arrow left and right keys to move through (like you would a slideshow presentation).
 
 
-(LINK TO WALKTHROUGH HERE)
+[Prototype system walkthrough](https://docs.google.com/presentation/d/1abtTl6nrRpIaoVVyteuMqVftp1CLeli0jyFCovo_zTU/edit?usp=sharing)
 
 ## Opportunities
 This prototype seeks to address the issues discovered during user research and the project outline. Having put the prototype infront on the Approvals Team, they believe that the issue of multiple system entry of data will be solved by this. This prototype works on the idea that all the data involved with an approval is coming in and out of one system. This system will be the front-end of any multiple systems currently in place, joining up many currently siloed systems. With the view of eventually replacing these disparate and individual systems.

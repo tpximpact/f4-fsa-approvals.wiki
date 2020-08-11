@@ -26,8 +26,7 @@
 * [Service Blueprint](service-blueprint) 
 * [Timeline](service-timeline)
 * [Volumes and Metrics](volumes-and-metrics)
-* [Constraints](service-constraints)
-* [Success Criteria](service-success-criteria)
+* [Success Criteria and Service Constraints](success-criteria-and-service-constraints)
 * [Monitoring and Measurement](monitoring-and-measurement)
 
 **Users**
@@ -38,12 +37,14 @@
 * [Personas](personas)
 * [User needs](user-needs)
 * [User story mapping](user-story-mapping)
-* [Prototype analysis](prototype-analysis)
 
-**Interaction**
-* [User Journeys](user-journeys-comparison)
-* [Tools](Tools)
-* [Information Requirements](Information-flow)
+**Prototyping**
+
+- [Design Considerations](Design-considerations)
+- [Application form](Prototype-application-form)
+- [Case management system](Prototype-case-management-system)
+- [Analysis](prototype-analysis)
+- Walkthrough
 
 **Technology**
 
@@ -53,14 +54,6 @@
 * [API Use and Considerations](Uses-of-the-API)
 * [Workflow and Statuses](Technology---Workflow-&-Statuses)
 * [Technology Recommendations](Future-Technology-Recommendations)
-
-**Prototyping**
-
-- [Design Considerations](Design-considerations)
-- [Application form](Prototype-application-form)
-- [Case management system](Prototype-case-management-system)
-- [Analysis](prototype-analysis)
-- Walkthrough
 
 **Reference**
 

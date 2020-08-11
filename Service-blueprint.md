@@ -10,7 +10,7 @@ For this discovery/prototyping project, there are two service blueprints:
 
 Touchpoints on the blueprint contain a marker and/or brief statement which should act as triggers for anyone involved in designing or running the service.
 
-The blueprint addresses a service-level view; the user-level experience is addressed elsewhere in [user segments](user-needs#user-segments), [personas](personas), and [user stories](user-stories).
+The blueprint addresses a service-level view; the user-level experience is addressed elsewhere in [user segments](user-segments), [personas](personas), and [user story map](user-story-mapping).
 
 - [ ] Insert service blueprint image (Service Lead)
 
