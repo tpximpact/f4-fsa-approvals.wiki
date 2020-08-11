@@ -23,7 +23,7 @@
 ## Operations
 | Reference                                                    | Notes                                                        | Source        |
 | ------------------------------------------------------------ | ------------------------------------------------------------ | ------------- |
-| [**Field Management Structure**](https://drive.google.com/open?id=0B6IdcCb61lJ1RjBha2lQWldzcGpSSzJydjBMVEdaTGxXM0VF) | Staffing list and contact details for Field Ops managers across regions (including UAI Inspectors), plus Wine Inspection Team, CBI, National Leads | Field Ops CBI |
+| Operations Structure                                         |                                                              |               |
 | [**Glossary & Timesheet Hierarchy** v2](https://drive.google.com/open?id=0B6IdcCb61lJ1SHNBUzhNQ053dXpJSHlzazNfcTFtTllERXZN) | FBO and staffing breakdown, user roles, Field Ops organisation structure, map of areas and clusters | Field Ops CBI |
 |                                                              |                                                              |               |
 
