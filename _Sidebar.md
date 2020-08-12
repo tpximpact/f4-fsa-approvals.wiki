@@ -18,6 +18,7 @@
   - [Service Proposal](service-proposal)
   - [Backlog](implementation-backlog)
 - [Service Assessment](service-assessment)
+- [Outputs](outputs)
 
 **Meat Plant Approvals Service**
 
@@ -61,5 +62,5 @@
 - [Background Documents](references)
 - [User Research](user-research)
 - [Glossary](glossary)
-- [Outputs](outputs)
+
 
