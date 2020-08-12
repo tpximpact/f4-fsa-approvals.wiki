@@ -9,7 +9,7 @@ The shape of any solution is not prescribed by this discovery. The prototypes an
 ## Modernising Approvals will need more than just a digital treatment
 The key outputs support each other and are useful for testing possible service design scenarios: 
 * [service proposal](service-proposal)  identifies **policy and mindset considerations** within the legal constraints
-* [workflow model](service-timeline#workflows) highlights **operational opportunities** and requirements
+* [workflow models](service-timeline#workflows) highlight **operational opportunities** and requirements
 * [story map](User-story-mapping) flags the **user needs** that the service has to meet, some of which only exist because of existing policy and operational constraints. 
 * [user interface prototypes](#interaction--prototypes) suggest **accessible interaction approaches** to addressing those needs
 * [data model](Data-and-API) demonstrates potential **technology architecture** considerations that underpin a modern digital treatment
