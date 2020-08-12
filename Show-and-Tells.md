@@ -15,4 +15,4 @@ Sprint | Dates | Slides | Video
 5 | 13-17 Jul | NA | NA 
 6 | 20-24 Jul | [Slides](https://docs.google.com/presentation/d/1GYVvyvQ4pYCpgvESLh9vusTLYnXuwKiD_KSTpedmO8g/edit?usp=sharing) | [Video](https://vimeo.com/441310737) 
 7 | 27-31 Jul | [Slides](https://docs.google.com/presentation/d/1KijEL7KnvxdzAwMWA79QxYFSqgFEB9-gjMnDX1yI8PM/edit?usp=sharing) | [Video](https://vimeo.com/444822571) 
-Final | 3-12 Aug | [Slides](https://docs.google.com/presentation/d/10BgnwSQVVmMO965Fh8MXaPdlqdxOkhvmXdBCTIrlcW8/edit#slide=id.g8f9dd4b69e_7_195) | [Video]() 
+Final | 3-12 Aug | [Slides](https://docs.google.com/presentation/d/10BgnwSQVVmMO965Fh8MXaPdlqdxOkhvmXdBCTIrlcW8/) | [Video]() 
