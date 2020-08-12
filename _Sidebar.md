@@ -26,7 +26,7 @@
 * [Context](service-context)
 * [Stakeholders](stakeholders)
 * [Service Blueprint](service-blueprint) 
-* [Timeline](service-timeline)
+* [Timeline](service-timeline) including [links to workflows](service-timeline#workflows)
 * [Volumes and Metrics](volumes-and-metrics)
 * [Success Criteria and Service Constraints](success-criteria-and-service-constraints)
 * [Monitoring and Measurement](monitoring-and-measurement)
@@ -54,7 +54,7 @@
 * [Potential Approaches](High-Level-Technology-Approaches)
 * [Data and API](Data-and-API)
 * [API Use and Considerations](Uses-of-the-API)
-* [Workflow and Statuses](Technology---Workflow-&-Statuses)
+* [Workflow Status](Technology---Workflow-&-Statuses)
 * [Technology Recommendations](Future-Technology-Recommendations)
 
 **Reference**
