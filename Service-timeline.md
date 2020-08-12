@@ -58,8 +58,7 @@ The following workflows have been created as part of this discovery. These workf
 * [Workflow 12.6.2: Notify of restarting after break in operations/closure of operations](https://drive.google.com/file/d/1TfpA8wbTWti5Y5lZFdFfPCL89Af1TSKo/view?usp=sharing)
 * [Workflow 13.0: Transfer approval to local authority/district council](https://drive.google.com/file/d/1u6ABdxnFKapUk9MtZTHkXjEAFUu9f3Gj/view?usp=sharing)
 * [Workflow 14.0: Surrender approval](https://drive.google.com/file/d/1ZdU1J-Zg4-wQ57eY9OXlDESoefsg7GgH/view?usp=sharing)
-* Workflow 15 - Suspend approval
-* Workflow 16 - Withdraw approval
+* Workflow 15 - Review approval
 
 Each workflow is constrained by governance (legislative and organisational policy), processes and procedures, and resources (people and technology). These are addressed in the Service Blueprint.
 
