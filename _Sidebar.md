@@ -26,7 +26,7 @@
 * [Context](service-context)
 * [Stakeholders](stakeholders)
 * [Service Blueprint](service-blueprint) 
-* [Timeline](service-timeline) including [links to workflows](service-timeline#workflows)
+* [Timeline](service-timeline)
 * [Volumes and Metrics](volumes-and-metrics)
 * [Success Criteria and Service Constraints](success-criteria-and-service-constraints)
 * [Monitoring and Measurement](monitoring-and-measurement)
@@ -45,8 +45,7 @@
 - [Design Considerations](Design-considerations)
 - [Application form](Prototype-application-form)
 - [Case management system](Prototype-case-management-system)
-- [Analysis](prototype-analysis)
-- Walkthrough
+- [Analysis v User Needs](prototype-analysis)
 
 **Technology**
 
@@ -54,7 +53,7 @@
 * [Potential Approaches](High-Level-Technology-Approaches)
 * [Data and API](Data-and-API)
 * [API Use and Considerations](Uses-of-the-API)
-* [Workflow Status](Technology---Workflow-&-Statuses)
+* [Workflow and Status](Technology---Workflow-&-Statuses)
 * [Technology Recommendations](Future-Technology-Recommendations)
 
 **Reference**
