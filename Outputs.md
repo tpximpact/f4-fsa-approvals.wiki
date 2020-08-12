@@ -1,3 +1,14 @@
+The [discovery outputs](#links) are building blocks and resources for the FSA to re-configure or transform Approvals delivery. 
+
+They are intended to be used by the FSA to 
+1. consciously design / reconstruct the vision for approvals in the context of the FSA service portfolio 
+1. make better decisions about what shape and scale of solution is needed to deliver that vision 
+
+The shape of any solution is not prescribed by this discovery. The prototypes and models that have been built during the Discovery are only suggested ways to reconstruct the service.  
+
+
+<a name="links">Links to Outputs</a>
+
 **Delivery**
 
 - [Key themes](themes)
