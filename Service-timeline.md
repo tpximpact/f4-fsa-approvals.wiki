@@ -59,7 +59,7 @@ The following workflows have been created as part of this discovery. These workf
 * [Workflow 15.0: Review approval](https://drive.google.com/file/d/1s63cqYC4EVAIhMrJ2HLAF7P6P9Z5DcOS/view?usp=sharing)
 * [Workflow 16.0: Withdraw approval](https://drive.google.com/file/d/1MmBQtyCWuH9oAR_vGjq44-vUOTP7qsOa/view?usp=sharing)
 
-Each workflow is constrained by governance (legislative and organisational policy), processes and procedures, and resources (people and technology). These are addressed in the Service Blueprint.
+Each workflow is constrained by governance (legislative and organisational policy), processes and procedures, and resources (people and technology). These are addressed in the [Service Blueprint](https://github.com/notbinary/fsa-approvals/wiki/service-blueprint).
 
 By breaking the service timeline into workflows, we can address specific bottlenecks, break points, user needs, and other issues while still being able to reassemble the workflow strings into an overarching service. 
 
