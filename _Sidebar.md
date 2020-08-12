@@ -13,9 +13,10 @@
 
 - [Scope](scope-and-drivers)
 - [Findings](themes)
-- [Recommendations](recommendations)
-- [Service Proposal](service-proposal)
-- [Backlog](implementation-backlog)
+- Recommendations 
+  - [Principles](recommendations)
+  - [Service Proposal](service-proposal)
+  - [Backlog](implementation-backlog)
 - [Service Assessment](service-assessment)
 
 **Meat Plant Approvals Service**
