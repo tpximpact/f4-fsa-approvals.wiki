@@ -18,6 +18,7 @@ References:
 * [User Needs ](user-needs)
 * [Prototypes](Design-considerations)
 * [Supporting presentation]()
+* [Self Assessment Report](uploads/service_self_assessment_approvals_panel_copy_for_notes.pdf)
 
 See also [Interim Service Assessment](interim-service-assessment).
 
