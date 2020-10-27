@@ -52,25 +52,25 @@ The panel felt that in some areas, the scope of the discovery limited the team�
 
 There are a number of recommendations to maximise the potential for success:
 
-More exploration is needed of the potential strategic benefits of closer alignment with the current RAFB, FHRS and SFBB systems to understand shared data, synergies and parallels.  This would enable greater resilience and collaboration and would fall to the Product Owner to look more strategically at the problem to identify a wider range of internal and external stakeholders. 
+1. More exploration is needed of the potential strategic benefits of closer alignment with the current RAFB, FHRS and SFBB systems to understand shared data, synergies and parallels.  This would enable greater resilience and collaboration and would fall to the Product Owner to look more strategically at the problem to identify a wider range of internal and external stakeholders. 
 
-Need to monitor the downstream impact of this new approach on the wider users of the Approvals data, for example LAs who use it in response to food complaints from the public and Industry who use FBO data as part of their delivery chain;
+1. Need to monitor the downstream impact of this new approach on the wider users of the Approvals data, for example LAs who use it in response to food complaints from the public and Industry who use FBO data as part of their delivery chain;
 
-More understanding needed of the value and impact of the unique reference number and the part this plays in the success of the new Approvals system;
+1. More understanding needed of the value and impact of the unique reference number and the part this plays in the success of the new Approvals system;
 
-Ensure that data access throughout the lifecycle of the FBO-FSA relationship is future- proofed; 
+1. Ensure that data access throughout the lifecycle of the FBO-FSA relationship is future- proofed; 
 
-Granted that this is not purely about digitising the existing system, there remains the risk of excluding some users - particularly the smaller FBOs - who may not have the required IT/Digi capabilities and will need manual alternernatives.  Awareness of their needs will need to be taken into account throughout the service design phases.
+1. Granted that this is not purely about digitising the existing system, there remains the risk of excluding some users - particularly the smaller FBOs - who may not have the required IT/Digi capabilities and will need manual alternernatives.  Awareness of their needs will need to be taken into account throughout the service design phases.
 
-More details on potential costs would be very helpful as the design and development continues into Alpha.
+1. More details on potential costs would be very helpful as the design and development continues into Alpha.
 
-The first alpha artefact should be an assessment of dependencies and an outline service blueprint for dependent or related services.
-There is a prototype form for FBOs and the research supported the value in FBOs being able to access information from the FSA.  This work has some requirements for a portal for FBOs, although the scope of that work lies outside of this discovery as it would look to include other information (e.g. invoicing information, audits) – should this be progressed as a separate but related piece of work?
+1. The first alpha artefact should be an assessment of dependencies and an outline service blueprint for dependent or related services.
+1. There is a prototype form for FBOs and the research supported the value in FBOs being able to access information from the FSA.  This work has some requirements for a portal for FBOs, although the scope of that work lies outside of this discovery as it would look to include other information (e.g. invoicing information, audits) – should this be progressed as a separate but related piece of work?
 
-There is a complexity in both the structure of current approvals data from E&P and the dependencies within SIR on this data, so future phases will need to address whether and how changes are made to this structure and how these interactions are managed
-* We have covered recommendations for meat establishment approvals but there are other areas that would / could make use of a similar process for approval / registration processes (e.g. dairy, wine) – are we satisfied that we have covered the requirements for these before progressing? 
-* Issues with the current application were referenced (e.g. that E&P doesn’t work properly with Chrome), and the application hasn’t had any significant development for a considerable period of time.  The existing service has not been maintained and this appears to support use of a solution where updates / browser compatibility are included.
-* It was not evident that some of the security and privacy aspects of the design had been duly considered. These will need to be fully explored and captured during the Alpha phase of the project, Identity and Access Management, Records Management and the technology choice will need careful consideration given the interactions and interfaces with some of our legacy systems. 
+1. There is a complexity in both the structure of current approvals data from E&P and the dependencies within SIR on this data, so future phases will need to address whether and how changes are made to this structure and how these interactions are managed
+    * We have covered recommendations for meat establishment approvals but there are other areas that would / could make use of a similar process for approval / registration processes (e.g. dairy, wine) – are we satisfied that we have covered the requirements for these before progressing? 
+    * Issues with the current application were referenced (e.g. that E&P doesn’t work properly with Chrome), and the application hasn’t had any significant development for a considerable period of time.  The existing service has not been maintained and this appears to support use of a solution where updates / browser compatibility are included.
+    * It was not evident that some of the security and privacy aspects of the design had been duly considered. These will need to be fully explored and captured during the Alpha phase of the project, Identity and Access Management, Records Management and the technology choice will need careful consideration given the interactions and interfaces with some of our legacy systems. 
 
 ---
 
