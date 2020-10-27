@@ -30,10 +30,15 @@ We propose that this project continues into Alpha.
 
 ### Assessment Panel Observations
 **Identity and Access Management** - Given it was discussed during the show and tell that the service would be used throughout the lifecycle of our interaction what considerations have been given to identity and access management. This was outside of the scope of the discovery and not been consider, it was however recognised that this was important.
+
 **Record Retention** – Approvals records need to retained 6 years from plant closure. It was discussed that there is a user need that the service needs to integrate into Wisdom and the user needs around retention are detailed in the WIKI. I have had a quick look through and this was not evident. It is not the role of the assessment panel to search for answers to questions in the WIKI bearing in mind a panel member may not always be an internal member of staff.
+
 **Technology choice** – This was used to demonstrate visually how it could look, these was no underlying data. It was not clear from the service assessment what the technology was being recommended, how this will integrate with the various FSA systems and what the longer term support and development considerations will be.
+
 The process for an FBO application and approval relies heavily on manual activities, data entry into electronic systems, spreadsheets and emails. The proposal does not assume technology/automation is the only answer and the team highlighted where service design and operational policy could help to drive improvements/efficiencies.
+
 The team did a good job of working with a variety of stakeholders and have returned a good amount of information covering areas identified.  The addition of the 2 prototypes was useful in putting some of the work into context and will be helpful for progressing the work into Alpha.
+
 **Combining solutions** - The team clearly articulated which of our processes could be built internally as opposed to out of the box:
 * **Simple aspects of the service** – internal build for maximum control. This makes it easier to be device agnostic and maintain accessibility standards
 * **Complex aspects of the service**  – 3rd party or off the shelf solution which can be stripped out as business needs change
