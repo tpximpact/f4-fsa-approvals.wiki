@@ -1,11 +1,12 @@
 Food Standards Agency. 12 August 2020. 
 
-Assessment Panel [Outcome](#outcome) | [Recommendations](#assessment-panel-recommendations) 
+Assessment Panel [Outcome](#outcome) | [Recommendations](#assessment-panel-recommendations) | [Observations](#assessment-panel-observations)
 
 Team Observations:
 
 - [Assessment Panel](#assessment-panel)
   - [Outcome](#outcome)
+  - [Assessment Panel Observations](#assessment-panel-observations)
   - [Assessment Panel Recommendations](#assessment-panel-recommendations)
 - [What was the initial problem you were asked to look into?](#what-was-the-initial-problem-you-were-asked-to-look-into)
   - [Team observations](#team-observations)
@@ -35,7 +36,9 @@ See also [Interim Service Assessment](interim-service-assessment).
 
 ## Assessment Panel
 ### Outcome
+We propose that this project continues into Alpha. 
 
+### Assessment Panel Observations
 **Identity and Access Management** - Given it was discussed during the show and tell that the service would be used throughout the lifecycle of our interaction what considerations have been given to identity and access management. This was outside of the scope of the discovery and not been consider, it was however recognised that this was important.
 **Record Retention** – Approvals records need to retained 6 years from plant closure. It was discussed that there is a user need that the service needs to integrate into Wisdom and the user needs around retention are detailed in the WIKI. I have had a quick look through and this was not evident. It is not the role of the assessment panel to search for answers to questions in the WIKI bearing in mind a panel member may not always be an internal member of staff.
 **Technology choice** – This was used to demonstrate visually how it could look, these was no underlying data. It was not clear from the service assessment what the technology was being recommended, how this will integrate with the various FSA systems and what the longer term support and development considerations will be.
@@ -51,7 +54,6 @@ It was less clear as to what could be replicated for future use. However, with r
 The panel felt that in some areas, the scope of the discovery limited the team’s ability to investigate and highlight dependencies to and from the approvals service. The service is a keystone within Meat Hygiene Operations, and we expect that consideration needs to be given to developing a wider service blueprint as early as alpha. Failure to do so risks inadvertently creating additional service silos or legacy services becoming orphaned or multiplying the overhead to maintain them. Avoiding this outcome must be a priority.
 
 ### Assessment Panel Recommendations
-We propose that this project continues into Alpha. 
 There are a number of recommendations to maximise the potential for success:
 More exploration is needed of the potential strategic benefits of closer alignment with the current RAFB, FHRS and SFBB systems to understand shared data, synergies and parallels.  This would enable greater resilience and collaboration and would fall to the Product Owner to look more strategically at the problem to identify a wider range of internal and external stakeholders. 
 Need to monitor the downstream impact of this new approach on the wider users of the Approvals data, for example LAs who use it in response to food complaints from the public and Industry who use FBO data as part of their delivery chain;
@@ -65,7 +67,6 @@ There is a complexity in both the structure of current approvals data from E&P a
 * We have covered recommendations for meat establishment approvals but there are other areas that would / could make use of a similar process for approval / registration processes (e.g. dairy, wine) – are we satisfied that we have covered the requirements for these before progressing? 
 * Issues with the current application were referenced (e.g. that E&P doesn’t work properly with Chrome), and the application hasn’t had any significant development for a considerable period of time.  The existing service has not been maintained and this appears to support use of a solution where updates / browser compatibility are included.
 * It was not evident that some of the security and privacy aspects of the design had been duly considered. These will need to be fully explored and captured during the Alpha phase of the project, Identity and Access Management, Records Management and the technology choice will need careful consideration given the interactions and interfaces with some of our legacy systems. 
-
 
 ---
 
