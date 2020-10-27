@@ -1,15 +1,24 @@
 Food Standards Agency. 12 August 2020. 
 
-Assessment Panel [Outcome](#outcome) | [Recommendations](#assessment-panel-recommendations) | [Observations](#assessment-panel-observations)
+Assessment Panel [Outcome](#outcome) | [Recommendations](#assessment-panel-recommendations) 
 
 Team Observations:
 
-1. [What was the initial problem you were asked to look into?](#what-was-the-initial-problem-you-were-asked-to-look-into)
-2. [Align stakeholders around the definition of the problem and recommendations.](#align-stakeholders-around-the-definition-of-the-problem-and-recommendations)
-3. [Identify all of the service users and their experience of the current service (where one exists).](#identify-all-of-the-service-users-and-their-experience-of-the-current-service-where-one-exists)
-4. [Identify the key service challenges and opportunities for better meeting user needs](#identify-the-key-service-challenges-and-opportunities-for-better-meeting-user-needs)
-5. [Identify key areas of focus for the next phase of work](#identify-key-areas-of-focus-for-the-next-phase-of-work)
-6. [Demonstrate how the team has worked together using agile methods and the learning from this](#demonstrate-how-the-team-has-worked-together-using-agile-methods-and-the-learning-from-this)
+- [Assessment Panel](#assessment-panel)
+  - [Outcome](#outcome)
+  - [Assessment Panel Recommendations](#assessment-panel-recommendations)
+- [What was the initial problem you were asked to look into?](#what-was-the-initial-problem-you-were-asked-to-look-into)
+  - [Team observations](#team-observations)
+- [Align stakeholders around the definition of the problem and recommendations](#align-stakeholders-around-the-definition-of-the-problem-and-recommendations)
+  - [Team observations](#team-observations-1)
+- [Identify all of the service users and their experience of the current service (where one exists).](#identify-all-of-the-service-users-and-their-experience-of-the-current-service-where-one-exists)
+  - [Team observations](#team-observations-2)
+- [Identify the key service challenges and opportunities for better meeting user needs](#identify-the-key-service-challenges-and-opportunities-for-better-meeting-user-needs)
+  - [Team observations](#team-observations-3)
+- [Identify key areas of focus for the next phase of work](#identify-key-areas-of-focus-for-the-next-phase-of-work)
+  - [Team observations](#team-observations-4)
+- [Demonstrate how the team has worked together using agile methods and the learning from this](#demonstrate-how-the-team-has-worked-together-using-agile-methods-and-the-learning-from-this)
+  - [Team observations](#team-observations-5)
 
 References:
 
@@ -26,8 +35,37 @@ See also [Interim Service Assessment](interim-service-assessment).
 
 ## Assessment Panel
 ### Outcome
+
+**Identity and Access Management** - Given it was discussed during the show and tell that the service would be used throughout the lifecycle of our interaction what considerations have been given to identity and access management. This was outside of the scope of the discovery and not been consider, it was however recognised that this was important.
+**Record Retention** – Approvals records need to retained 6 years from plant closure. It was discussed that there is a user need that the service needs to integrate into Wisdom and the user needs around retention are detailed in the WIKI. I have had a quick look through and this was not evident. It is not the role of the assessment panel to search for answers to questions in the WIKI bearing in mind a panel member may not always be an internal member of staff.
+**Technology choice** – This was used to demonstrate visually how it could look, these was no underlying data. It was not clear from the service assessment what the technology was being recommended, how this will integrate with the various FSA systems and what the longer term support and development considerations will be.
+The process for an FBO application and approval relies heavily on manual activities, data entry into electronic systems, spreadsheets and emails. The proposal does not assume technology/automation is the only answer and the team highlighted where service design and operational policy could help to drive improvements/efficiencies.
+The team did a good job of working with a variety of stakeholders and have returned a good amount of information covering areas identified.  The addition of the 2 prototypes was useful in putting some of the work into context and will be helpful for progressing the work into Alpha.
+**Combining solutions** - The team clearly articulated which of our processes could be built internally as opposed to out of the box:
+* **Simple aspects of the service** – internal build for maximum control. This makes it easier to be device agnostic and maintain accessibility standards
+* **Complex aspects of the service**  – 3rd party or off the shelf solution which can be stripped out as business needs change
+
+It was less clear as to what could be replicated for future use. However, with reduced capacity for user research among FBOs, it would be difficult to analyse full cost/benefit.
+**FBO User research** - Whilst some secondary research and stakeholder consultation sought to compensate for the constraints on FBO user engagement, this created gaps and risks and restricted the team’s ability to put FBOs at the heart of the process as much as they desired.  The larger FBOs were not represented and this gap would need to be addressed as part of the on-going outcome based development, especially credible user testing of the prototype.
+
+The panel felt that in some areas, the scope of the discovery limited the team’s ability to investigate and highlight dependencies to and from the approvals service. The service is a keystone within Meat Hygiene Operations, and we expect that consideration needs to be given to developing a wider service blueprint as early as alpha. Failure to do so risks inadvertently creating additional service silos or legacy services becoming orphaned or multiplying the overhead to maintain them. Avoiding this outcome must be a priority.
+
 ### Assessment Panel Recommendations
-### Assessment Panel Observations
+We propose that this project continues into Alpha. 
+There are a number of recommendations to maximise the potential for success:
+More exploration is needed of the potential strategic benefits of closer alignment with the current RAFB, FHRS and SFBB systems to understand shared data, synergies and parallels.  This would enable greater resilience and collaboration and would fall to the Product Owner to look more strategically at the problem to identify a wider range of internal and external stakeholders. 
+Need to monitor the downstream impact of this new approach on the wider users of the Approvals data, for example LAs who use it in response to food complaints from the public and Industry who use FBO data as part of their delivery chain;
+More understanding needed of the value and impact of the unique reference number and the part this plays in the success of the new Approvals system;
+Ensure that data access throughout the lifecycle of the FBO-FSA relationship is future- proofed; 
+Granted that this is not purely about digitising the existing system, there remains the risk of excluding some users - particularly the smaller FBOs - who may not have the required IT/Digi capabilities and will need manual alternernatives.  Awareness of their needs will need to be taken into account throughout the service design phases.
+More details on potential costs would be very helpful as the design and development continues into Alpha.
+The first alpha artefact should be an assessment of dependencies and an outline service blueprint for dependent or related services.
+There is a prototype form for FBOs and the research supported the value in FBOs being able to access information from the FSA.  This work has some requirements for a portal for FBOs, although the scope of that work lies outside of this discovery as it would look to include other information (e.g. invoicing information, audits) – should this be progressed as a separate but related piece of work?
+There is a complexity in both the structure of current approvals data from E&P and the dependencies within SIR on this data, so future phases will need to address whether and how changes are made to this structure and how these interactions are managed
+* We have covered recommendations for meat establishment approvals but there are other areas that would / could make use of a similar process for approval / registration processes (e.g. dairy, wine) – are we satisfied that we have covered the requirements for these before progressing? 
+* Issues with the current application were referenced (e.g. that E&P doesn’t work properly with Chrome), and the application hasn’t had any significant development for a considerable period of time.  The existing service has not been maintained and this appears to support use of a solution where updates / browser compatibility are included.
+* It was not evident that some of the security and privacy aspects of the design had been duly considered. These will need to be fully explored and captured during the Alpha phase of the project, Identity and Access Management, Records Management and the technology choice will need careful consideration given the interactions and interfaces with some of our legacy systems. 
+
 
 ---
 
