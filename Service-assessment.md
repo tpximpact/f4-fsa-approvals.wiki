@@ -4,22 +4,12 @@ Assessment Panel [Outcome](#outcome) | [Recommendations](#assessment-panel-recom
 
 Team Observations:
 
-- [Assessment Panel](#assessment-panel)
-  - [Outcome](#outcome)
-  - [Assessment Panel Observations](#assessment-panel-observations)
-  - [Assessment Panel Recommendations](#assessment-panel-recommendations)
-- [What was the initial problem you were asked to look into?](#what-was-the-initial-problem-you-were-asked-to-look-into)
-  - [Team observations](#team-observations)
-- [Align stakeholders around the definition of the problem and recommendations](#align-stakeholders-around-the-definition-of-the-problem-and-recommendations)
-  - [Team observations](#team-observations-1)
-- [Identify all of the service users and their experience of the current service (where one exists).](#identify-all-of-the-service-users-and-their-experience-of-the-current-service-where-one-exists)
-  - [Team observations](#team-observations-2)
-- [Identify the key service challenges and opportunities for better meeting user needs](#identify-the-key-service-challenges-and-opportunities-for-better-meeting-user-needs)
-  - [Team observations](#team-observations-3)
-- [Identify key areas of focus for the next phase of work](#identify-key-areas-of-focus-for-the-next-phase-of-work)
-  - [Team observations](#team-observations-4)
-- [Demonstrate how the team has worked together using agile methods and the learning from this](#demonstrate-how-the-team-has-worked-together-using-agile-methods-and-the-learning-from-this)
-  - [Team observations](#team-observations-5)
+1. [What was the initial problem you were asked to look into?](#what-was-the-initial-problem-you-were-asked-to-look-into)
+2. [Align stakeholders around the definition of the problem and recommendations](#align-stakeholders-around-the-definition-of-the-problem-and-recommendations)
+3. [Identify all of the service users and their experience of the current service (where one exists).](#identify-all-of-the-service-users-and-their-experience-of-the-current-service-where-one-exists)
+4. [Identify key areas of focus for the next phase of work](#identify-key-areas-of-focus-for-the-next-phase-of-work)
+5. [Identify key areas of focus for the next phase of work](#identify-key-areas-of-focus-for-the-next-phase-of-work)
+6. [Demonstrate how the team has worked together using agile methods and the learning from this](#demonstrate-how-the-team-has-worked-together-using-agile-methods-and-the-learning-from-this)
 
 References:
 
