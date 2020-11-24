@@ -2,12 +2,10 @@
 
 - [Home](home)
 - [Methodology](methodology)
-- [Principles](principles)
+- [Discovery Principles](principles)
 - [Team](team)
 - [Timeline & ceremonies](timeline-and-ceremonies)
 - [Show & tells](show-and-tells)
-- [Retrospectives](retrospectives)
-- [Weeknotes](https://github.com/notbinary/fsa-weeknotes/wiki#meat-plant–approvals)
 
 **Discovery**
 
