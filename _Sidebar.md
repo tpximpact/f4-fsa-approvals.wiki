@@ -6,6 +6,7 @@
 - [Team](team)
 - [Timeline & ceremonies](timeline-and-ceremonies)
 - [Show & tells](show-and-tells)
+- [Retrospectives](retrospectives)
 
 **Discovery**
 
